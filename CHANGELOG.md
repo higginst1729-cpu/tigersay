@@ -18,6 +18,13 @@ the upstream project this was forked from.
   org) with accurate instructions.
 - Computed the real `sha256` for the `v0.1.1` release archive and updated
   the formula (was a placeholder pending the tag).
+- Fixed a real install bug found while actually running `brew install` +
+  `brew test`: `setup.py` decides whether installed scripts get
+  `#!/usr/bin/env python` or `...python3` by probing what a bare `python`
+  resolves to *on the build machine*, which is the wrong thing to guess in
+  a Homebrew build (broke exactly in `brew test`'s sandboxed PATH, which
+  has no bare `python`). The formula now passes
+  `--with-custom-env-python=python3` explicitly.
 - Documented a lightweight release process in `CONTRIBUTING`.
 
 ## v0.1.0 — initial fork
