@@ -2,9 +2,7 @@ class Tigersay < Formula
   desc "Cowsay reimplementation for tigers"
   homepage "https://github.com/higginst1729-cpu/tigersay"
   url "https://github.com/higginst1729-cpu/tigersay/archive/refs/tags/v0.1.1.tar.gz"
-  # TODO: replace with the real sha256 once the v0.1.1 tag has been pushed:
-  #   curl -L <url above> | shasum -a 256
-  sha256 "PENDING_RELEASE_REPLACE_WITH_REAL_SHA256"
+  sha256 "8e07cbffff360bb525b3fa1eaef5941e8232ac33e51032bcfebd0aadd7617b09"
   license "GPL-3.0-or-later"
 
   depends_on "python@3.14"
