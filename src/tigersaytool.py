@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 
 '''
-ponysay - Ponysay, cowsay reimplementation for ponies
+tigersay - Tigersay, cowsay reimplementation for tigers
 
 Copyright (C) 2012-2016  Erkin Batu Altunbaş et al.
 
@@ -21,7 +21,7 @@ You should have received a copy of the GNU General Public License
 along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 
-If you intend to redistribute ponysay or a fork of it commercially,
+If you intend to redistribute tigersay or a fork of it commercially,
 it contains aggregated images, some of which may not be commercially
 redistribute, you would be required to remove those. To determine
 whether or not you may commercially redistribute an image make use
@@ -35,20 +35,20 @@ import sys
 from subprocess import Popen, PIPE
 
 from argparser import *
-from ponysay import *
+from tigersay import *
 from metadata import *
 
 
 VERSION = 'dev'  # this line should not be edited, it is fixed by the build system
 '''
-The version of ponysay
+The version of tigersay
 '''
 
 
 
 def print(text = '', end = '\n'):
     '''
-    Hack to enforce UTF-8 in output (in the future, if you see anypony not using utf-8 in
+    Hack to enforce UTF-8 in output (in the future, if you see anytiger not using utf-8 in
     programs by default, report them to Princess Celestia so she can banish them to the moon)
     
     @param  text:str  The text to print (empty string is default)
@@ -67,9 +67,9 @@ def printerr(text = '', end = '\n'):
 
 
 
-class PonysayTool():
+class TigersayTool():
     '''
-    This is the mane class of ponysay-tool
+    This is the mane class of tigersay-tool
     '''
     
     def __init__(self, args):
@@ -91,7 +91,7 @@ class PonysayTool():
                 exit(254)
         
         elif opts['-v'] is not None:
-            print('%s %s' % ('ponysay-tool', VERSION))
+            print('%s %s' % ('tigersay-tool', VERSION))
         
         elif opts['--kms'] is not None:
             self.generateKMS()
@@ -123,9 +123,9 @@ class PonysayTool():
                     print('\033[?1049l', end='') # terminate terminal
         
         elif (opts['--edit'] is not None) and (len(opts['--edit']) == 1):
-            pony = opts['--edit'][0]
-            if not os.path.isfile(pony):
-                printerr('%s is not an existing regular file' % pony)
+            tiger = opts['--edit'][0]
+            if not os.path.isfile(tiger):
+                printerr('%s is not an existing regular file' % tiger)
                 exit(252)
             linuxvt = ('TERM' in os.environ) and (os.environ['TERM'] == 'linux')
             try:
@@ -135,7 +135,7 @@ class PonysayTool():
                 cmd = 'stty %s < %s > /dev/null 2> /dev/null'
                 cmd %= ('-echo -icanon -echo -isig -ixoff -ixon', os.path.realpath('/dev/stdout'))
                 Popen(cmd, shell=True, stdout=PIPE, stderr=PIPE).wait()
-                self.editmeta(pony)
+                self.editmeta(tiger)
             finally:
                 cmd = 'stty %s < %s > /dev/null 2> /dev/null'
                 cmd %= ('echo icanon echo isig ixoff ixon', os.path.realpath('/dev/stdout'))
@@ -145,25 +145,25 @@ class PonysayTool():
                     print('\033[?1049l', end='') # terminate terminal
         
         elif (opts['--edit-rm'] is not None) and (len(opts['--edit-rm']) == 1):
-            ponyfile = opts['--edit-rm'][0]
-            pony = None
-            with open(ponyfile, 'rb') as file:
-                pony = file.read().decode('utf8', 'replace')
-            if pony.startswith('$$$\n'):
-                pony = pony[3:]
-                pony = pony[pony.index('\n$$$\n') + 5:]
-                with open(ponyfile, 'wb') as file:
-                    file.write(pony.encode('utf8'))
+            tigerfile = opts['--edit-rm'][0]
+            tiger = None
+            with open(tigerfile, 'rb') as file:
+                tiger = file.read().decode('utf8', 'replace')
+            if tiger.startswith('$$$\n'):
+                tiger = tiger[3:]
+                tiger = tiger[tiger.index('\n$$$\n') + 5:]
+                with open(tigerfile, 'wb') as file:
+                    file.write(tiger.encode('utf8'))
         
         elif (opts['--edit-stash'] is not None) and (len(opts['--edit-stash']) == 1):
-            ponyfile = opts['--edit-stash'][0]
-            pony = None
-            with open(ponyfile, 'rb') as file:
-                pony = file.read().decode('utf8', 'replace')
-            if pony.startswith('$$$\n'):
-                pony = pony[3:]
-                pony = pony[:pony.index('\n$$$\n')]
-                print('$$$' + pony + '\n$$$\n', end='')
+            tigerfile = opts['--edit-stash'][0]
+            tiger = None
+            with open(tigerfile, 'rb') as file:
+                tiger = file.read().decode('utf8', 'replace')
+            if tiger.startswith('$$$\n'):
+                tiger = tiger[3:]
+                tiger = tiger[:tiger.index('\n$$$\n')]
+                print('$$$' + tiger + '\n$$$\n', end='')
             else:
                 print('$$$\n$$$\n', end='')
         
@@ -180,24 +180,24 @@ class PonysayTool():
                     data += line + '\n'
                     if line == '$$$':
                         break
-            ponyfile = opts['--edit-apply'][0]
-            pony = None
-            with open(ponyfile, 'rb') as file:
-                pony = file.read().decode('utf8', 'replace')
-            if pony.startswith('$$$\n'):
-                pony = pony[3:]
-                pony = pony[pony.index('\n$$$\n') + 5:]
-            with open(ponyfile, 'wb') as file:
-                file.write((data + pony).encode('utf8'))
+            tigerfile = opts['--edit-apply'][0]
+            tiger = None
+            with open(tigerfile, 'rb') as file:
+                tiger = file.read().decode('utf8', 'replace')
+            if tiger.startswith('$$$\n'):
+                tiger = tiger[3:]
+                tiger = tiger[tiger.index('\n$$$\n') + 5:]
+            with open(tigerfile, 'wb') as file:
+                file.write((data + tiger).encode('utf8'))
         
         else:
             args.help()
             exit(253)
     
     
-    def execPonysay(self, args, message = ''):
+    def execTigersay(self, args, message = ''):
         '''
-        Execute ponysay!
+        Execute tigersay!
         
         @param  args     Arguments
         @param  message  Message
@@ -233,19 +233,19 @@ class PonysayTool():
             def isatty(self):
                 return True
         sys.stdout = StringInputStream()
-        ponysay = Ponysay()
-        ponysay.run(PhonyArgParser(args, message))
+        tigersay = Tigersay()
+        tigersay.run(PhonyArgParser(args, message))
         out = sys.stdout.buf[:-1]
         sys.stdout = stdout
         return out
     
     
-    def browse(self, ponydir, restriction):
+    def browse(self, tigerdir, restriction):
         '''
-        Browse ponies
+        Browse tigers
         
-        @param  ponydir:str            The pony directory to browse
-        @param  restriction:list<str>  Restrictions on listed ponies, may be None
+        @param  tigerdir:str            The tiger directory to browse
+        @param  restriction:list<str>  Restrictions on listed tigers, may be None
         '''
         ## Call `stty` to determine the size of the terminal, this way is better than using python's ncurses
         termsize = None
@@ -257,75 +257,75 @@ class PonysayTool():
                 break
         (termh, termw) = termsize
         
-        ponies = set()
-        for ponyfile in os.listdir(ponydir):
-            if endswith(ponyfile, '.pony'):
-                ponyfile = ponyfile[:-5]
-                if ponyfile not in ponies:
-                    ponies.add(ponyfile)
+        tigers = set()
+        for tigerfile in os.listdir(tigerdir):
+            if endswith(tigerfile, '.tiger'):
+                tigerfile = tigerfile[:-5]
+                if tigerfile not in tigers:
+                    tigers.add(tigerfile)
         if restriction is not None:
-            oldponies = ponies
+            oldtigers = tigers
             logic = Metadata.makeRestrictionLogic(restriction)
-            ponies = set()
-            for pony in Metadata.restrictedPonies(ponydir, logic):
-                if (pony not in ponies) and (pony in oldponies):
-                    ponies.add(pony)
-            oldponies = ponies
-        ponies = list(ponies)
-        ponies.sort()
+            tigers = set()
+            for tiger in Metadata.restrictedTigers(tigerdir, logic):
+                if (tiger not in tigers) and (tiger in oldtigers):
+                    tigers.add(tiger)
+            oldtigers = tigers
+        tigers = list(tigers)
+        tigers.sort()
         
-        if len(ponies) == 0:
-            print('\033[1;31m%s\033[21m;39m' % 'No ponies... press Enter to exit.')
+        if len(tigers) == 0:
+            print('\033[1;31m%s\033[21m;39m' % 'No tigers... press Enter to exit.')
             input()
         
-        panelw = Backend.len(max(ponies, key = Backend.len))
+        panelw = Backend.len(max(tigers, key = Backend.len))
         panely = 0
         panelx = termw - panelw
         
         (x, y) = (0, 0)
         (oldx, oldy) = (None, None)
         (quotes, info) = (False, False)
-        (ponyindex, oldpony) = (0, None)
-        (pony, ponywidth, ponyheight) = (None, None, None)
+        (tigerindex, oldtiger) = (0, None)
+        (tiger, tigerwidth, tigerheight) = (None, None, None)
         
         stored = None
         while True:
-            printpanel = -2 if ponyindex != oldpony else oldpony
-            if (ponyindex != oldpony):
-                ponyindex %= len(ponies)
-                if ponyindex < 0:
-                    ponyindex += len(ponies)
-                oldpony = ponyindex
+            printpanel = -2 if tigerindex != oldtiger else oldtiger
+            if (tigerindex != oldtiger):
+                tigerindex %= len(tigers)
+                if tigerindex < 0:
+                    tigerindex += len(tigers)
+                oldtiger = tigerindex
                 
-                ponyfile = (ponydir + '/' + ponies[ponyindex] + '.pony').replace('//', '/')
-                pony = self.execPonysay({'-f' : ponyfile, '-W' : 'none', '-o' : None}).split('\n')
+                tigerfile = (tigerdir + '/' + tigers[tigerindex] + '.tiger').replace('//', '/')
+                tiger = self.execTigersay({'-f' : tigerfile, '-W' : 'none', '-o' : None}).split('\n')
                 
                 preprint = '\033[H\033[2J'
-                if pony[0].startswith(preprint):
-                    pony[0] = pony[0][len(preprint):]
-                ponyheight = len(pony)
-                ponywidth = Backend.len(max(pony, key = Backend.len))
+                if tiger[0].startswith(preprint):
+                    tiger[0] = tiger[0][len(preprint):]
+                tigerheight = len(tiger)
+                tigerwidth = Backend.len(max(tiger, key = Backend.len))
                 
                 AUTO_PUSH = '\033[01010~'
                 AUTO_POP  = '\033[10101~'
-                pony = '\n'.join(pony).replace('\n', AUTO_PUSH + '\n' + AUTO_POP)
+                tiger = '\n'.join(tiger).replace('\n', AUTO_PUSH + '\n' + AUTO_POP)
                 colourstack = ColourStack(AUTO_PUSH, AUTO_POP)
                 buf = ''
-                for c in pony:
+                for c in tiger:
                     buf += c + colourstack.feed(c)
-                pony = buf.replace(AUTO_PUSH, '').replace(AUTO_POP, '').split('\n')
+                tiger = buf.replace(AUTO_PUSH, '').replace(AUTO_POP, '').split('\n')
             
             if (oldx != x) or (oldy != y):
                 (oldx, oldy) = (x, y)
                 print('\033[H\033[2J', end='')
                 
-                def getprint(pony, ponywidth, ponyheight, termw, termh, px, py):
-                    ponyprint = pony
+                def getprint(tiger, tigerwidth, tigerheight, termw, termh, px, py):
+                    tigerprint = tiger
                     if py < 0:
-                        ponyprint = [] if -py > len(ponyprint) else ponyprint[-py:]
+                        tigerprint = [] if -py > len(tigerprint) else tigerprint[-py:]
                     elif py > 0:
-                        ponyprint = py * [''] + ponyprint
-                    ponyprint = ponyprint[:len(ponyprint) if len(ponyprint) < termh else termh]
+                        tigerprint = py * [''] + tigerprint
+                    tigerprint = tigerprint[:len(tigerprint) if len(tigerprint) < termh else termh]
                     def findcolumn(line, column):
                         if Backend.len(line) >= column:
                             return len(line)
@@ -334,47 +334,47 @@ class PonysayTool():
                             pos -= 1
                         return pos
                     if px < 0:
-                        ponyprint = [('' if -px > Backend.len(line) else line[findcolumn(line, -px):]) for line in ponyprint]
+                        tigerprint = [('' if -px > Backend.len(line) else line[findcolumn(line, -px):]) for line in tigerprint]
                     elif px > 0:
-                        ponyprint = [px * ' ' + line for line in ponyprint]
-                    ponyprint = [(line if Backend.len(line) <= termw else line[:findcolumn(line, termw)]) for line in ponyprint]
-                    ponyprint = ['\033[21;39;49;0m%s\033[21;39;49;0m' % line for line in ponyprint]
-                    return '\n'.join(ponyprint)
+                        tigerprint = [px * ' ' + line for line in tigerprint]
+                    tigerprint = [(line if Backend.len(line) <= termw else line[:findcolumn(line, termw)]) for line in tigerprint]
+                    tigerprint = ['\033[21;39;49;0m%s\033[21;39;49;0m' % line for line in tigerprint]
+                    return '\n'.join(tigerprint)
                 
                 if quotes:
-                    ponyquotes = None # TODO
-                    quotesheight = len(ponyquotes)
-                    quoteswidth = Backend.len(max(ponyquotes, key = Backend.len))
-                    print(getprint(ponyquotes, quoteswidth, quotesheight, termw, termh, x, y), end='')
+                    tigerquotes = None # TODO
+                    quotesheight = len(tigerquotes)
+                    quoteswidth = Backend.len(max(tigerquotes, key = Backend.len))
+                    print(getprint(tigerquotes, quoteswidth, quotesheight, termw, termh, x, y), end='')
                 elif info:
-                    ponyfile = (ponydir + '/' + ponies[ponyindex] + '.pony').replace('//', '/')
-                    ponyinfo = self.execPonysay({'-f' : ponyfile, '-W' : 'none', '-i' : None}).split('\n')
-                    infoheight = len(ponyinfo)
-                    infowidth = Backend.len(max(ponyinfo, key = Backend.len))
-                    print(getprint(ponyinfo, infowidth, infoheight, termw, termh, x, y), end='')
+                    tigerfile = (tigerdir + '/' + tigers[tigerindex] + '.tiger').replace('//', '/')
+                    tigerinfo = self.execTigersay({'-f' : tigerfile, '-W' : 'none', '-i' : None}).split('\n')
+                    infoheight = len(tigerinfo)
+                    infowidth = Backend.len(max(tigerinfo, key = Backend.len))
+                    print(getprint(tigerinfo, infowidth, infoheight, termw, termh, x, y), end='')
                 else:
-                    print(getprint(pony, ponywidth, ponyheight, panelx, termh, x + (panelx - ponywidth) // 2, y + (termh - ponyheight) // 2), end='')
+                    print(getprint(tiger, tigerwidth, tigerheight, panelx, termh, x + (panelx - tigerwidth) // 2, y + (termh - tigerheight) // 2), end='')
                     printpanel = -1
             
             if printpanel == -1:
                 cury = 0
-                for line in ponies[panely:]:
+                for line in tigers[panely:]:
                     cury += 1
-                    if os.path.islink((ponydir + '/' + line + '.pony').replace('//', '/')):
+                    if os.path.islink((tigerdir + '/' + line + '.tiger').replace('//', '/')):
                         line = '\033[34m%s\033[39m' % ((line + ' ' * panelw)[:panelw])
                     else:
                         line = (line + ' ' * panelw)[:panelw]
-                    print('\033[%i;%iH\033[%im%s\033[0m' % (cury, panelx + 1, 1 if panely + cury - 1 == ponyindex else 0, line), end='')
+                    print('\033[%i;%iH\033[%im%s\033[0m' % (cury, panelx + 1, 1 if panely + cury - 1 == tigerindex else 0, line), end='')
             elif printpanel >= 0:
-                for index in (printpanel, ponyindex):
+                for index in (printpanel, tigerindex):
                     cury = index - panely
                     if (0 <= cury) and (cury < termh):
-                        line = ponies[cury + panely]
-                        if os.path.islink((ponydir + '/' + line + '.pony').replace('//', '/')):
+                        line = tigers[cury + panely]
+                        if os.path.islink((tigerdir + '/' + line + '.tiger').replace('//', '/')):
                             line = '\033[34m%s\033[39m' % ((line + ' ' * panelw)[:panelw])
                         else:
                             line = (line + ' ' * panelw)[:panelw]
-                        print('\033[%i;%iH\033[%im%s\033[0m' % (cury, panelx + 1, 1 if panely + cury - 1 == ponyindex else 0, line), end='')
+                        print('\033[%i;%iH\033[%im%s\033[0m' % (cury, panelx + 1, 1 if panely + cury - 1 == tigerindex else 0, line), end='')
             
             sys.stdout.buffer.flush()
             if stored is None:
@@ -401,10 +401,10 @@ class PonysayTool():
             elif ord(d) == ord('L') - ord('@'): # recenter
                 recenter = True
             elif ord(d) == ord('P') - ord('@'): # previous
-                ponyindex -= 1
+                tigerindex -= 1
                 recenter = True
             elif ord(d) == ord('N') - ord('@'): # next
-                ponyindex += 1
+                tigerindex += 1
                 recenter = True
             elif ord(d) == ord('Q') - ord('@'):
                 break
@@ -434,7 +434,7 @@ class PonysayTool():
     
     def generateKMS(self):
         '''
-        Generate all kmsponies for the current TTY palette
+        Generate all kmstigers for the current TTY palette
         '''
         class PhonyArgParser():
             def __init__(self, key, value):
@@ -469,56 +469,56 @@ class PonysayTool():
         os.environ['TERM'] = 'linux'
         
         sys.stdout = StringInputStream()
-        ponysay = Ponysay()
-        ponysay.run(PhonyArgParser('--onelist', None))
-        stdponies = sys.stdout.buf[:-1].split('\n')
+        tigersay = Tigersay()
+        tigersay.run(PhonyArgParser('--onelist', None))
+        stdtigers = sys.stdout.buf[:-1].split('\n')
         
         sys.stdout = StringInputStream()
-        ponysay = Ponysay()
-        ponysay.run(PhonyArgParser('++onelist', None))
-        extraponies = sys.stdout.buf[:-1].split('\n')
+        tigersay = Tigersay()
+        tigersay.run(PhonyArgParser('++onelist', None))
+        extratigers = sys.stdout.buf[:-1].split('\n')
         
-        for pony in stdponies:
-            printerr('Genering standard kmspony: %s' % pony)
+        for tiger in stdtigers:
+            printerr('Genering standard kmstiger: %s' % tiger)
             sys.stderr.buffer.flush();
             sys.stdout = StringInputStream()
-            ponysay = Ponysay()
-            ponysay.run(PhonyArgParser('--pony', pony))
+            tigersay = Tigersay()
+            tigersay.run(PhonyArgParser('--tiger', tiger))
         
-        for pony in extraponies:
-            printerr('Genering extra kmspony: %s' % pony)
+        for tiger in extratigers:
+            printerr('Genering extra kmstiger: %s' % tiger)
             sys.stderr.buffer.flush();
             sys.stdout = StringInputStream()
-            ponysay = Ponysay()
-            ponysay.run(PhonyArgParser('++pony', pony))
+            tigersay = Tigersay()
+            tigersay.run(PhonyArgParser('++tiger', tiger))
         
         os.environ['TERM'] = term
         sys.stdout = stdout
     
     
-    def generateDimensions(self, ponydir, ponies = None):
+    def generateDimensions(self, tigerdir, tigers = None):
         '''
-        Generate pony dimension file for a directory
+        Generate tiger dimension file for a directory
         
-        @param  ponydir:str        The directory
-        @param  ponies:itr<str>?   Ponies to which to limit
+        @param  tigerdir:str        The directory
+        @param  tigers:itr<str>?   Tigers to which to limit
         '''
         dimensions = []
-        ponyset = None if (ponies is None) or (len(ponies) == 0) else set(ponies)
-        for ponyfile in os.listdir(ponydir):
-            if (ponyset is not None) and (ponyfile not in ponyset):
+        tigerset = None if (tigers is None) or (len(tigers) == 0) else set(tigers)
+        for tigerfile in os.listdir(tigerdir):
+            if (tigerset is not None) and (tigerfile not in tigerset):
                 continue
-            if ponyfile.endswith('.pony') and (ponyfile != '.pony'):
+            if tigerfile.endswith('.tiger') and (tigerfile != '.tiger'):
                 class PhonyArgParser():
                     def __init__(self, balloon):
                         self.argcount = 5
                         self.message = ''
-                        self.pony = (ponydir + '/' + ponyfile).replace('//', '/')
+                        self.tiger = (tigerdir + '/' + tigerfile).replace('//', '/')
                         self.balloon = balloon
                         self.opts = self
                     def __getitem__(self, key):
                         if key == '-f':
-                            return [self.pony]
+                            return [self.tiger]
                         if key == ('-W' if self.balloon else '-b'):
                             return [('none' if self.balloon else None)]
                         return None
@@ -541,17 +541,17 @@ class PonysayTool():
                     def isatty(self):
                         return True
                 sys.stdout = StringInputStream()
-                ponysay = Ponysay()
-                ponysay.run(PhonyArgParser(True))
-                printpony = sys.stdout.buf[:-1].split('\n')
-                ponyheight = len(printpony) - 2 # using fallback balloon
-                ponywidth = Backend.len(max(printpony, key = Backend.len))
-                ponysay = Ponysay()
-                ponysay.run(PhonyArgParser(False))
-                printpony = sys.stdout.buf[:-1].split('\n')
-                ponyonlyheight = len(printpony)
+                tigersay = Tigersay()
+                tigersay.run(PhonyArgParser(True))
+                printtiger = sys.stdout.buf[:-1].split('\n')
+                tigerheight = len(printtiger) - 2 # using fallback balloon
+                tigerwidth = Backend.len(max(printtiger, key = Backend.len))
+                tigersay = Tigersay()
+                tigersay.run(PhonyArgParser(False))
+                printtiger = sys.stdout.buf[:-1].split('\n')
+                tigeronlyheight = len(printtiger)
                 sys.stdout = stdout
-                dimensions.append((ponywidth, ponyheight, ponyonlyheight, ponyfile[:-5]))
+                dimensions.append((tigerwidth, tigerheight, tigeronlyheight, tigerfile[:-5]))
         (widths, heights, onlyheights) = ([], [], [])
         for item in dimensions:
             widths     .append((item[0], item[3]))
@@ -561,8 +561,8 @@ class PonysayTool():
             sorted(items, key = lambda item : item[0])
         for pair in ((widths, 'widths'), (heights, 'heights'), (onlyheights, 'onlyheights')):
             (items, dimfile) = pair
-            dimfile = (ponydir + '/' + dimfile).replace('//', '/')
-            ponies = [item[1] for item in items]
+            dimfile = (tigerdir + '/' + dimfile).replace('//', '/')
+            tigers = [item[1] for item in items]
             dims = []
             last = -1
             index = 0
@@ -575,22 +575,22 @@ class PonysayTool():
                 index += 1
             if last >= 0:
                 dims.append((last, index))
-            dims = ''.join([('%i/%i/' % (dim[0], len('/'.join(ponies[:dim[1]])))) for dim in dims])
-            data = '/' + str(len(dims)) + '/' + dims + '/'.join(ponies) + '/'
+            dims = ''.join([('%i/%i/' % (dim[0], len('/'.join(tigers[:dim[1]])))) for dim in dims])
+            data = '/' + str(len(dims)) + '/' + dims + '/'.join(tigers) + '/'
             with open(dimfile, 'wb') as file:
                 file.write(data.encode('utf8'))
                 file.flush()
     
     
-    def generateMetadata(self, ponydir, ponies = None):
+    def generateMetadata(self, tigerdir, tigers = None):
         '''
-        Generate pony metadata collection file for a directory
+        Generate tiger metadata collection file for a directory
         
-        @param  ponydir:str       The directory
-        @param  ponies:itr<str>?  Ponies to which to limit
+        @param  tigerdir:str       The directory
+        @param  tigers:itr<str>?  Tigers to which to limit
         '''
-        if not ponydir.endswith('/'):
-            ponydir += '/'
+        if not tigerdir.endswith('/'):
+            tigerdir += '/'
         def makeset(value):
             rc = set()
             bracket = 0
@@ -626,12 +626,12 @@ class PonysayTool():
                 rc.add(buf)
             return rc
         everything = []
-        ponyset = None if (ponies is None) or (len(ponies) == 0) else set(ponies)
-        for ponyfile in os.listdir(ponydir):
-            if (ponyset is not None) and (ponyfile not in ponyset):
+        tigerset = None if (tigers is None) or (len(tigers) == 0) else set(tigers)
+        for tigerfile in os.listdir(tigerdir):
+            if (tigerset is not None) and (tigerfile not in tigerset):
                 continue
-            if ponyfile.endswith('.pony') and (ponyfile != '.pony'):
-                with open(ponydir + ponyfile, 'rb') as file:
+            if tigerfile.endswith('.tiger') and (tigerfile != '.tiger'):
+                with open(tigerdir + tigerfile, 'rb') as file:
                     data = file.read().decode('utf8', 'replace')
                     data = [line.replace('\n', '') for line in data.split('\n')]
                 if data[0] != '$$$':
@@ -657,22 +657,22 @@ class PonysayTool():
                                 dset = data[key]
                                 for val in vals:
                                     dset.add(val)
-                everything.append((ponyfile[:-5], data))
+                everything.append((tigerfile[:-5], data))
         import pickle
-        with open((ponydir + '/metadata').replace('//', '/'), 'wb') as file:
+        with open((tigerdir + '/metadata').replace('//', '/'), 'wb') as file:
             pickle.dump(everything, file, -1)
             file.flush()
     
     
-    def editmeta(self, ponyfile):
+    def editmeta(self, tigerfile):
         '''
-        Edit a pony file's metadata
+        Edit a tiger file's metadata
         
-        @param  ponyfile:str  A pony file to edit
+        @param  tigerfile:str  A tiger file to edit
         '''
         (data, meta, image) = 3 * [None]
         
-        with open(ponyfile, 'rb') as file:
+        with open(tigerfile, 'rb') as file:
             data = file.read().decode('utf8', 'replace')
             data = [line.replace('\n', '') for line in data.split('\n')]
         
@@ -690,10 +690,10 @@ class PonysayTool():
         class PhonyArgParser():
             def __init__(self):
                 self.argcount = 5
-                self.message = ponyfile
+                self.message = tigerfile
                 self.opts = self
             def __getitem__(self, key):
-                if key == '-f':  return [ponyfile]
+                if key == '-f':  return [tigerfile]
                 if key == '-W':  return ['n']
                 return None
             def __contains__(self, key):
@@ -745,16 +745,16 @@ class PonysayTool():
             def isatty(self):
                 return True
         sys.stdout = StringInputStream()
-        ponysay = Ponysay()
-        ponysay.run(PhonyArgParser())
-        printpony = sys.stdout.buf[:-1].split('\n')
+        tigersay = Tigersay()
+        tigersay.run(PhonyArgParser())
+        printtiger = sys.stdout.buf[:-1].split('\n')
         sys.stdout = stdout
         
         preprint = '\033[H\033[2J'
-        if printpony[0].startswith(preprint):
-            printpony[0] = printpony[0][len(preprint):]
-        ponyheight = len(printpony) - len(ponyfile.split('\n')) + 1 - 2 # using fallback balloon
-        ponywidth = Backend.len(max(printpony, key = Backend.len))
+        if printtiger[0].startswith(preprint):
+            printtiger[0] = printtiger[0][len(preprint):]
+        tigerheight = len(printtiger) - len(tigerfile.split('\n')) + 1 - 2 # using fallback balloon
+        tigerwidth = Backend.len(max(printtiger, key = Backend.len))
         
         ## Call `stty` to determine the size of the terminal, this way is better than using python's ncurses
         termsize = None
@@ -767,18 +767,18 @@ class PonysayTool():
         
         AUTO_PUSH = '\033[01010~'
         AUTO_POP  = '\033[10101~'
-        modprintpony = '\n'.join(printpony).replace('\n', AUTO_PUSH + '\n' + AUTO_POP)
+        modprinttiger = '\n'.join(printtiger).replace('\n', AUTO_PUSH + '\n' + AUTO_POP)
         colourstack = ColourStack(AUTO_PUSH, AUTO_POP)
         buf = ''
-        for c in modprintpony:
+        for c in modprinttiger:
             buf += c + colourstack.feed(c)
-        modprintpony = buf.replace(AUTO_PUSH, '').replace(AUTO_POP, '')
+        modprinttiger = buf.replace(AUTO_PUSH, '').replace(AUTO_POP, '')
         
-        printpony = [('\033[21;39;49;0m%s%s\033[21;39;49;0m' % (' ' * (termsize[1] - ponywidth), line)) for line in modprintpony.split('\n')]
+        printtiger = [('\033[21;39;49;0m%s%s\033[21;39;49;0m' % (' ' * (termsize[1] - tigerwidth), line)) for line in modprinttiger.split('\n')]
         
         
         print(preprint, end='')
-        print('\n'.join(printpony), end='')
+        print('\n'.join(printtiger), end='')
         print('\033[H', end='')
         print('Please see the info manual for details on how to fill out this form')
         print()
@@ -803,10 +803,10 @@ class PonysayTool():
         
         fields = standardfields[:-1] + fields + [standardfields[-1]]
         
-        def saver(ponyfile, ponyheight, ponywidth, data, image):
+        def saver(tigerfile, tigerheight, tigerwidth, data, image):
             class Saver():
-                def __init__(self, ponyfile, ponyheight, ponywidth, data, image):
-                    (self.ponyfile, self.ponyheight, self.ponywidth, self.data, self.image) = (ponyfile, ponyheight, ponywidth, data, image)
+                def __init__(self, tigerfile, tigerheight, tigerwidth, data, image):
+                    (self.tigerfile, self.tigerheight, self.tigerwidth, self.data, self.image) = (tigerfile, tigerheight, tigerwidth, data, image)
                 def __call__(self): # functor
                     comment = self.data['comment']
                     comment = ('\n' + comment + '\n').replace('\n$$$\n', '\n\\$$$\n')[:-1]
@@ -823,24 +823,24 @@ class PonysayTool():
                         for value in values.split('\n'):
                             meta.append(key + ': ' + value)
                     
-                    meta.append('WIDTH: ' + str(self.ponywidth))
-                    meta.append('HEIGHT: ' + str(self.ponyheight))
+                    meta.append('WIDTH: ' + str(self.tigerwidth))
+                    meta.append('HEIGHT: ' + str(self.tigerheight))
                     # TODO auto fill in BALLOON {TOP,BOTTOM}
                     meta.append(comment)
                     meta = '\n'.join(meta)
-                    ponydata = '$$$\n' + meta + '\n$$$\n' + '\n'.join(self.image)
+                    tigerdata = '$$$\n' + meta + '\n$$$\n' + '\n'.join(self.image)
                     
-                    with open(self.ponyfile, 'wb') as file:
-                        file.write(ponydata.encode('utf8'))
+                    with open(self.tigerfile, 'wb') as file:
+                        file.write(tigerdata.encode('utf8'))
                         file.flush()
-            return Saver(ponyfile, ponyheight, ponywidth, data, image)
+            return Saver(tigerfile, tigerheight, tigerwidth, data, image)
         
-        textarea = TextArea(fields, data, 1, 3, termsize[1] - ponywidth, termsize[0] - 2, termsize)
-        textarea.run(saver(ponyfile, ponyheight, ponywidth, data, image))
+        textarea = TextArea(fields, data, 1, 3, termsize[1] - tigerwidth, termsize[0] - 2, termsize)
+        textarea.run(saver(tigerfile, tigerheight, tigerwidth, data, image))
 
 
 
-class TextArea(): # TODO support small screens  (This is being work on in GNU-Pony/featherweight)
+class TextArea(): # TODO support small screens  (This is being work on in GNU-Tiger/featherweight)
     '''
     GNU Emacs alike text area
     '''
@@ -1206,14 +1206,14 @@ Whether stderr is piped
 '''
 
 
-usage_program = '\033[34;1mponysay-tool\033[21;39m'
+usage_program = '\033[34;1mtigersay-tool\033[21;39m'
 
 usage = '\n'.join(['%s %s' % (usage_program, '(--help | --version | --kms)'),
-                   '%s %s' % (usage_program, '(--edit | --edit-rm) \033[33mPONY-FILE\033[39m'),
-                   '%s %s' % (usage_program, '--edit-stash \033[33mPONY-FILE\033[39m > \033[33mSTASH-FILE\033[39m'),
-                   '%s %s' % (usage_program, '--edit-apply \033[33mPONY-FILE\033[39m < \033[33mSTASH-FILE\033[39m'),
-                   '%s %s' % (usage_program, '(--dimensions | --metadata) \033[33mPONY-DIR\033[39m'),
-                   '%s %s' % (usage_program, '--browse \033[33mPONY-DIR\033[39m [-r \033[33mRESTRICTION\033[39m]*'),
+                   '%s %s' % (usage_program, '(--edit | --edit-rm) \033[33mTIGER-FILE\033[39m'),
+                   '%s %s' % (usage_program, '--edit-stash \033[33mTIGER-FILE\033[39m > \033[33mSTASH-FILE\033[39m'),
+                   '%s %s' % (usage_program, '--edit-apply \033[33mTIGER-FILE\033[39m < \033[33mSTASH-FILE\033[39m'),
+                   '%s %s' % (usage_program, '(--dimensions | --metadata) \033[33mTIGER-DIR\033[39m'),
+                   '%s %s' % (usage_program, '--browse \033[33mTIGER-DIR\033[39m [-r \033[33mRESTRICTION\033[39m]*'),
                ])
 
 usage = usage.replace('\033[', '\0')
@@ -1224,8 +1224,8 @@ usage = usage.replace('\0', '\033[')
 '''
 Argument parsing
 '''
-opts = ArgParser(program     = 'ponysay-tool',
-                 description = 'Tool chest for ponysay',
+opts = ArgParser(program     = 'tigersay-tool',
+                 description = 'Tool chest for tigersay',
                  usage       = usage,
                  longdescription = None)
 
@@ -1234,20 +1234,20 @@ opts.add_argumentless(['--no-term-init']) # for debugging
 opts.add_argumentless(['-h', '--help'],                          help = 'Print this help message.')
 opts.add_argumentless(['+h', '++help', '--help-colour'],         help = 'Print this help message with colours even if piped.')
 opts.add_argumentless(['-v', '--version'],                       help = 'Print the version of the program.')
-opts.add_argumentless(['--kms'],                                 help = 'Generate all kmsponies for the current TTY palette')
-opts.add_argumented(  ['--dimensions'],     arg = 'PONY-DIR',    help = 'Generate pony dimension file for a directory')
-opts.add_argumented(  ['--metadata'],       arg = 'PONY-DIR',    help = 'Generate pony metadata collection file for a directory')
-opts.add_argumented(  ['-b', '--browse'],   arg = 'PONY-DIR',    help = 'Browse ponies in a directory')
+opts.add_argumentless(['--kms'],                                 help = 'Generate all kmstigers for the current TTY palette')
+opts.add_argumented(  ['--dimensions'],     arg = 'TIGER-DIR',    help = 'Generate tiger dimension file for a directory')
+opts.add_argumented(  ['--metadata'],       arg = 'TIGER-DIR',    help = 'Generate tiger metadata collection file for a directory')
+opts.add_argumented(  ['-b', '--browse'],   arg = 'TIGER-DIR',    help = 'Browse tigers in a directory')
 opts.add_argumented(  ['-r', '--restrict'], arg = 'RESTRICTION', help = 'Metadata based restriction for --browse')
-opts.add_argumented(  ['--edit'],           arg = 'PONY-FILE',   help = 'Edit a pony file\'s metadata')
-opts.add_argumented(  ['--edit-rm'],        arg = 'PONY-FILE',   help = 'Remove metadata from a pony file')
-opts.add_argumented(  ['--edit-apply'],     arg = 'PONY-FILE',   help = 'Apply metadata from stdin to a pony file')
-opts.add_argumented(  ['--edit-stash'],     arg = 'PONY-FILE',   help = 'Print applyable metadata from a pony file')
+opts.add_argumented(  ['--edit'],           arg = 'TIGER-FILE',   help = 'Edit a tiger file\'s metadata')
+opts.add_argumented(  ['--edit-rm'],        arg = 'TIGER-FILE',   help = 'Remove metadata from a tiger file')
+opts.add_argumented(  ['--edit-apply'],     arg = 'TIGER-FILE',   help = 'Apply metadata from stdin to a tiger file')
+opts.add_argumented(  ['--edit-stash'],     arg = 'TIGER-FILE',   help = 'Print applyable metadata from a tiger file')
 
 unrecognised = not opts.parse()
 '''
 Whether at least one unrecognised option was used
 '''
 
-PonysayTool(args = opts)
+TigersayTool(args = opts)
 

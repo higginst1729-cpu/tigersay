@@ -4,14 +4,14 @@ en="en_GB-ise-w_accents"
 
 info()
 {
-    if [ -f "./manuals/ponysay.texinfo" ]; then
-	aspell --lang="$en" check "./manuals/ponysay.texinfo"
-        git add "./manuals/ponysay.texinfo"
-    elif [ -f "../manuals/ponysay.texinfo" ]; then
-	aspell --lang="$en" check "../manuals/ponysay.texinfo"
-        git add "../manuals/ponysay.texinfo"
+    if [ -f "./manuals/tigersay.texinfo" ]; then
+	aspell --lang="$en" check "./manuals/tigersay.texinfo"
+        git add "./manuals/tigersay.texinfo"
+    elif [ -f "../manuals/tigersay.texinfo" ]; then
+	aspell --lang="$en" check "../manuals/tigersay.texinfo"
+        git add "../manuals/tigersay.texinfo"
     else
-	echo "spell.sh: unable to find document: ponysay.texinfo" >&2
+	echo "spell.sh: unable to find document: tigersay.texinfo" >&2
 	exit -1
     fi
 }

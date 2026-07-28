@@ -1,13 +1,13 @@
-Contributions to ponysay is greatly appreciated.
+Contributions to tigersay is greatly appreciated.
 
 -- Populate Equestria --
 
-Ponysay will always need contributors to draw ponies
-both from My Little Pony: Friendship is Magic and
-other My Little Pony shows and fan media.
+Tigersay will always need contributors to draw tigers
+both from My Little Tiger: Friendship is Magic and
+other My Little Tiger shows and fan media.
 
 For a guide on this matter please refer to the info
-[PDF] manual section Contributing::Providing Ponies.
+[PDF] manual section Contributing::Providing Tigers.
 
 
 -- Maintain the Canterlot Library --
@@ -36,7 +36,7 @@ correction are appreciated as well.
 
 -- Make new magic spells and improve existing ones --
 
-If you want to make contributions to the pony code
+If you want to make contributions to the tiger code
 itself, just make a pull request, their are much,
 style-wise, to think about. However, please try to
 document every new method, function and class in the

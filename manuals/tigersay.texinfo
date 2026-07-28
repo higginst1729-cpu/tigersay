@@ -1,8 +1,8 @@
 \input texinfo   @c -*-texinfo-*-
 
 @c %**start of header
-@setfilename ponysay.info
-@settitle Ponysay
+@setfilename tigersay.info
+@settitle Tigersay
 @afourpaper
 @documentencoding UTF-8
 @documentlanguage en
@@ -16,11 +16,11 @@
 
 @dircategory Miscellaneous
 @direntry
-* ponysay: (ponysay).                Ponies for your terminal
+* tigersay: (tigersay).                Tigers for your terminal
 @end direntry
 
 @copying
-This manual is for ponysay
+This manual is for tigersay
 (version @value{VERSION}).
 
 Copyright @copyright{} 2012-2016 Mattias Andrée, et al.
@@ -37,18 +37,18 @@ Texts. A copy of the license is included in the section entitled
 
 @ifnottex
 @node Top
-@top Ponysay: ponies for your terminal
+@top Tigersay: tigers for your terminal
 @insertcopying
 @end ifnottex
 
 @titlepage
-@title Ponysay
-@c@subtitle Cowsay reimplementation for ponies.
-@c@subtitle Ponies for your terminal.
-@c@subtitle Infesting your terminal with ponies.
-@c@subtitle Surviving the zombiepony takeover.
+@title Tigersay
+@c@subtitle Cowsay reimplementation for tigers.
+@c@subtitle Tigers for your terminal.
+@c@subtitle Infesting your terminal with tigers.
+@c@subtitle Surviving the zombietiger takeover.
 @subtitle Making your terminal about 20 % cooler.
-@subtitle Covers ponysay version @value{VERSION}.
+@subtitle Covers tigersay version @value{VERSION}.
 @c ** start of front page image **
 @c If print make a pdf or hard copy with the front cover
 @c you may or may not want to remove this.
@@ -67,25 +67,25 @@ Texts. A copy of the license is included in the section entitled
 @contents
 
 @menu
-* Overview::                    Brief overview of @command{ponysay}.
-* Invoking ponysay::            How to run @command{ponysay}.
-* Advanced usage::              Advanced usage of @command{ponysay}.
-* Environment variables::       Getting more from @command{ponysay} with environment variables.
-* Optional features::           Get the most out of @command{ponysay} with optional features.
-* Pony metadata::               Metadata tags in the pony files.
-* The tool chest::              Extra Ponysay commands for other stuff than printing ponies.
+* Overview::                    Brief overview of @command{tigersay}.
+* Invoking tigersay::            How to run @command{tigersay}.
+* Advanced usage::              Advanced usage of @command{tigersay}.
+* Environment variables::       Getting more from @command{tigersay} with environment variables.
+* Optional features::           Get the most out of @command{tigersay} with optional features.
+* Tiger metadata::               Metadata tags in the tiger files.
+* The tool chest::              Extra Tigersay commands for other stuff than printing tigers.
 * Limitations::                 Known limitations that may not be that easy to overcome.
 * Problems and requests::       External bugs, report issues and making requests.
-* Dependencies::                Ponysay's dependencies.
-* Installing::                  How to install @command{ponysay}.
-* Inner workings::              Useful information for those whom want to help hack @command{ponysay}.
+* Dependencies::                Tigersay's dependencies.
+* Installing::                  How to install @command{tigersay}.
+* Inner workings::              Useful information for those whom want to help hack @command{tigersay}.
 * Contributing::                Useful information for those whom want to help improve the world.
 * Distributing::                Useful information for OS package repository package maintainers.
 * Terminology::                 Terminology.
-* Change log::                  Differences between the version of @command{ponysay}.
-* Ponysay contributors::        Ponysay contributors.
-* Ponysay license::             Copying and sharing ponysay.
-* GNU General Public License::  Ponysay's license.
+* Change log::                  Differences between the version of @command{tigersay}.
+* Tigersay contributors::        Tigersay contributors.
+* Tigersay license::             Copying and sharing tigersay.
+* GNU General Public License::  Tigersay's license.
 * GNU Free Documentation License::  Copying and sharing this manual.
 * Concept and program index::   Concept and program index.
 * Variable and option index::   Variable and option index.
@@ -93,28 +93,28 @@ Texts. A copy of the license is included in the section entitled
 @detailmenu
  --- The Detailed Node Listing ---
 
-Advanced usage of @command{ponysay}.
+Advanced usage of @command{tigersay}.
 
 * Extra information::           Displaying extra information.
 * Fortune cookies::             Displaying with fortune cookies.
 * Ponification::                Ponify your fortune cookies.
 * Running on TTY::              Running on TTY (Linux VT).
 * Running on screen and tmux::  Running on @command{screen} and @command{tmux}.
-* ~/.ponysayrc::                Using the @file{~/.ponysayrc} file.
-* Narcissistic ponies::         Getting ponies to think of themself.
+* ~/.tigersayrc::                Using the @file{~/.tigersayrc} file.
+* Narcissistic tigers::         Getting tigers to think of themself.
 
 Optional features
 
-* KMS ponies::                  Improved TTY support under KMS support.
+* KMS tigers::                  Improved TTY support under KMS support.
 
 The tool chest
 
-* Fill KMS cache::              Pre-generate kmsponies to your cache.
-* Metadata pasting::            Copy, remove, stash and apply stashed pony metadata.
-* Editing metadata::            Editing the metadata in a pony file.
-* Metadata collections::        Generate pony metadata collection files.
-* Dimension files::             Generate pony dimension files.
-* Pony browsing::               Browse ponies or find a pony based on metadata.
+* Fill KMS cache::              Pre-generate kmstigers to your cache.
+* Metadata pasting::            Copy, remove, stash and apply stashed tiger metadata.
+* Editing metadata::            Editing the metadata in a tiger file.
+* Metadata collections::        Generate tiger metadata collection files.
+* Dimension files::             Generate tiger dimension files.
+* Tiger browsing::               Browse tigers or find a tiger based on metadata.
 
 Limitations
 
@@ -125,15 +125,15 @@ Limitations
 Problems and requests
 
 * External bugs::               Known external bugs.
-* Reporting bugs::              Reporting bugs and issues in ponysay.
-* Requesting ponies::           Requesting inclusion of your favourite ponies.
+* Reporting bugs::              Reporting bugs and issues in tigersay.
+* Requesting tigers::           Requesting inclusion of your favourite tigers.
 
 Dependencies
 
 * Required runtime dependencies::  Required runtime dependencies.
 * Optional runtime dependencies::  Optional runtime dependencies.
 * Package building dependencies::  Package building dependencies.
-* Dependencies for pony providers::  Dependencies for pony providers.
+* Dependencies for tiger providers::  Dependencies for tiger providers.
 
 Installing
 
@@ -158,9 +158,9 @@ Package repositories
 
 Inner workings
 
-* Pony anatomy::                Anatomy of pony files.
-* Pony metadata extension::     Metadata in pony files.
-* Pony quote infrastructure::   Pony quote infrastructure.
+* Tiger anatomy::                Anatomy of tiger files.
+* Tiger metadata extension::     Metadata in tiger files.
+* Tiger quote infrastructure::   Tiger quote infrastructure.
 * Balloon style files::         Balloon style files.
 * Printing in TTY with KMS::    Printing in TTY with KMS support.
 * Truncation::                  Output truncation.
@@ -170,8 +170,8 @@ Inner workings
 
 Contributing
 
-* Providing ponies::            Providing ponies.
-* Pony naming guildlines::      Suggestions on how to name your pony files.
+* Providing tigers::            Providing tigers.
+* Tiger naming guildlines::      Suggestions on how to name your tiger files.
 
 @end detailmenu
 @end menu
@@ -180,45 +180,45 @@ Contributing
 @chapter Overview
 @cindex overview
 
-@command{ponysay} displays an image of a My Little Pony pony saying a message
-provided by the user in a terminal, or a quote from the show My Little Pony:
-Friendship is Magic (MLP:FiM). Historically @command{ponysay} was a wrapper
+@command{tigersay} displays an image of a My Little Tiger tiger saying a message
+provided by the user in a terminal, or a quote from the show My Little Tiger:
+Friendship is Magic (MLP:FiM). Historically @command{tigersay} was a wrapper
 for cowsay, but has since version 2.1 become an independent reimplementation
 of @command{cowsay}.
 
 If a message is not provided, e.g. by piping, it accepts standard input.
-The pony quoting the given message is printed on standard output.
+The tiger quoting the given message is printed on standard output.
 
-@command{ponythink} is to @command{ponysay} as @command{cowthink} is to
+@command{tigerthink} is to @command{tigersay} as @command{cowthink} is to
 @command{cowsay}.
 
-@command{ponysay} is generally used to decorate your terminal with a random
-pony from a shell start-up script. But if you know anypony else who likes ponies
-you can always make screen-shots of @command{ponysay --q} executions and
+@command{tigersay} is generally used to decorate your terminal with a random
+tiger from a shell start-up script. But if you know anytiger else who likes tigers
+you can always make screen-shots of @command{tigersay --q} executions and
 communicate that way over e-mail.
 
 
 
 
-@node Invoking ponysay
-@chapter Invoking @command{ponysay}
+@node Invoking tigersay
+@chapter Invoking @command{tigersay}
 @cindex invoking
 @cindex options
 @cindex arguments
-@pindex @command{ponythink}
+@pindex @command{tigerthink}
 
-The format for running the @command{ponysay} program is:
+The format for running the @command{tigersay} program is:
 
 @example
-ponysay [@var{option}...] [--] [@var{message}]
-ponythink [@var{option}...] [--] [@var{message}]
+tigersay [@var{option}...] [--] [@var{message}]
+tigerthink [@var{option}...] [--] [@var{message}]
 @end example
 
-Running @command{ponysay} will print a speech balloon, @command{ponythink} will
-print a thought balloon. Otherwise @command{ponysay} and @command{ponythink} is
+Running @command{tigersay} will print a speech balloon, @command{tigerthink} will
+print a thought balloon. Otherwise @command{tigersay} and @command{tigerthink} is
 the same thing.
 
-@command{ponysay} supports the following options:
+@command{tigersay} supports the following options:
 
 @table @option
 
@@ -245,15 +245,15 @@ Show summary of options, and use colours even if stdout is piped.
 @opindex @option{--version}
 Show version of program.
 
-@item -f PONY
-@itemx --file PONY
-@itemx --pony PONY
+@item -f TIGER
+@itemx --file TIGER
+@itemx --tiger TIGER
 @opindex @option{-f}
 @opindex @option{--file}
-@opindex @option{--pony}
-Specify the pony that should printed, this can either be a file name or a pony
-name printed by @command{ponysay -l}. This option can be used multiple times to
-specify a set of ponies from which one will be selected randomly. If no pony is
+@opindex @option{--tiger}
+Specify the tiger that should printed, this can either be a file name or a tiger
+name printed by @command{tigersay -l}. This option can be used multiple times to
+specify a set of tigers from which one will be selected randomly. If no tiger is
 specified one will be selected randomly.
 
 @cindex @command{util-say}
@@ -264,95 +264,95 @@ specified one will be selected randomly.
 If you have @command{util-say} installed, you can use .png-files as the
 arguments for this options.
 
-In versions earlier than version 2.0, the if the pony were a file name it had to
-include a `@code{/}'. This is not longer required and any existing pony name
+In versions earlier than version 2.0, the if the tiger were a file name it had to
+include a `@code{/}'. This is not longer required and any existing tiger name
 supersedes file names.
 
-@item +f PONY
-@itemx ++file PONY
-@itemx ++pony PONY
+@item +f TIGER
+@itemx ++file TIGER
+@itemx ++tiger TIGER
 @opindex @option{+f}
 @opindex @option{++file}
-@opindex @option{++pony}
-Just as @option{+f}, but it uses extra (non-MLP:FiM) ponies instead of standard
-(MLP:FiM) ponies
+@opindex @option{++tiger}
+Just as @option{+f}, but it uses extra (non-MLP:FiM) tigers instead of standard
+(MLP:FiM) tigers
 
-@item -F PONY
-@itemx --any-file PONY
-@itemx --anyfile PONY
-@itemx --any-pony PONY
-@itemx --anypony PONY
+@item -F TIGER
+@itemx --any-file TIGER
+@itemx --anyfile TIGER
+@itemx --any-tiger TIGER
+@itemx --anytiger TIGER
 @opindex @option{-F}
 @opindex @option{--any-file}
 @opindex @option{--anyfile}
-@opindex @option{--any-pony}
-@opindex @option{--anypony}
+@opindex @option{--any-tiger}
+@opindex @option{--anytiger}
 This option combines @option{-f} and @option{+f}.
 
-@item -q PONY
-@itemx --quote PONY
+@item -q TIGER
+@itemx --quote TIGER
 @opindex @option{-q}
 @opindex @option{--quote}
 @cindex quotes
-@cindex pony quotes
-By using this option, a pony will be printed with quotes from her in
-My Little Pony: Friendship is Magic. The pony will be selected randomly,
-unless at least one pony is added as an argument to @option{-q}. If one or more
-ponies are added as an argument to @option{-q}, the pony will be selected
-randomly from that set of ponies. This option requires the extension
-@command{ponyquotes4ponysay}, which is included by default since version 1.2.
+@cindex tiger quotes
+By using this option, a tiger will be printed with quotes from her in
+My Little Tiger: Friendship is Magic. The tiger will be selected randomly,
+unless at least one tiger is added as an argument to @option{-q}. If one or more
+tigers are added as an argument to @option{-q}, the tiger will be selected
+randomly from that set of tigers. This option requires the extension
+@command{tigerquotes4tigersay}, which is included by default since version 1.2.
 
-The argument can be a file name, but only if it ends with @file{.pony}.
+The argument can be a file name, but only if it ends with @file{.tiger}.
 
-@item --f [PONY...]
-@itemx --files [PONY...]
-@itemx --ponies [PONY...]
+@item --f [TIGER...]
+@itemx --files [TIGER...]
+@itemx --tigers [TIGER...]
 @opindex @option{--f}
 @opindex @option{--files}
-@opindex @option{--ponies}
+@opindex @option{--tigers}
 Variadic variant of @option{-f}, meaning that all arguments added after this one
 will parsed as an argument to this option. Additionally, those options are added
 to @option{-f}.
 
-@item ++f [PONY...]
-@itemx ++files [PONY...]
-@itemx ++ponies [PONY...]
+@item ++f [TIGER...]
+@itemx ++files [TIGER...]
+@itemx ++tigers [TIGER...]
 @opindex @option{++f}
 @opindex @option{++files}
-@opindex @option{++ponies}
+@opindex @option{++tigers}
 Variadic variant of @option{+f}, meaning that all arguments added after this one
 will parsed as an argument to this option. Additionally, those options are added
 to @option{+f}.
 
 An important feature of this options, is that you can but it in the end of the
-command line, without any argument to get a random non-MLP:FiM pony. However,
+command line, without any argument to get a random non-MLP:FiM tiger. However,
 altough it is not nice, since version 3.0, @option{+f} can also be unargumented
 if at the end of the command line.
 
-@item --F [PONY...]
-@itemx --any-files [PONY...]
-@itemx --anyfiles [PONY...]
-@itemx --any-ponies [PONY...]
-@itemx --anyponies [PONY...]
+@item --F [TIGER...]
+@itemx --any-files [TIGER...]
+@itemx --anyfiles [TIGER...]
+@itemx --any-tigers [TIGER...]
+@itemx --anytigers [TIGER...]
 @opindex @option{--F}
 @opindex @option{--any-file}
 @opindex @option{--anyfile}
-@opindex @option{--any-pony}
-@opindex @option{--anypony}
+@opindex @option{--any-tiger}
+@opindex @option{--anytiger}
 This option combines @option{--f} and @option{++f}.
 
-@item --q [PONY...]
-@itemx --quotes [PONY...]
+@item --q [TIGER...]
+@itemx --quotes [TIGER...]
 @opindex @option{--q}
 @opindex @option{--quotes}
 @cindex quotes
-@cindex pony quotes
+@cindex tiger quotes
 Variadic variant of @option{-q}, meaning that all arguments added after this one
 will parsed as an argument to this option. Additionally, those options are added
 to @option{-q}.
 
 An important feature of this options, is that you can but it in the end of the
-command line, without any argument to get a quote from any pony with a quote.
+command line, without any argument to get a quote from any tiger with a quote.
 However, altough it is not nice, since version 3.0, @option{-q} can also be
 unargumented if at the end of the command line.
 
@@ -363,7 +363,7 @@ unargumented if at the end of the command line.
 @opindex @option{--bubble}
 @opindex @option{--balloon}
 Specify the balloon style that should used, this can either be a file name or a
-balloon name printed by @option{ponysay -B}. This option can be used multiple
+balloon name printed by @option{tigersay -B}. This option can be used multiple
 times to specify a set of styles from which one will be selected randomly. If no
 balloon style is specified a fallback style will be used.
 
@@ -381,7 +381,7 @@ the width of the terminal is used.
 
 @code{n} and @code{i} is case insensitive, so you may use @code{N} and @code{I}
 instead. Additionally, typo correction is for QWERTY (and QWERTZ) and Dvorak is
-built in to @command{ponysay}; the nearest key, either to the left or to the
+built in to @command{tigersay}; the nearest key, either to the left or to the
 right, depending on which hand is used to press the key, is also allowed.
 
 @item -c
@@ -401,7 +401,7 @@ messages.
 @itemx --list
 @opindex @option{-l}
 @opindex @option{--list}
-Lists all installed ponies. The ponies which have quotes, i.e. can be used with
+Lists all installed tigers. The tigers which have quotes, i.e. can be used with
 the @option{-q} option, will be marked by being printed in bold or bright
 (depending on the terminal.)
 
@@ -411,17 +411,17 @@ the @option{-q} option, will be marked by being printed in bold or bright
 @opindex @option{-L}
 @opindex @option{--symlist}
 @opindex @option{--altlist}
-Lists all installed ponies. The ponies which have quotes, i.e. can be used with
+Lists all installed tigers. The tigers which have quotes, i.e. can be used with
 the @option{-q} option, will be marked by being printed in bold or bright
 (depending on the terminal.) This options differs from @option{-l} by printing
-alternative names (symbolic links) inside brackets after their target ponies.
+alternative names (symbolic links) inside brackets after their target tigers.
 
 @item +l
 @itemx ++list
 @opindex @option{+l}
 @opindex @option{++list}
-Just as @option{-l}, except it lists extra (non-MLP:FiM) ponies instead of
-standard (MLP:FiM) ponies.
+Just as @option{-l}, except it lists extra (non-MLP:FiM) tigers instead of
+standard (MLP:FiM) tigers.
 
 @item +L
 @itemx ++symlist
@@ -429,8 +429,8 @@ standard (MLP:FiM) ponies.
 @opindex @option{+L}
 @opindex @option{++symlist}
 @opindex @option{++altlist}
-Just as @option{-L}, except it lists extra (non-MLP:FiM) ponies instead of
-standard (MLP:FiM) ponies.
+Just as @option{-L}, except it lists extra (non-MLP:FiM) tigers instead of
+standard (MLP:FiM) tigers.
 
 @item -B
 @itemx --bubblelist
@@ -444,7 +444,7 @@ Prints a list of all balloon styles.
 @itemx --all
 @opindex @option{-A}
 @opindex @option{--all}
-List all ponies, MLP:FiM and non-MLP:FiM, in this case the first list are
+List all tigers, MLP:FiM and non-MLP:FiM, in this case the first list are
 MLP:FiM and the second are non-MLP:FiM.
 
 @item +A
@@ -455,62 +455,62 @@ MLP:FiM and the second are non-MLP:FiM.
 @opindex @option{++all}
 @opindex @option{--symall}
 @opindex @option{--altall}
-List all ponies names, including alternatives, these from MLP:FiM and
+List all tigers names, including alternatives, these from MLP:FiM and
 non-MLP:FiM. The first list are the MLP:FiM and the second one are non-MLP:FiM.
 
 @item -o
-@itemx --pony-only
-@itemx --ponyonly
+@itemx --tiger-only
+@itemx --tigeronly
 @opindex @option{-o}
-@opindex @option{--pony-only}
-@opindex @option{--ponyonly}
-Print just the pony, nothing else like the speech balloon. Naturally the
-@command{ponysay} will not wait for a message from stdin.
+@opindex @option{--tiger-only}
+@opindex @option{--tigeronly}
+Print just the tiger, nothing else like the speech balloon. Naturally the
+@command{tigersay} will not wait for a message from stdin.
 
 @item -i
 @itemx --info
 @opindex @option{-i}
 @opindex @option{--info}
-By adding this flag you will get a metadata for a pony printed, rather than
-the pony itself. The output will beformated with bold tag names. The output
+By adding this flag you will get a metadata for a tiger printed, rather than
+the tiger itself. The output will beformated with bold tag names. The output
 will be wrapped according to the @option{-W} option.
 
 @item +i
 @itemx ++info
 @opindex @option{+i}
 @opindex @option{++info}
-This works just like the @option{-i} option, except the pony will use the output
+This works just like the @option{-i} option, except the tiger will use the output
 has her message rather that just print that information.
 
 @item -r RESTRICTION
 @itemx --restrict RESTRICTION
 @opindex @option{-r}
 @opindex @option{--restrict}
-This option is used to restrict which ponies can be randomly select based one
+This option is used to restrict which tigers can be randomly select based one
 their metadata. The restrict is given is disjunctive normal form, and can
 hence express any logical combination, however only for tags with one entry.
 For tags with multiple values all values are tested and of one of them passes
 a test passes.
 
 The argument for @option{--restrict} is a @code{+} separated list of values
-that all must be satisfied for a pony to be qualified for random selection.
+that all must be satisfied for a tiger to be qualified for random selection.
 The option @option{--restrict} can be used multiply times, only one of them
-need to be satisfied for a pony to qualified for random selection.
+need to be satisfied for a tiger to qualified for random selection.
 
 A value in the argument is a combination of the tag name and tag value on
 the form @code{NAME=VALUE}. Additionally if the tag names ends with a question
 mark (@code{?}) the tag is satsified if the tag is missing; if the value starts
 with a bang (@code{!}) the test is inverted. Using just a bang means that the
-test passes for and only for all ponies with the tag definied; using the
-question mark and a empty value means that the test passes for all ponies;
+test passes for and only for all tigers with the tag definied; using the
+question mark and a empty value means that the test passes for all tigers;
 finally, using the question mark and just a bang for the value means that the
-test passes for and only for all ponies without the tag definied.
+test passes for and only for all tigers without the tag definied.
 
 For most shells, if not all, trick to not need to use disjunctive normal form
 is to use @code{@{ @}}. For example if you use
 @option{--restrict=@{eye=@{blue,green,cyan@}+coat=@{black,grey@},coat=white@}}
-(note that there is no whitespaces) means that only ponies with white coat
-will be randomly selected as will as ponies with black or grey coat provided
+(note that there is no whitespaces) means that only tigers with white coat
+will be randomly selected as will as tigers with black or grey coat provided
 that they have either blue, green or cyan eyes.
 
 @item -X
@@ -570,10 +570,10 @@ Just like @option{--colour}, but it only colours the balloon link.
 @opindex @option{--colour-message}
 Just like @option{--colour}, but it only colours the message.
 
-@item --colour-pony ANSI-COLOUR
-@opindex @option{--colour-pony}
-Just like @option{--colour}, but it colours the pony. This colouring has no
-effect ony regular pony files, as it has its own colouring.
+@item --colour-tiger ANSI-COLOUR
+@opindex @option{--colour-tiger}
+Just like @option{--colour}, but it colours the tiger. This colouring has no
+effect ony regular tiger files, as it has its own colouring.
 
 @item --colour-wrap
 @itemx --colour-hyphen ANSI-COLOUR
@@ -587,20 +587,20 @@ without @code{0} or @code{39}, the default @code{31} is presistent.
 
 @opindex @var{message}
 If neither @option{-q} is used nor any @var{message} is specified,
-@command{ponysay} will read the message from stdin (standard input); however,
+@command{tigersay} will read the message from stdin (standard input); however,
 if no arguments are used and nothing is piped to stdin, a help message will be
-printed. If you want to use @command{ponysay} without arguments and enter the
-message by hand, you can run @code{cat | ponysay}.
+printed. If you want to use @command{tigersay} without arguments and enter the
+message by hand, you can run @code{cat | tigersay}.
 
-@cindex @file{best.pony}
-If no pony is selected, @command{ponysay} will look for a @file{best.pony} file,
-this file should be a symbolic link to the pony you want as a default.
+@cindex @file{best.tiger}
+If no tiger is selected, @command{tigersay} will look for a @file{best.tiger} file,
+this file should be a symbolic link to the tiger you want as a default.
 If it is not a symbolic link, @option{-q} cannot determine which quotes to use.
 
 
 
 @node Advanced usage
-@chapter Advanced usage of @command{ponysay}.
+@chapter Advanced usage of @command{tigersay}.
 @cindex advanced usage
 
 @menu
@@ -609,8 +609,8 @@ If it is not a symbolic link, @option{-q} cannot determine which quotes to use.
 * Ponification::                Ponify your fortune cookies.
 * Running on TTY::              Running on TTY (Linux VT).
 * Running on screen and tmux::  Running on @command{screen} and @command{tmux}.
-* ~/.ponysayrc::                Using the @file{~/.ponysayrc} file.
-* Narcissistic ponies::         Getting ponies to think of themself.
+* ~/.tigersayrc::                Using the @file{~/.tigersayrc} file.
+* Narcissistic tigers::         Getting tigers to think of themself.
 @end menu
 
 
@@ -621,15 +621,15 @@ If it is not a symbolic link, @option{-q} cannot determine which quotes to use.
 @cindex extra information
 @cindex verbose mode
 @pindex @command{tee}
-If file descriptor 3 is definied when @command{ponysay} is executed, extra
+If file descriptor 3 is definied when @command{tigersay} is executed, extra
 information is printed to it. The printed information includes the name of the
-pony file, the name of the balloon style file, and if definied in the pony
+tiger file, the name of the balloon style file, and if definied in the tiger
 file, file meta data and comment.
 
 In most shells, a file descriptor 3 can defined using @command{3> FILE}, and
 linked to stderr using @command{3>&2}. For example, you can print the
-information to @file{~/info} by running @command{ponysay I\'m just the cutest
-pony! 3> ~/info}.
+information to @file{~/info} by running @command{tigersay I\'m just the cutest
+tiger! 3> ~/info}.
 
 The message is not stored this way, for that you can use @command{tee}.
 However, if you use @option{-q} the quote file is printed to file descriptor 3.
@@ -645,10 +645,10 @@ However, if you use @option{-q} the quote file is printed to file descriptor 3.
 
 If you have @command{fortune} installed -- this program may be named
 @command{fortune-mod} in your GNU/Linux distributions package repository --
-you can run @code{fortune | ponysay} to get a random pony reading a random
+you can run @code{fortune | tigersay} to get a random tiger reading a random
 fortune cookie.
 
-By adding @code{fortune | ponysay} to the end [easiest way] of your
+By adding @code{fortune | tigersay} to the end [easiest way] of your
 @file{~/.bashrc} -- or equivalent for your shell if you do not use GNU Bash
 (standard shell for most distributions now a days) -- you will get the effect
 described in the previous paragraph every time you open a terminal.
@@ -658,17 +658,17 @@ described in the previous paragraph every time you open a terminal.
 @section Ponification
 @cindex ponification
 @cindex text ponification
-@pindex @command{ponypipe}
+@pindex @command{tigerpipe}
 
 You can ponify messages (i.e. replaces words search as `everyone' with
-`everypony') by using @code{fortune | ponypipe} instead of using
-@command{fortune}. @command{ponypipe} can be downloaded from
-@url{https://github.com/maandree/ponypipe}. Alternatively you can use
+`everytiger') by using @code{fortune | tigerpipe} instead of using
+@command{fortune}. @command{tigerpipe} can be downloaded from
+@url{https://github.com/maandree/tigerpipe}. Alternatively you can use
 @command{pinkie} (or @command{pinkiepie}), which can be downloaded from
 @url{https://github.com/maandree/pinkie-pie}, which is just
-@code{fortune | ponypipe}. There is also a large @command{sed} script, similar
-to @command{ponypipe}: @url{http://www.reddit.com/r/mylittlelinux/comments/srixi/using_ponysay_with_a_ponified_fortune_warning/}
-However I think @command{ponypipe} as better at replacing words than the
+@code{fortune | tigerpipe}. There is also a large @command{sed} script, similar
+to @command{tigerpipe}: @url{http://www.reddit.com/r/mylittlelinux/comments/srixi/using_tigersay_with_a_ponified_fortune_warning/}
+However I think @command{tigerpipe} as better at replacing words than the
 @command{sed} script, but I haven't used the script so I wouldn't know for sure.
 
 
@@ -680,18 +680,18 @@ However I think @command{ponypipe} as better at replacing words than the
 @cindex @file{~/.bashrc}
 
 If you use TTY and have a custom colour palette, you should also add to your
-@file{~/.bashrc}, before @code{fortune | ponysay}:
+@file{~/.bashrc}, before @code{fortune | tigersay}:
 @cartouche
 @example
 [ "$TERM" = "linux" ] &&
-    function ponysay
-    @{   /usr/bin/ponysay "$@@"
+    function tigersay
+    @{   /usr/bin/tigersay "$@@"
         #RESET PALETTE HERE
     @}
 @end example
 @end cartouche
 
-You should read more about this in @ref{KMS ponies}.
+You should read more about this in @ref{KMS tigers}.
 
 
 @node Running on screen and tmux
@@ -702,7 +702,7 @@ You should read more about this in @ref{KMS ponies}.
 
 @command{screen} and @command{tmux} will adapt ANSI colour escape sequences
 to your terminal's capabilities. This means that if your terminal reports
-itself as @code{xterm} in @env{$TERM} ponies will lose their colours; they
+itself as @code{xterm} in @env{$TERM} tigers will lose their colours; they
 will only use the lower 16 colours instead of the top 240 colours. By default,
 almost all X terminals, including @command{xterm} and @command{mate-terminal}
 reports themselves as @code{xterm} in @env{$TERM}, and some reports their
@@ -730,64 +730,64 @@ Alternatively, you can run @command{tmux} with the option @option{-2}:
 supports 256 colours.
 
 
-@node ~/.ponysayrc
-@section @file{~/.ponysayrc}
-@cindex @file{~/.ponysayrc}
+@node ~/.tigersayrc
+@section @file{~/.tigersayrc}
+@cindex @file{~/.tigersayrc}
 @cindex environment variables
 
-If you have the file @file{~/.ponysayrc} (@file{.ponysayrc} in your home
+If you have the file @file{~/.tigersayrc} (@file{.tigersayrc} in your home
 directory, the home directory can be spoofed by changing the system
-environment @env{HOME},) the first thing @command{ponysay} does is running that
+environment @env{HOME},) the first thing @command{tigersay} does is running that
 file. This can be used for modifing environment variables
 (see @ref{Environment variables}). For your convience this can be done by
-modifing the map @code{env}. The code in @file{~/.ponysayrc} must be written
+modifing the map @code{env}. The code in @file{~/.tigersayrc} must be written
 in Python 3.
 
-For example if you want to set the @env{PONYSAY_SHELL_LINES} to 5, but only 1 if
-you are using Linux VT (TTY), your @file{~/.ponysayrc} may look like this:
+For example if you want to set the @env{TIGERSAY_SHELL_LINES} to 5, but only 1 if
+you are using Linux VT (TTY), your @file{~/.tigersayrc} may look like this:
 @cartouche
 @example
 if env[TERM] == 'linux':
-    env[PONYSAY_SHELL_LINES] = 1
+    env[TIGERSAY_SHELL_LINES] = 1
 else:
-    env[PONYSAY_SHELL_LINES] = 5
+    env[TIGERSAY_SHELL_LINES] = 5
 @end example
 @end cartouche
 
-You can examine the source code of @command{ponysay} to figure out some nice
+You can examine the source code of @command{tigersay} to figure out some nice
 hacking you may want to do, everything in the source code can be used directly
-as long as it is defined before @file{~/.ponysayrc} is interpreted.
+as long as it is defined before @file{~/.tigersayrc} is interpreted.
 
-@file{~/.ponysayrc} is a fallback for @file{~/.config/ponysay/ponysayrc},
-which in turn is a fallback for @file{$@{XDG_CONFIG_HOME@}/ponysay/ponysayrc}.
-If neither of those exist, @file{/etc/ponysayrc} is used if that exists.
+@file{~/.tigersayrc} is a fallback for @file{~/.config/tigersay/tigersayrc},
+which in turn is a fallback for @file{$@{XDG_CONFIG_HOME@}/tigersay/tigersayrc}.
+If neither of those exist, @file{/etc/tigersayrc} is used if that exists.
 
 
-@node Narcissistic ponies
-@section Narcissistic ponies
-@cindex narcissistic ponies
+@node Narcissistic tigers
+@section Narcissistic tigers
+@cindex narcissistic tigers
 
 The following will not work if you have line breaks in you file names, but if
 you do have that, you may want to rethink that as it will usually cause
 problems for programs, especially for shell scripts.
 
-The command @command{__pony=$(ponysay -o 3>&1 1>/dev/null | grep ^pony\ file: |
-sed -e s/^pony\ file:\ //g) && (ponysay -of "$__pony" | ponythink -Wn -f "$__pony")}
-will give you a pony thinking of herself. The command works on GNU Bash, but may
+The command @command{__tiger=$(tigersay -o 3>&1 1>/dev/null | grep ^tiger\ file: |
+sed -e s/^tiger\ file:\ //g) && (tigersay -of "$__tiger" | tigerthink -Wn -f "$__tiger")}
+will give you a tiger thinking of herself. The command works on GNU Bash, but may
 not work on less POSIX compatible shells. It works by first getting a random
-pony and then uses the extra information printed to the file descriptor 3 (see
+tiger and then uses the extra information printed to the file descriptor 3 (see
 @ref{Extra information}) to fetch the file name with help of @command{grep} and
 @command{sed}. The file name is stored in a shell variable. It then the pipes
-output from one execution of ponysay into the second, using the stored file
+output from one execution of tigersay into the second, using the stored file
 name in both. This does not work on FISH shell because of POSIX incompatibility.
 
-Ponysay can use just about anything as a message because it quarantines the
+Tigersay can use just about anything as a message because it quarantines the
 message's ANSI escape sequences, including colour. And is Unicode aware
 (including combining characters) and ANSI escape sequence aware.
 
-Naturally this means that you can also make ponies think of eachother,
-for example: @command{ponysay -f rarity -b round 'My little Spiky-wiky' |
-ponythink -f spikefloat -b unicode -W n}
+Naturally this means that you can also make tigers think of eachother,
+for example: @command{tigersay -f rarity -b round 'My little Spiky-wiky' |
+tigerthink -f spikefloat -b unicode -W n}
 
 
 
@@ -796,50 +796,50 @@ ponythink -f spikefloat -b unicode -W n}
 @cindex environment variables
 @cindex truncation
 
-@command{ponysay} supports the follow environment variables:
+@command{tigersay} supports the follow environment variables:
 
 @table @env
-@item PONYSAY_BOTTOM
-@vindex @env{PONYSAY_BOTTOM}
+@item TIGERSAY_BOTTOM
+@vindex @env{TIGERSAY_BOTTOM}
 @cindex TTY
 @cindex Linux VT
 Under TTY (Linux VT), if the output is larger the the screen's height, only
 the beginning is printed, leaving two blank lines. If you want the bottom
-to be printed rather the the beginning you can export @env{PONYSAY_BOTTOM}
+to be printed rather the the beginning you can export @env{TIGERSAY_BOTTOM}
 with the value @code{yes}, @code{y} or @code{1}.
 
-@item PONYSAY_SHELL_LINES
-@vindex @env{PONYSAY_SHELL_LINES}
+@item TIGERSAY_SHELL_LINES
+@vindex @env{TIGERSAY_SHELL_LINES}
 @cindex TTY
 @cindex Linux VT
 Under TTY (Linux VT), if the output is larger than the screen's height, two
 lines are left blank. If you want more, or less, blank lines you can export
-@env{PONYSAY_SHELL_LINES} with the value of how many blank lines you want.
+@env{TIGERSAY_SHELL_LINES} with the value of how many blank lines you want.
 Naturally this takes effect eve n if the output is not actually larger than
 the screen.
 
-@item PONYSAY_FULL_WIDTH
-@vindex @env{PONYSAY_FULL_WIDTH}
-You can export @env{PONYSAY_FULL_WIDTH} with the value @code{yes}, @code{y}
+@item TIGERSAY_FULL_WIDTH
+@vindex @env{TIGERSAY_FULL_WIDTH}
+You can export @env{TIGERSAY_FULL_WIDTH} with the value @code{yes}, @code{y}
 or @code{1}, if you do not want the output to be truncated on the width to
 fit the terminal.
 
-@item PONYSAY_TRUNCATE_HEIGHT
-@vindex @env{PONYSAY_TRUNCATE_HEIGHT}
-Export @env{PONYSAY_TRUNCATE_HEIGHT} with the value @code{yes}, @code{y}
+@item TIGERSAY_TRUNCATE_HEIGHT
+@vindex @env{TIGERSAY_TRUNCATE_HEIGHT}
+Export @env{TIGERSAY_TRUNCATE_HEIGHT} with the value @code{yes}, @code{y}
 or @code{1}, if you want to truncate the output on the height even if you
-are not running @command{ponysay} under TTY.
+are not running @command{tigersay} under TTY.
 
-@item PONYSAY_UCS_ME
-@vindex @env{PONYSAY_UCS_ME}
+@item TIGERSAY_UCS_ME
+@vindex @env{TIGERSAY_UCS_ME}
 @cindex UCS
 @cindex Universal Character Set
 @cindex Unicode
 @cindex ASCII
-Export @env{PONYSAY_UCS_ME} with the value @code{yes}, @code{y} or @code{1},
-if you want [simulated] symlink to pony files using Universal Character Set
-in their names. Otherwise pony files uses only ASCII. If you want to remove
-the ASCII:ised names export @env{PONYSAY_UCS_ME} with the value @code{harder},
+Export @env{TIGERSAY_UCS_ME} with the value @code{yes}, @code{y} or @code{1},
+if you want [simulated] symlink to tiger files using Universal Character Set
+in their names. Otherwise tiger files uses only ASCII. If you want to remove
+the ASCII:ised names export @env{TIGERSAY_UCS_ME} with the value @code{harder},
 @code{h} or @code{2} instead.
 
 If you have not enabled this, UCS names are not usable, suggested or listed.
@@ -847,49 +847,49 @@ If you use @code{yes} UCS names will be usable, suggested and listed. If you
 use @code{harder} ASCII:ised names will not be suggested or listed, but they
 will still be usable.
 
-@item @env{PONYSAY_KMS_PALETTE}
-@itemx @env{PONYSAY_KMS_PALETTE_CMD}
-@vindex @env{PONYSAY_KMS_PALETTE}
-@vindex @env{PONYSAY_KMS_PALETTE_CMD}
+@item @env{TIGERSAY_KMS_PALETTE}
+@itemx @env{TIGERSAY_KMS_PALETTE_CMD}
+@vindex @env{TIGERSAY_KMS_PALETTE}
+@vindex @env{TIGERSAY_KMS_PALETTE_CMD}
 @cindex TTY
 @pindex Linux VT
-@cindex kmsponies
+@cindex kmstigers
 @cindex KMS
 @cindex kernel mode setting
 
-@env{PONYSAY_KMS_PALETTE} or @env{PONYSAY_KMS_PALETTE_CMD} is used to tell
-ponysay how your TTY palette looks, this feature lets you get the best images
+@env{TIGERSAY_KMS_PALETTE} or @env{TIGERSAY_KMS_PALETTE_CMD} is used to tell
+tigersay how your TTY palette looks, this feature lets you get the best images
 in TTY if you have Kernel Mode Setting (KMS) support.
 
-See @ref{KMS ponies} for information on how to use this.
+See @ref{KMS tigers} for information on how to use this.
 
-@item @env{PONYSAY_TYPO_LIMIT}
-@vindex @env{PONYSAY_TYPO_LIMIT}
+@item @env{TIGERSAY_TYPO_LIMIT}
+@vindex @env{TIGERSAY_TYPO_LIMIT}
 @cindex auto correction
 @cindex typo correction
 @cindex spello correction
 
-ponysay is able to auto correct misspelled pony names and balloon style name.
+tigersay is able to auto correct misspelled tiger names and balloon style name.
 Without consideration for transpositioning, the distance between two words are
 measured in the number of edits needed to get from one word to the other, with
 weighting on some character changes used to favour spellos over typos.
 
 By default if the weighted distance is greater than 5 for the closest words,
 auto correction ignored. This limit can be changed by exporting the limit to
-@env{PONYSAY_TYPO_LIMIT}; setting the limit to zero will disable auto
+@env{TIGERSAY_TYPO_LIMIT}; setting the limit to zero will disable auto
 correction.
 
-@item @env{PONYSAY_WRAP_HYPHEN}
-@vindex @env{PONYSAY_WRAP_HYPHEN}
+@item @env{TIGERSAY_WRAP_HYPHEN}
+@vindex @env{TIGERSAY_WRAP_HYPHEN}
 @cindex wrapping
 
-You can export what ponysay should use instead of a hyphen when wrapping
+You can export what tigersay should use instead of a hyphen when wrapping
 messages. The hythen is red by default, if you want to change the colour or
 other formating, should should do so using the option
 @option{--colour-hyphen} (@option{--colour-wrap}).
 
-@item @env{PONYSAY_WRAP_LIMIT}
-@vindex @env{PONYSAY_WRAP_LIMIT}
+@item @env{TIGERSAY_WRAP_LIMIT}
+@vindex @env{TIGERSAY_WRAP_LIMIT}
 @cindex wrapping
 
 Defines how long a word mush be to be hyphenated. This is used for to wrap words
@@ -897,12 +897,12 @@ that are long so the output gets as pretty as possible. This s not the only
 condition under which a word can be hyphenated, it can also be hyphenated if
 the word cannot fit otherwise. The default value is 8.
 
-@item @env{PONYSAY_WRAP_EXCEED}
-@vindex @env{PONYSAY_WRAP_EXCEED}
+@item @env{TIGERSAY_WRAP_EXCEED}
+@vindex @env{TIGERSAY_WRAP_EXCEED}
 @cindex wrapping
 
 Defines how much a word must exceed the wrapping point to be hyphenated.
-This setting is used togather with @env{PONYSAY_WRAP_LIMIT}.
+This setting is used togather with @env{TIGERSAY_WRAP_LIMIT}.
 The default value is 5.
 @end table
 
@@ -915,29 +915,29 @@ The default value is 5.
 @cindex optional dependencies
 
 @menu
-* KMS ponies::                  Improved TTY support under KMS support.
+* KMS tigers::                  Improved TTY support under KMS support.
 @end menu
 
 
-@node KMS ponies
-@section KMS ponies
-@cindex kmsponies
+@node KMS tigers
+@section KMS tigers
+@cindex kmstigers
 @cindex TTY
 @pindex Linux VT
 @cindex KMS
 @cindex kernel mode setting
 @cindex environment variables
-@vindex @env{PONYSAY_KMS_PALETTE}
-@vindex @env{PONYSAY_KMS_PALETTE_CMD}
+@vindex @env{TIGERSAY_KMS_PALETTE}
+@vindex @env{TIGERSAY_KMS_PALETTE_CMD}
 @cindex @file{.bashrc}
 @cindex @file{~/.bashrc}
 @cindex cache
-@cindex @file{/var/cache/ponysay}
-@cindex @file{~/.cache/ponysay}
+@cindex @file{/var/cache/tigersay}
+@cindex @file{~/.cache/tigersay}
 
-KMS ponies is an optional feature that required that you have
-@command{util-say>=3} (@command{util-say<2} for @command{ponysay<2.1} and
-@command{util-say<3} for @command{ponysay<3}) installed. It lets TTY users that
+KMS tigers is an optional feature that required that you have
+@command{util-say>=3} (@command{util-say<2} for @command{tigersay<2.1} and
+@command{util-say<3} for @command{tigersay<3}) installed. It lets TTY users that
 have a custom TTY colour palette and KMS support get best TTY images that can be
 display at the current state of the art. KMS is supported on most computers, but
 due to lack of published specifications Nvidia drivers does not support KMS.
@@ -948,9 +948,9 @@ drivers and correct KMS support.
 
 To use this feature your @file{~/.bashrc} (or equivalent for your shell) must
 keep track of your colour palette; it is not possible for a program to ask to
-terminal. Either the shell should export a palette string to @env{$PONYSAY_KMS_PALETTE}
+terminal. Either the shell should export a palette string to @env{$TIGERSAY_KMS_PALETTE}
 or you should export a command to can get the palette string to
-@env{$PONYSAY_KMS_PALETTE_CMD}. The palette string should be the stream which
+@env{$TIGERSAY_KMS_PALETTE_CMD}. The palette string should be the stream which
 sets the colour palette to the terminal when @command{echo}:ed; preferably,
 to increase speed and reduce cache usage, it should be consistent every time
 it is exported for every colours palette. So you may want to keep it sorted,
@@ -963,61 +963,61 @@ palette to what you set it to last time in the terminal, named
 @cartouche
 @example
 [ "$TERM" = "linux" ] &&
-    function ponysay
-    @{   export PONYSAY_KMS_PALETTE="$(reset-palette)"
-        exec ponysay "$@@"
+    function tigersay
+    @{   export TIGERSAY_KMS_PALETTE="$(reset-palette)"
+        exec tigersay "$@@"
     @}
 @end example
 @end cartouche
 
-KMS ponies uses @file{/var/cache/ponysay/} or, if missing,
-@file{~/.cache/ponysay/} for cache space.
+KMS tigers uses @file{/var/cache/tigersay/} or, if missing,
+@file{~/.cache/tigersay/} for cache space.
 
 You may also want to read @ref{Fill KMS cache}.
 
 
 
-@node Pony metadata
-@chapter Pony metadata
-@cindex pony metadata
+@node Tiger metadata
+@chapter Tiger metadata
+@cindex tiger metadata
 @cindex metadata
 @cindex tags, metadata
 @cindex comments, metadata
-@cindex pony tags, metadata
-@cindex pony comments, metadata
+@cindex tiger tags, metadata
+@cindex tiger comments, metadata
 
-Pony files can contain metadata tags and a multiline comment.
+Tiger files can contain metadata tags and a multiline comment.
 The following are the standard tags (comma separated lists may
 have whitespace surrounding the comma [@code{,}]):
 
 @table @var
 @item GROUP NAME
 @vindex @var{GROUP NAME}
-If a pony file contains multiple ponies, it @emph{should} have a
+If a tiger file contains multiple tigers, it @emph{should} have a
 @var{GROUP NAME} tag. The tag is a comma seperated list of the recognised
-names of the ponies as a groups, if the list is empty the tag value must be
+names of the tigers as a groups, if the list is empty the tag value must be
 @code{(none)}. An officiallity tag should be added to each name.
 
 @item NAME
 @vindex @var{NAME}
-Every pony file should have this tag, one entry for each pony on the file.
-The value of the tag @emph{must} be the pony's most common name as used on
-the TV show (or other source). If the pony's name have not been mentioned
+Every tiger file should have this tag, one entry for each tiger on the file.
+The value of the tag @emph{must} be the tiger's most common name as used on
+the TV show (or other source). If the tiger's name have not been mentioned
 the value must be @code{(not mentioned)}.
 
 @item OTHER NAMES
 @vindex @var{OTHER NAMES}
-If a pony in the pony file has other names then the one in @var{NAME} it
-@emph{should} have this take for this pony. Any pony in the file (in case of
-multiple ponies) that do not need this tag should use the value @code{(none)}.
+If a tiger in the tiger file has other names then the one in @var{NAME} it
+@emph{should} have this take for this tiger. Any tiger in the file (in case of
+multiple tigers) that do not need this tag should use the value @code{(none)}.
 
 The tag is a comma seperated list of alternative (to @var{NAME} names for the
-pony, each name should have an officiallity tag.
+tiger, each name should have an officiallity tag.
 
 @item APPEARANCE
 @vindex @var{APPEARANCE}
-This tag specifies in which episode the pony first appeared. It reasonable to
-specify it even for ponies that appears in every episode.
+This tag specifies in which episode the tiger first appeared. It reasonable to
+specify it even for tigers that appears in every episode.
 
 For uniformity the format @code{S%sE%e %t [%P]} is recommended; @code{[ ]}
 denotes and optional part, optional in the sence that it does not apply the
@@ -1044,18 +1044,18 @@ and tags (which the part number is) may be added if required.
 
 @item KIND
 @vindex @var{KIND}
-This tag decribes what kind of pony a pony is, it is a comma seperated lower
+This tag decribes what kind of tiger a tiger is, it is a comma seperated lower
 case list, and it cannot be empty, by it can be (but shouldn't) skipped for
-every pony in the image.
+every tiger in the image.
 
 Every fitting value should be used, however an alicorn (also known as alacorn,
 winged unicorn, acorn, pegasus unicorn, unipeg, unisus, horned pegasus,
 wing-horn, allacorn, cerapter pterippus, aquillacorn, pegasos aithiopikos,
 alate unicorns, or pegacorn (really all those name has been used throw history
 to define a unicorn with wing or pegasus with a horn)) should have the values
-@code{alicorn} and @code{pony}, but neither @code{pegasus} nor @code{unicorn}
-or another of the possible therms mentioned. Earth ponies should have the value 
-@code{pony} and @code{earth} not @code{earth pony}.
+@code{alicorn} and @code{tiger}, but neither @code{pegasus} nor @code{unicorn}
+or another of the possible therms mentioned. Earth tigers should have the value 
+@code{tiger} and @code{earth} not @code{earth tiger}.
 
 The standard values are (you may use other ones if fitting):
 @itemize @bullet
@@ -1066,54 +1066,54 @@ For pegasi like @file{fluttershy}.
 @item @code{alicorn}
 For Alicorn, Winged pegasus, Pegacorn, etc. like @file{celestia}.
 @item @code{earth}
-For earth ponies like @file{applejack}.
-@item @code{pony}
+For earth tigers like @file{applejack}.
+@item @code{tiger}
 As a generic in case of unknow or sujetable like @file{headlesshorse}.
 @item @code{changeling}
 Changeling like @file{queenchrysalis} or @file{thorax}.
 @item @code{crystal}
-Any cristal pony like @file{twilightcrystal} or animal in they crystal 
+Any cristal tiger like @file{twilightcrystal} or animal in they crystal 
 form like @file{spikecrystal}.
-@item @code{seapony}
-Any seapony or by extenssion an orcapony from either novel, movies, comics, 
+@item @code{seatiger}
+Any seatiger or by extenssion an orcatiger from either novel, movies, comics, 
 the series or the fandom like @file{sealyra}.
 @item @code{breezie}
 Breezies showed on the series or movies, this kind is based on the G3 
 breezies, but with they unique traits like speak in a nordic accent; 
-examples are @file{seabreeze} or @file{twilightbreezie} from main ponydir.
+examples are @file{seabreeze} or @file{twilightbreezie} from main tigerdir.
 @item @code{animal}
 Applies to Spike and any other animal.
 @item @code{item}
 Applies to @file{tom} and Pinkamina's imaginary friends.
-@item @code{batpony} 
-Applies to @file{royalnightguard} and others bat winged pony a like 
-creatures, @emph{Word of good} say these ponies are a different species 
+@item @code{battiger} 
+Applies to @file{royalnightguard} and others bat winged tiger a like 
+creatures, @emph{Word of good} say these tigers are a different species 
 but merchandice call them @code{pegasus}, so you need use 
-@code{pegasus} and @code{batpony} comma separated one each other for 
+@code{pegasus} and @code{battiger} comma separated one each other for 
 uniformity.
 For other side @file{flutterbat} is just @file{flutershy} plus a fuit 
-bat but not a natural @code{batpony} so this tag shall not be with she.
+bat but not a natural @code{battiger} so this tag shall not be with she.
 @end itemize
 
 @item GROUP
 @vindex @var{GROUP}
 
-This tag decribes which groups a pony classifies under, it is a comma
+This tag decribes which groups a tiger classifies under, it is a comma
 seperated lower case list, and it cannot be empty, by it can be (but shouldn't)
-skipped for every pony in the image.
+skipped for every tiger in the image.
 
 The standard values are (you may use other ones if fitting):
 @itemize @bullet
 @item @code{mare}
-Adult female pony.
+Adult female tiger.
 @item @code{stallion}
-Adult male pony.
+Adult male tiger.
 @item @code{filly}
-Female pony child.
+Female tiger child.
 @item @code{colt}
-Male pony child.
+Male tiger child.
 @item @code{baby}
-Baby ponies like @file{poundcake}.
+Baby tigers like @file{poundcake}.
 @item @code{dragon}
 Dragons (Spike, Crakle, Ember, Basil and the other dragons).
 @item @code{mane}
@@ -1121,17 +1121,17 @@ The mane characters (also known as main characters [unponified] or protagonists)
 @item @code{wildlife}
 Wildlife, for example timberwolfs.
 @item @code{pet}
-A pony's pet, Spike does not count because Twilight does not play with him
-during pony–pet play dates.
+A tiger's pet, Spike does not count because Twilight does not play with him
+during tiger–pet play dates.
 @item @code{royal}
-Royal pony, either by birth, marriage, or conquer (i.e. the old school style).
+Royal tiger, either by birth, marriage, or conquer (i.e. the old school style).
 Shining Armour is royal by marriage, but his biological family doesn't become
 royal by this, and Twilight Sparkle is because Princess Celestia give that 
 tittle because she fullfilled they destiny.
 @item @code{griffon}
 Aplies to griffon (also called griffin) like Gilda and others.
 @item @code{villain}
-Villains, normally minions to antagonists or recurring bad ponies. 
+Villains, normally minions to antagonists or recurring bad tigers. 
 Applies to changelings.
 @item @code{antagonist}
 (applies to: Nightmare Moon, Gilda, Discord, Chrysalis, Sombra, Tirek)
@@ -1158,16 +1158,16 @@ under this group, as they are not too important to be considered tritagonists
 (as of seasson 3).
 @item @code{voiced} (only used together with background)
 Only @code{background} characters can be @code{voiced}. The additional
-requirement is that they have said something (ponies comics can also be voiced,
+requirement is that they have said something (tigers comics can also be voiced,
 in this case they need a minimal of one big dialoge text).
 @item @code{imaginary}
-Imaginary ponies (or other animal), in this group classify Tom and Pinkamina's
+Imaginary tigers (or other animal), in this group classify Tom and Pinkamina's
 imaginary friends for example.
 @end itemize
 
 @item BALLOON
 @vindex @var{BALLOON}
-For each balloon in the file (a pony file can have more than one balloon, but
+For each balloon in the file (a tiger file can have more than one balloon, but
 that is not common) their should one tag entry. There are four values that
 can be used:
 @itemize @bullet
@@ -1177,30 +1177,30 @@ The common setup, the balloon is at the top of the image
 The balloon is at the bottom of the image 
 @item @code{right}
 The balloon is neither at the top or at the bottom of the image, but is
-placed to the right of the pony
+placed to the right of the tiger
 @item @code{inside}
 The balloon is somewhere as inside the image
 @end itemize
 
 @item LINK ON
 @vindex @var{LINK ON}
-Files with only one pony @emph{should not} use this tag. Specifies to which pony
+Files with only one tiger @emph{should not} use this tag. Specifies to which tiger
 the link is connected, it is a number, starting from 1.
 
 If a file contains Fluttershy and Pinkie (in that order, i.e. Pinkie is to the
 right of or below Fluttershy) and the link is connected to Pinkie, than the
 value should be 2.
 
-In the rare case that the file contains multiple links (and multi ponies), the
+In the rare case that the file contains multiple links (and multi tigers), the
 metadata should contains multiple entries of this tag, one entry for each link
 sorted in the order of the linkes placement in the image, in the same way
-ponies are ordered.
+tigers are ordered.
 
 @item LINK
 @vindex @var{LINK}
 In the rare case that the file contains multiple links the metadata should
 contains multiple entries of this tag, one entry for each link sorted in the
-order of the linkes placement in the image, in the same way ponies are ordered.
+order of the linkes placement in the image, in the same way tigers are ordered.
 
 The value for this tag must be either @code{regular} or @code{mirrored}.
 @code{regular} applies to linkes with NNE–SSW (@code{\}) direction.
@@ -1210,21 +1210,21 @@ in version 3.0.1 only @file{rainbowdrag} uses this.
 @item COAT
 @vindex @var{COAT}
 The name of the colour (as best estimated by you), in lowercase, that the
-pony's coat have. If the creature is (for example) a dragon, the colour of the
+tiger's coat have. If the creature is (for example) a dragon, the colour of the
 scales is used. Common colour names are preferable. Only one colour should be
 named, but the name may describe a colour combination.
 
 @item MANE
 @vindex @var{MANE}
 The name of the colour (as best estimated by you), in lowercase, that the
-pony's mane have. Common colour names are preferable. Only one colour should
+tiger's mane have. Common colour names are preferable. Only one colour should
 be named, but the name may describe a colour combination like @code{rainbow}
 for Rainbow Dash mane colour schema or @code{pastel} for Princess Celestia.
 
 @item EYE
 @vindex @var{EYE}
 The name of the colour (as best estimated by you), in lowercase, that the
-pony's eyes have. Common colour names are preferable. Only one colour should
+tiger's eyes have. Common colour names are preferable. Only one colour should
 be named, but the name may describe a colour combination. If the eyes are
 closed in the picture, use @code{close} in addition the the actual eye colour,
 separated by a comma.
@@ -1232,25 +1232,25 @@ separated by a comma.
 @item AURA
 @vindex @var{AURA}
 The name of the colour (as best estimated by you), in lowercase, that the
-pony's magic aura have. Common colour names are preferable. Only one colour
+tiger's magic aura have. Common colour names are preferable. Only one colour
 should be named, but the name may describe a colour combination.
 
 The magic aura is the colourisation around items that are affected by magic.
 
-If the pony file have multiple ponies, some with magicial abilities and some
-without, the ponies without magicial abilies should use the value
-@code{(no magic)}. If the pony has magicial abilies but without an aura, use
+If the tiger file have multiple tigers, some with magicial abilities and some
+without, the tigers without magicial abilies should use the value
+@code{(no magic)}. If the tiger has magicial abilies but without an aura, use
 the value @code{(invisible)}.
 
-Only humans [here we must call ourself humans rather than ponies, otherwise
+Only humans [here we must call ourself humans rather than tigers, otherwise
 the next sentance does not make sense] can see the magic aura, describe the 
-colour that we humans see, not ponies and other creatures in the TV Show 
+colour that we humans see, not tigers and other creatures in the TV Show 
 [proof, see S01E11 Winter Wrap Up and S02E25-26 A Canterlot Wedding] 
 (Presumably Discord can see Magic too).
 
 @item DISPLAY
 @vindex @var{DISPLAY}
-This tag describes how a pony is places in the image. The standard values are:
+This tag describes how a tiger is places in the image. The standard values are:
 @itemize @bullet
 @item @code{full}
 Full body)
@@ -1259,11 +1259,11 @@ Just the head
 @item @code{down}
 Upside down
 @item @code{left}
-Pony is looking to our left
+Tiger is looking to our left
 @item @code{right}
-Pony is looking to our right
+Tiger is looking to our right
 @item @code{front}
-Pony is looking at us. 
+Tiger is looking at us. 
 @code{front} Can be combined with @code{left} and @code{right},
 but @code{left} and @code{right} nor @code{full} and @code{head} cannot be
 combined.
@@ -1271,21 +1271,21 @@ combined.
 
 @item WIDTH
 @vindex @var{WIDTH}
-The width of the pony image measured in text columns.
+The width of the tiger image measured in text columns.
 
 @item HEIGHT
 @vindex @var{HEIGHT}
-The height of the pony image measured in text lines, this include the balloon
+The height of the tiger image measured in text lines, this include the balloon
 (occupies one line) even if it the first line with nothing else on that line.
 
 @item BALLOON TOP
 @vindex @var{BALLOON TOP}
-The number of lines at the beginning of the pony image that should be skipped
+The number of lines at the beginning of the tiger image that should be skipped
 if the balloon is not printed.
 
 @item BALLOON BOTTOM
 @vindex @var{BALLOON BOTTOM}
-The number of lines at the end of the pony image that should be skipped if the
+The number of lines at the end of the tiger image that should be skipped if the
 balloon is not printed.
 
 @item POSE
@@ -1293,7 +1293,7 @@ balloon is not printed.
 @cindex master file
 @cindex slave file
 @cindex extras
-One word (preferably) to distinguish the pony files from other pony files with
+One word (preferably) to distinguish the tiger files from other tiger files with
 the same @var{MASTER}. It is preferable that this is written in bare infinitive.
 Master files should try to specify this tag but are not required
 to, however, non-master files (slave files) are required to specify this tag.
@@ -1301,21 +1301,21 @@ to, however, non-master files (slave files) are required to specify this tag.
 
 @item BASED ON
 @vindex @var{BASED ON}
-Either the name of a pony that the pony is based. If the original pony is not
-from MLP:FiM, the name a value that pony's MEDIA tag can used inside brackets,
-for example @code{(Tumblr)}, after the original pony's name. If the pony is not
-based on any pony the value @code{(original)} can be used. If the ponies is
-based on multiple ponies, make a comma separated list.
+Either the name of a tiger that the tiger is based. If the original tiger is not
+from MLP:FiM, the name a value that tiger's MEDIA tag can used inside brackets,
+for example @code{(Tumblr)}, after the original tiger's name. If the tiger is not
+based on any tiger the value @code{(original)} can be used. If the tigers is
+based on multiple tigers, make a comma separated list.
 
 @item MASTER
 @vindex @var{MASTER}
-@cindex ponyquotes
+@cindex tigerquotes
 @cindex quotes
-This tag refers to the pony file that is not named with extra attributes.
-For example, all files where Shining Armor is the (sole) speaking pony the this
-tag should be @code{shiningarmor}, except for in @file{shiningarmor.pony} where
+This tag refers to the tiger file that is not named with extra attributes.
+For example, all files where Shining Armor is the (sole) speaking tiger the this
+tag should be @code{shiningarmor}, except for in @file{shiningarmor.tiger} where
 this tag may be omitted. 
-@b{This tag is important for the ponyquotes feature to work.}
+@b{This tag is important for the tigerquotes feature to work.}
 
 @item WING
 @vindex @var{WING}
@@ -1324,7 +1324,7 @@ other alated creature (i.e.: Chrysalis).
 
 @item SOURCE
 @vindex @var{SOURCE}
-This tag specifies from where the pony image (not the file itself) originates.
+This tag specifies from where the tiger image (not the file itself) originates.
 If the source is unknown the value should be @code{(unknown)}, if a GitHub user
 draw it the the value should be that user inside square brackets (in case of
 multiple artists, the tag is comma seperated list). Otherwise the source
@@ -1338,8 +1338,8 @@ background is not enough.
 
 @item MEDIA
 @vindex @var{MEDIA}
-This tag @emph{must not} be used for MLP:FiM ponies, but only for extraponies.
-It specifies the media from where the pony (not the image) originates.
+This tag @emph{must not} be used for MLP:FiM tigers, but only for extratigers.
+It specifies the media from where the tiger (not the image) originates.
 
 @item LICENSE
 @vindex @var{LICENSE}
@@ -1362,7 +1362,7 @@ or the tag must be omitted.
 @item @code{yes} mean free like Linux-libre
 @item @code{no} mean non free for @code{libre} distro
 @item @code{sharable} mean that you need permission from the author of the original
-image (or consept art like @file{aurora}) for inclusion with free ponies.
+image (or consept art like @file{aurora}) for inclusion with free tigers.
 @end itemize
 
 @b{This is the most important tag} as it helps us build a fully free version
@@ -1370,10 +1370,10 @@ that can be officially distributed on FSF endorsed GNU/Linux distributions
 (GNU/Linux-libre) without problems.
 @end table
 
-Duplicate tags should be ordered in the order of the pony they describe from
+Duplicate tags should be ordered in the order of the tiger they describe from
 top-left to bottom-right in the image. It is important that if there are for
-example three ponies the image then all used tags that depends on the number
-of ponies in the image is used three times.
+example three tigers the image then all used tags that depends on the number
+of tigers in the image is used three times.
 
 @cindex officiallity tag
 `Officiallity tag' refers the an annotation added to a tag value's list element.
@@ -1382,7 +1382,7 @@ If the value is unofficial the string @code{(unofficial)} is appended
 appended string is of the format @code{(official, %c)} (the brackets are
 verbatim), where @code{%c} is a comment. For example Chrysalis' name has not
 been mentioned in the show, however it is used in the manuscript and comics, 
-therefore a pony file with Chrysalis should have the (partial) metadata:
+therefore a tiger file with Chrysalis should have the (partial) metadata:
 
 @example
 NAME: (not mentioned)
@@ -1396,20 +1396,20 @@ OTHER NAMES: Chrysalis (official, in manuscript and comic)
 @cindex the tool chest
 @cindex tool chest
 @cindex extra commands
-@pindex @command{ponysay-tool}
+@pindex @command{tigersay-tool}
 
 The tool chest is a collection of subcommands under the command
-@command{ponysay-tool}, its purpose is to provide tools to ponysay relevant
-actions that is not printing ponies (like the commands @command{ponysay} and
-@command{ponythink}).
+@command{tigersay-tool}, its purpose is to provide tools to tigersay relevant
+actions that is not printing tigers (like the commands @command{tigersay} and
+@command{tigerthink}).
 
 @menu
-* Fill KMS cache::              Pre-generate kmsponies to your cache.
-* Metadata pasting::            Copy, remove, stash and apply stashed pony metadata.
-* Editing metadata::            Editing the metadata in a pony file.
-* Metadata collections::        Generate pony metadata collection files.
-* Dimension files::             Generate pony dimension files.
-* Pony browsing::               Browse ponies or find a pony based on metadata.
+* Fill KMS cache::              Pre-generate kmstigers to your cache.
+* Metadata pasting::            Copy, remove, stash and apply stashed tiger metadata.
+* Editing metadata::            Editing the metadata in a tiger file.
+* Metadata collections::        Generate tiger metadata collection files.
+* Dimension files::             Generate tiger dimension files.
+* Tiger browsing::               Browse tigers or find a tiger based on metadata.
 @end menu
 
 
@@ -1417,21 +1417,21 @@ actions that is not printing ponies (like the commands @command{ponysay} and
 @section Fill KMS cache
 @cindex fill KMS cache
 @cindex KMS cache, fill
-@cindex kmsponies
+@cindex kmstigers
 @cindex KMS
 @cindex Linux VT
 @cindex TTY
 
 Before reading this section you may want to read the earlier section
-@ref{KMS ponies}.
+@ref{KMS tigers}.
 
 @opindex @option{--kms}
-Invoking the command @command{ponysay-tool --kms} (no additional options are
-available) will pre-generate all kmsponies for your current TTY palette.
+Invoking the command @command{tigersay-tool --kms} (no additional options are
+available) will pre-generate all kmstigers for your current TTY palette.
 This is useful if your computer is not fast enough, for you, at converting a
-pony to a kmspony. As the kmsponies may change between versions (noted in the
+tiger to a kmstiger. As the kmstigers may change between versions (noted in the
 change log if it happens) you may want to run this commmend after installing a
-new version of @command{ponysay}. Ponies that are already in the cache with
+new version of @command{tigersay}. Tigers that are already in the cache with
 the current KMS version will not be re-generated.
 May not work in all KMS drivers due to KMS inconsistences.
 
@@ -1439,32 +1439,32 @@ May not work in all KMS drivers due to KMS inconsistences.
 @node Metadata pasting
 @section Metadata pasting
 @cindex metadata pasting
-@cindex pony metadata pasting
+@cindex tiger metadata pasting
 @cindex pasting metadata
-@cindex pasting pony metadata
+@cindex pasting tiger metadata
 @cindex metadata yanking
-@cindex pony metadata yanking
+@cindex tiger metadata yanking
 @cindex yanking metadata
-@cindex yanking pony metadata
+@cindex yanking tiger metadata
 @cindex editing metadata
 
-@command{ponysay-tool} allows you to copy, remove, stash and apply stashed
-pony metadata (but not merging, that must be done by hand.) The following
+@command{tigersay-tool} allows you to copy, remove, stash and apply stashed
+tiger metadata (but not merging, that must be done by hand.) The following
 commands does not support additional options.
 
 @cindex erase metadata
 @cindex remove metadata
 @opindex @option{--edit-rm}
-@command{ponysay-tool --edit-rm PONY-FILE} will remove all metadata from the
-file @code{PONY-FILE}. To just remove some data you must use
-@command{ponysay-tool --edit PONY-FILE} or do it by hand.
-Note that you always use pony file, not pony names.
+@command{tigersay-tool --edit-rm TIGER-FILE} will remove all metadata from the
+file @code{TIGER-FILE}. To just remove some data you must use
+@command{tigersay-tool --edit TIGER-FILE} or do it by hand.
+Note that you always use tiger file, not tiger names.
 
 @cindex copy metadata
 @cindex store metadata
 @cindex stash metadata
 @opindex @option{--edit-stash}
-@command{ponysay-tool --edit-stash PONY-FILE} will print all metadata from a
+@command{tigersay-tool --edit-stash TIGER-FILE} will print all metadata from a
 file to stdout.
 Cherry-picking cannot be done.
 
@@ -1472,13 +1472,13 @@ Cherry-picking cannot be done.
 @cindex apply metadata
 @cindex yank metadata
 @opindex @option{--edit-apply}
-@command{ponysay-tool --edit-apply PONY-FILE} replace all metadata in a file
+@command{tigersay-tool --edit-apply TIGER-FILE} replace all metadata in a file
 with the metadata used provided in stdin.
 
 @cindex copy metadata
-To copy the metadata from one pony to another (and remove the old metadata)
+To copy the metadata from one tiger to another (and remove the old metadata)
 you will have to pipe the stashing and the applying command:
-@command{ponysay-tool --edit-stash SOURCE-PONY-FILE | ponysay-tool --edit-apply TARGET-PONY-FILE}
+@command{tigersay-tool --edit-stash SOURCE-TIGER-FILE | tigersay-tool --edit-apply TARGET-TIGER-FILE}
 (yes this is the trix mentioned on the man pages)
 
 
@@ -1488,15 +1488,15 @@ you will have to pipe the stashing and the applying command:
 @cindex metadata, editing
 
 @opindex @option{--edit}
-@command{ponysay-tool} allows you to edit the metadata in a pony file by running
-@command{ponysay-tool --edit PONY-FILE}, where @code{PONY-FILE} is the pony
-file to edit, not the pony name. No additional options are available.
+@command{tigersay-tool} allows you to edit the metadata in a tiger file by running
+@command{tigersay-tool --edit TIGER-FILE}, where @code{TIGER-FILE} is the tiger
+file to edit, not the tiger name. No additional options are available.
 
-@command{ponysay-tool --edit PONY-FILE} is interative and opens an editor
+@command{tigersay-tool --edit TIGER-FILE} is interative and opens an editor
 inspired by GNU Emacs.
 The tool will give you the standard tags to fill and will automatically fill
 in @var{HEIGHT} and @var{WIDTH} for you without allowing you to editing those
-two tags. Additionally the editor will print the pony at the right side of the
+two tags. Additionally the editor will print the tiger at the right side of the
 terminal with the name of the file you are editing.
 
 The commands the editor use is a small subset of the standard commands in
@@ -1581,21 +1581,21 @@ Exit the editor, do not forget to save if you have made changes.
 @node Metadata collections
 @section Metadata collections
 @cindex metadata collection files
-@cindex pony metadata collections
+@cindex tiger metadata collections
 @opindex @option{--metadata}
 @opindex @option{--restrict}
 @opindex @option{-r}
 
-Pony metadata collection files are used by @command{ponysay} to by just reading
-one file per directory determine all pony files metadata and determine which
-ponies will pass the @option{--restrict} option when ponies are randomly
+Tiger metadata collection files are used by @command{tigersay} to by just reading
+one file per directory determine all tiger files metadata and determine which
+tigers will pass the @option{--restrict} option when tigers are randomly
 selected.
 
-A metadata colletion file's content a list, of pony files with and their
+A metadata colletion file's content a list, of tiger files with and their
 corresponding metadata as a map from tag name to tag value set, serialised
 with Python's cPickle module.
 
-Running @command{ponysay-tool --metadata PONY-DIR} will generate the
+Running @command{tigersay-tool --metadata TIGER-DIR} will generate the
 file @file{metadata} with the serialised information. For use by the installer,
 the files to include can be explicity declared appending their basename to the
 command.
@@ -1604,51 +1604,51 @@ command.
 @node Dimension files
 @section Dimension files
 @cindex dimension files
-@cindex pony dimension files
+@cindex tiger dimension files
 @opindex @option{--dimensions}
 
-Pony dimension files are used by @command{ponysay} to determine the size of all
-ponies and use that information to determine which ponies fit the terminal
+Tiger dimension files are used by @command{tigersay} to determine the size of all
+tigers and use that information to determine which tigers fit the terminal
 and may be randomly selected.
 
-Running @command{ponysay-tool --dimensions PONY-DIR} will generate three files
+Running @command{tigersay-tool --dimensions TIGER-DIR} will generate three files
 @file{widths}, @file{heights} and @file{onlyheights} to the directory
-@file{PONY-DIR}, the contain optimised information about the widths, heigths
-and heights with printed without the balloon, respectively, for each pony the
+@file{TIGER-DIR}, the contain optimised information about the widths, heigths
+and heights with printed without the balloon, respectively, for each tiger the
 the directory. For use by the installer, the files to include can be explicity
 declared appending their basename to the command.
 
 
-@node Pony browsing
-@section Pony browsing
-@cindex pony browsing
-@cindex browse ponies
+@node Tiger browsing
+@section Tiger browsing
+@cindex tiger browsing
+@cindex browse tigers
 @opindex @option{-b}
 @opindex @option{--browse}
 @opindex @option{-r}
 @opindex @option{--restrict}
 
-Running @command{ponysay-tool --browse PONY-DIR}, or
-@command{ponysay-tool -b PONY-DIR} will display all ponies in @file{PONY-DIR}
-for you. You can limit the listed ponies by using the option
+Running @command{tigersay-tool --browse TIGER-DIR}, or
+@command{tigersay-tool -b TIGER-DIR} will display all tigers in @file{TIGER-DIR}
+for you. You can limit the listed tigers by using the option
 @option{--restrict}, or @option{-r}, that works the same was in with the
-commands @command{ponysay} and @command{ponythink}. See @ref{Invoking ponysay}
+commands @command{tigersay} and @command{tigerthink}. See @ref{Invoking tigersay}
 for more infomation about the @option{--restrict} option.
 
-In this browser you will on the right side have all pony files, in your selected
+In this browser you will on the right side have all tiger files, in your selected
 directory, listed except those that does not match your @option{--restrict}
 settings.
-In the rest of the free space, the pony select in the list is centered.
-You can move the pony, in case it is too big, by using the arrows keys with
+In the rest of the free space, the tiger select in the list is centered.
+You can move the tiger, in case it is too big, by using the arrows keys with
 @kbd{control} held down, or using the @kbd{W}, @kbd{A}, @kbd{S}, @kbd{D} keys
 (for QWERTY and QWERTZ layout,) or with the @kbd{<} (or @kbd{Ä}), @kbd{A},
-@kbd{O}, @kbd{E} keys (for Dvorak and Svorak layout.) To recenter the pony
+@kbd{O}, @kbd{E} keys (for Dvorak and Svorak layout.) To recenter the tiger
 press @kbd{C-l} (@kbd{dl} with @kbd{control} held down.)
 
-Browse between ponies using the arrow keys or with @kbd{C-n} and @kbd{C-p},
-for next pony and previous pony, respectivily. Additionally, @kbd{Q} can be
-used list quotes for pony, and @kbd{I} for metadata; press the key again to
-return the pony browsing.
+Browse between tigers using the arrow keys or with @kbd{C-n} and @kbd{C-p},
+for next tiger and previous tiger, respectivily. Additionally, @kbd{Q} can be
+used list quotes for tiger, and @kbd{I} for metadata; press the key again to
+return the tiger browsing.
 
 The tool can be exited using the key combinations @kbd{C-q} or @kbd{C-x C-c}.
 
@@ -1669,11 +1669,11 @@ The tool can be exited using the key combinations @kbd{C-q} or @kbd{C-x C-c}.
 @section Terminals
 @cindex terminals
 @cindex fonts
-@cindex broken ponies
+@cindex broken tigers
 
 @pindex xterm
 @pindex putty
-Ponysay works perfectly on @command{xterm}, @command{xterm} like terminals
+Tigersay works perfectly on @command{xterm}, @command{xterm} like terminals
 including @command{putty}, settings may however need to be customised for
 Unicode Character Set (UCS) support, but less well, depending on font, on VTE
 based terminals including @command{mate-terminal}.
@@ -1684,10 +1684,10 @@ based terminals including @command{mate-terminal}.
 @pindex Linux VT
 On Linux's native terminal Linux VT (TTY) it works less well, and not good at
 all without Kernel Mode Setting (KMS) support.
-See @url{https://github.com/erkin/ponysay/issues/1} for more information.
-@command{ponysay} clears the screen before printing to TTY, this is because if
+See @url{https://github.com/erkin/tigersay/issues/1} for more information.
+@command{tigersay} clears the screen before printing to TTY, this is because if
 your graphics driver supports KMS, the colours will be messed by when the
-ponies position moves on the screen, this is also reason why the output is
+tigers position moves on the screen, this is also reason why the output is
 truncated on the height in TTY by default.
 
 Most terminals have support for 256 colours, we do however only use the top 240
@@ -1703,20 +1703,20 @@ values. In TTY with KMS support we don't have any actual limit (except for
 @pindex mrxvt
 @pindex Eterm
 @pindex aterm
-@command{ponysay} works perfectly on @command{xterm}, @command{urxvt} and
+@command{tigersay} works perfectly on @command{xterm}, @command{urxvt} and
 @command{putty}, but @command{rxvt}, @command{mrxvt} and @command{Eterm} do
 not have UTF-8 support and are currently not supported. Additionally
 @command{aterm} have neither UTF-8 support nor 256 colour support, and is
 therefore not yet supported.
 
 @pindex 9term
-Due to extreme limitations in @command{9term} @command{ponysay} will never be
+Due to extreme limitations in @command{9term} @command{tigersay} will never be
 able to run on it.
 
 @pindex vt50
 Any Terminal runing in VT-50 compatibility mode lost many of the VT100 
 terminals capabilities like UTF-8 and 256 colour support, making
-impossible for @command{ponysay} run in that emulated mode indiferent if the
+impossible for @command{tigersay} run in that emulated mode indiferent if the
 terminal used can support those two requisites.
 
 @node GNU Hurd
@@ -1725,12 +1725,12 @@ terminal used can support those two requisites.
 @cindex GNU Hurd
 @cindex TTY
 
-@command{ponysay} should work just fine on GNU/Hurd, except for in the native
+@command{tigersay} should work just fine on GNU/Hurd, except for in the native
 virtual terminal (TTY). Hurd's terminal is limited to 16 colours and does not
 provide the capaility of modifing.
 
 If we are lucky it may be possible draw pictures, in full resultions, as you
-can in linux; which is currently not inplemented in @command{ponysay}.
+can in linux; which is currently not inplemented in @command{tigersay}.
 Another, not yet implemented possiblity, is to use low resolution with ACSII
 character for colour interpolation.
 
@@ -1752,13 +1752,13 @@ using colours and text styling in messages will also malformat the balloon
 with the message.
 
 @command{cowsay} does not support balloon, including the link between the
-message and the pony, customisation, other than using @command{cowthink}.
+message and the tiger, customisation, other than using @command{cowthink}.
 However you can modify @command{cowsay} (written Perl, so you can edit the
 installed files) to make the balloon look different, maybe using box drawing
 characters.
 
 @command{cowsay} does not support setting the minimum size of the balloon, both
-directions on the balloon–pony links. or any other placement of the balloon
+directions on the balloon–tiger links. or any other placement of the balloon
 than at the top to the left.
 
 
@@ -1769,8 +1769,8 @@ than at the top to the left.
 
 @menu
 * External bugs::               Known external bugs.
-* Reporting bugs::              Reporting bugs and issues in ponysay.
-* Requesting ponies::           Requesting inclusion of your favourite ponies.
+* Reporting bugs::              Reporting bugs and issues in tigersay.
+* Requesting tigers::           Requesting inclusion of your favourite tigers.
 @end menu
 
 
@@ -1784,9 +1784,9 @@ than at the top to the left.
 @pindex @command{mate-terminal}
 @pindex @command{gnome-terminal}
 @pindex @command{terminator}
-There is only one known bug that may occour that is external to ponysay,
-meaning that it is a bug that can occour with ponysay, but is not actually
-a bug in ponysay. This bug is common for programs that prints a lot of
+There is only one known bug that may occour that is external to tigersay,
+meaning that it is a bug that can occour with tigersay, but is not actually
+a bug in tigersay. This bug is common for programs that prints a lot of
 colours, even with @command{cat}; it is only known to happen for VTE-based
 terminals, such as @command{mate-terminal}, @command{gnome-terminal} and
 @command{terminator}.
@@ -1794,7 +1794,7 @@ terminals, such as @command{mate-terminal}, @command{gnome-terminal} and
 The bug, is that lines (often no more than one line) can skipped when all
 lines move up one step, the next line is skipped instead, and so one; or
 that an escape sequence is interpreted as pure text (this is common in GNU
-Emacs, however GNU Emacs does not support programs such as @command{ponysay}.)
+Emacs, however GNU Emacs does not support programs such as @command{tigersay}.)
 
 This bug can often be suppressed by piping the output to @command{cat}
 multiple times when using a VTE-based terminal (or always if you prefer).
@@ -1803,15 +1803,15 @@ environment variable @var{COLORTERM}, to which VTE-based terminal usually
 export their name (some reported another terminals name.)
 
 If you want to do this in GNU Bash you can add this (with possible modifications
-depending on what you also have done with @command{ponysay}) code sample
+depending on what you also have done with @command{tigersay}) code sample
 to your @file{~/.bashrc} file.
 
 @cartouche
 @example
 [[ ! "$COLORTERM" = "" ]] &&
-    function ponysay
+    function tigersay
     @{
-        exec ponysay "$@@" | cat | cat | cat | cat
+        exec tigersay "$@@" | cat | cat | cat | cat
     @}
 @end example
 @end cartouche
@@ -1827,9 +1827,9 @@ If this does not work, test adding the option @option{-u} to @command{cat}.
 @cindex bugs, reporting
 @cindex report bugs
 
-If you find a bug in @command{ponysay}, install the last version
-from @url{https://github.com/erkin/ponysay}, and if it is still
-present, please report it at @url{https://github.com/erkin/ponysay/issues}.
+If you find a bug in @command{tigersay}, install the last version
+from @url{https://github.com/erkin/tigersay}, and if it is still
+present, please report it at @url{https://github.com/erkin/tigersay/issues}.
 Please be as descriptive as possible, as it will help us verify it
 solve it faster.
 Wrong authorship, author name, alias and source  count as bug, but in 
@@ -1837,13 +1837,13 @@ this case you need provide evidence that we are wrong, and who are the real
 artist, we not want fix a mistaken with another one.
 
 
-@node Requesting ponies
-@section Requesting ponies
-@cindex pony requests
-@cindex request ponies
+@node Requesting tigers
+@section Requesting tigers
+@cindex tiger requests
+@cindex request tigers
 
-If you want I specific pony added, ask us at
-@url{https://github.com/erkin/ponysay/issues} and we will add it.
+If you want I specific tiger added, ask us at
+@url{https://github.com/erkin/tigersay/issues} and we will add it.
 To speed the up the process, if possible, supply good pictures. Full visibly,
 transparent background, and pixelated are the properties that makes a picture
 good.
@@ -1865,7 +1865,7 @@ in @command{fish}, so case you @command{sh} links to @command{fish}, run
 * Required runtime dependencies::  Required runtime dependencies.
 * Optional runtime dependencies::  Optional runtime dependencies.
 * Package building dependencies::  Package building dependencies.
-* Dependencies for pony providers::  Dependencies for pony providers.
+* Dependencies for tiger providers::  Dependencies for tiger providers.
 @end menu
 
 
@@ -1876,7 +1876,7 @@ in @command{fish}, so case you @command{sh} links to @command{fish}, run
 @item coreutils
 @command{stty} is used to determine the size of the terminal.
 @item python>=3@footnote{Sometimes distributed as @command{python3} rather than @command{python}.}
-@command{ponysay} is written in pure Python 3.
+@command{tigersay} is written in pure Python 3.
 @end table
 
 @node Optional runtime dependencies
@@ -1900,9 +1900,9 @@ used @command{chmod} from @command{coreutils} is also required.
 @cindex PNG images
 @cindex images, PNG
 @cindex Portable Network Graphics
-For the purpose of simplifying for pony contributors, @command{ponysay} supports
+For the purpose of simplifying for tiger contributors, @command{tigersay} supports
 using .png-images (note that the file must not miss the @file{.png} at the end
-of the file name) in addition to .pony-files or pony names.
+of the file name) in addition to .tiger-files or tiger names.
 @end table
 
 
@@ -1937,8 +1937,8 @@ Used to install this @command{info} manual with @command{install-info}.
 @end table
 
 
-@node Dependencies for pony providers
-@section Dependencies for pony providers
+@node Dependencies for tiger providers
+@section Dependencies for tiger providers
 @cindex contributing
 
 @table @command
@@ -1947,10 +1947,10 @@ Used to install this @command{info} manual with @command{install-info}.
 Required to run @command{dev/dist.sh}.
 @item coreutils
 @pindex @command{coreutils}
-@command{ln} and @command{readlink} are used in the @command{ttyponies}
+@command{ln} and @command{readlink} are used in the @command{ttytigers}
 subscript of @command{dev/dist.sh}.
 @item util-say>=3
-Used by @command{dev/dist.sh ttyponies} to build ttyponies from xterm ponies.
+Used by @command{dev/dist.sh ttytigers} to build ttytigers from xterm tigers.
 It can be downloaded at @url{https://github.com/maandree/util-say}.
 @end table
 
@@ -1986,35 +1986,35 @@ It can be downloaded at @url{https://github.com/maandree/util-say}.
 @cindex basic installation
 
 
-Before installing @command{ponysay}, make sure your system have the packages
+Before installing @command{tigersay}, make sure your system have the packages
 listed under @ref{Required runtime dependencies} and @ref{Package building
 dependencies} installed.
 
 Tarballs can be downloaded at
-@url{https://github.com/erkin/ponysay/tarball/master} for bleeding edge, or
-from @url{https://github.com/erkin/ponysay/tags} for releases.
+@url{https://github.com/erkin/tigersay/tarball/master} for bleeding edge, or
+from @url{https://github.com/erkin/tigersay/tags} for releases.
 
 If you have @command{git} you can @command{clone} the project URL
-@url{https://github.com/erkin/ponysay.git}.
+@url{https://github.com/erkin/tigersay.git}.
 
-In the terminal, @command{cd} into the ponysay directory and execute
+In the terminal, @command{cd} into the tigersay directory and execute
 @command{./setup.py --freedom=partial install} or
 @command{python3 ./setup.py --freedom=partial install}. This will install
-@command{ponysay} into @file{/usr}, normally meaning you need to run as root,
+@command{tigersay} into @file{/usr}, normally meaning you need to run as root,
 e.g. by running @command{sudo ./setup.py --freedom=partial install}.
 
 The @command{--freedom} option and manditory, if you only want completely free
-ponies, use @command{--freedom=strict} instread of @command{--freedom=partial}.
+tigers, use @command{--freedom=strict} instread of @command{--freedom=partial}.
 
-Now you will be to use ponysay, run:
-@command{ponysay "I am just the cutest pony!"},
-or if have a specific pony in your mind: @command{ponysay -f pinkie "Partay!~"}.
+Now you will be to use tigersay, run:
+@command{tigersay "I am just the cutest tiger!"},
+or if have a specific tiger in your mind: @command{tigersay -f pinkie "Partay!~"}.
 
 
-@command{ponysay} comes with this @command{info} manual and a man page in section 6,
-@command{man 6 ponysay} (or just @command{man ponysay}). The man page is also available
-in Spanish, Swedish and Turkish: @command{man -L es 6 ponysay}, @command{man -L sv 6 ponysay},
-@command{man -L tr 6 ponysay}. To install the localised manual, add the option @option{--with-man-es},
+@command{tigersay} comes with this @command{info} manual and a man page in section 6,
+@command{man 6 tigersay} (or just @command{man tigersay}). The man page is also available
+in Spanish, Swedish and Turkish: @command{man -L es 6 tigersay}, @command{man -L sv 6 tigersay},
+@command{man -L tr 6 tigersay}. To install the localised manual, add the option @option{--with-man-es},
 @option{--with-man-sv} or @option{--with-man-tr} when running @command{./setup.py}.
 
 
@@ -2051,7 +2051,7 @@ Install everything that is not explicity excluded.
 @item --minimal
 @opindex @option{--minimal}
 Install only the essentials. Note that this can vary depending on version.
-Currently this means that the commands, xterm ponies and legal documents is
+Currently this means that the commands, xterm tigers and legal documents is
 installed.
 
 @item --nothing
@@ -2060,63 +2060,63 @@ installed.
 @opindex @option{--with-nothing}
 Install nothing, except legal documents, that is not explicity included.
 
-@item --with-ponysay
-@itemx --with-ponysay-command=/usr/bin/ponysay
-@opindex @option{--with-ponysay}
-@opindex @option{--without-ponysay}
-@opindex @option{--with-ponysay-command}
-@opindex @option{--without-ponysay-command}
-Install the @command{ponysay} command, and set file name. (Default)
+@item --with-tigersay
+@itemx --with-tigersay-command=/usr/bin/tigersay
+@opindex @option{--with-tigersay}
+@opindex @option{--without-tigersay}
+@opindex @option{--with-tigersay-command}
+@opindex @option{--without-tigersay-command}
+Install the @command{tigersay} command, and set file name. (Default)
 
-@item --with-ponythink
-@itemx --with-ponythink-command=/usr/bin/ponythink
-@opindex @option{--with-ponythink}
-@opindex @option{--without-ponytink}
-@opindex @option{--with-ponythink-command}
-@opindex @option{--without-ponytink-command}
-Install the @command{ponythink} command, and set file name. (Default)
+@item --with-tigerthink
+@itemx --with-tigerthink-command=/usr/bin/tigerthink
+@opindex @option{--with-tigerthink}
+@opindex @option{--without-tigertink}
+@opindex @option{--with-tigerthink-command}
+@opindex @option{--without-tigertink-command}
+Install the @command{tigerthink} command, and set file name. (Default)
 
-@item --with-ponysay-tool
-@itemx --with-ponyponysay-tool-command=/usr/bin/ponyponysay-tool
-@opindex @option{--with-ponysay-tool}
-@opindex @option{--without-ponysay-tool}
-@opindex @option{--with-ponysay-tool-command}
-@opindex @option{--without-ponysay-tool-command}
-Install the @command{ponysay-tool} command, and set file name. (Default)
+@item --with-tigersay-tool
+@itemx --with-tigertigersay-tool-command=/usr/bin/tigertigersay-tool
+@opindex @option{--with-tigersay-tool}
+@opindex @option{--without-tigersay-tool}
+@opindex @option{--with-tigersay-tool-command}
+@opindex @option{--without-tigersay-tool-command}
+Install the @command{tigersay-tool} command, and set file name. (Default)
 
-@item --with-shared-cache=/var/cache/ponysay
+@item --with-shared-cache=/var/cache/tigersay
 @opindex @option{--with-shared-cache}
 @opindex @option{--without-shared-cache}
-Install a user shared cache, this is only used by KMS ponies so far. (Default)
+Install a user shared cache, this is only used by KMS tigers so far. (Default)
 
 @item --with-bash
-@item --with-bash-completion=/usr/share/bash-completion/completions/ponysay
+@item --with-bash-completion=/usr/share/bash-completion/completions/tigersay
 @opindex @option{--with-bash}
 @opindex @option{--without-bash}
 @opindex @option{--with-bash-completion}
 @opindex @option{--without-bash-completion}
 Install auto-completion for installed commands in GNU Bash. Select the file name
-for the installed script for the ponysay command, the other commands modifies
+for the installed script for the tigersay command, the other commands modifies
 this file name. (Default)
 
 @item --with-fish
-@itemx --with-fish-completion=/usr/share/fish/completions/ponysay.fish
+@itemx --with-fish-completion=/usr/share/fish/completions/tigersay.fish
 @opindex @option{--with-fish}
 @opindex @option{--without-fish}
 @opindex @option{--with-fish-completion}
 @opindex @option{--without-fish-completion}
 Install auto-completion for installed commands in Friendly interactive shell.
-Select the file name for the installed script for the ponysay command, the other
+Select the file name for the installed script for the tigersay command, the other
 commands modifies this file name. (Default)
 
 @item --with-zsh
-@itemx --with-zsh-completion=/usr/share/zsh/site-functions/_ponysay
+@itemx --with-zsh-completion=/usr/share/zsh/site-functions/_tigersay
 @opindex @option{--with-zsh}
 @opindex @option{--without-zsh}
 @opindex @option{--with-zsh-completion}
 @opindex @option{--without-zsh-completion}
 Install auto-completion for installed commands in the zsh shell.
-Select the file name for the installed script for the ponysay command, the other
+Select the file name for the installed script for the tigersay command, the other
 commands modifies this file name. (Default)
 
 @item --with-shell
@@ -2168,7 +2168,7 @@ does not imply @option{--with-pdf}. (Default)
 Install @command{info} manual, and select directory for it. (Default)
 
 @item --with-info-install
-@itemx --with-info-manual-install=My Little Ponies for your terminal
+@itemx --with-info-manual-install=My Little Tigers for your terminal
 @opindex @option{--with-info-install}
 @opindex @option{--without-info-install}
 @opindex @option{--with-info-manual-install}
@@ -2354,15 +2354,15 @@ This option does not imply @option{--with-man-tr}. (Default)
 @opindex @option{--without-man-manual-compression}
 Macro for all @option{--with-man-LANG-compression}.
 
-@item --man-section-ponysay
-@itemx --man-sectionpage-ponysay
-@itemx --ponysay-man-section
-@itemx --ponysay-manpage-section=6
-@opindex @option{--man-section-ponysay}
-@opindex @option{--manpage-section-ponysay}
-@opindex @option{--ponysay-man-section}
-@opindex @option{--ponysay-manpage-section}
-Change the section for the @command{ponysay} manpage.
+@item --man-section-tigersay
+@itemx --man-sectionpage-tigersay
+@itemx --tigersay-man-section
+@itemx --tigersay-manpage-section=6
+@opindex @option{--man-section-tigersay}
+@opindex @option{--manpage-section-tigersay}
+@opindex @option{--tigersay-man-section}
+@opindex @option{--tigersay-manpage-section}
+Change the section for the @command{tigersay} manpage.
 
 @item --man-section-cowsay
 @itemx --manpage-section-cowsay
@@ -2384,30 +2384,30 @@ Change the section for the @command{cowsay} manpage.
 @opindex @option{--fortune-manpage-section}
 Change the section for the @command{fortune} manpage.
 
-@item --with-ponies
-@opindex @option{--with-ponies}
-@opindex @option{--without-ponies}
-Install standard xterm ponies. (Default)
+@item --with-tigers
+@opindex @option{--with-tigers}
+@opindex @option{--without-tigers}
+Install standard xterm tigers. (Default)
 
-@item --with-ttyponies
-@opindex @option{--with-ttyponies}
-@opindex @option{--without-ttyponies}
-Install standard tty ponies. (Default)
+@item --with-ttytigers
+@opindex @option{--with-ttytigers}
+@opindex @option{--without-ttytigers}
+Install standard tty tigers. (Default)
 
-@item --with-extraponies
-@opindex @option{--with-extraponies}
-@opindex @option{--without-extraponies}
-Install extra xterm ponies. (Default)
+@item --with-extratigers
+@opindex @option{--with-extratigers}
+@opindex @option{--without-extratigers}
+Install extra xterm tigers. (Default)
 
-@item --with-extrattyponies
-@opindex @option{--with-extrattyponies}
-@opindex @option{--without-extrattyponies}
-Install extra tty ponies. (Default)
+@item --with-extrattytigers
+@opindex @option{--with-extrattytigers}
+@opindex @option{--without-extrattytigers}
+Install extra tty tigers. (Default)
 
 @item --with-quotes
 @opindex @option{--with-quotes}
 @opindex @option{--without-quotes}
-Install pony quotes. (Default)
+Install tiger quotes. (Default)
 
 @item --with-balloons
 @opindex @option{--with-balloons}
@@ -2420,16 +2420,16 @@ Install balloon styles. (Default)
 @opindex @option{--without-ucs}
 @opindex @option{--with-ucs-names}
 @opindex @option{--without-ucs-names}
-Install UCS pony names. (Default)
+Install UCS tiger names. (Default)
 
 @item --without-custom-env-python
 @opindex @option{--without-custom-env-python}
 Let the installer set the @command{env} name for @command{python} in
-@file{ponysay}. (Default)
+@file{tigersay}. (Default)
 
 @item --with-custom-env-python=python3
 @opindex @option{--with-custom-env-python}
-Set the @command{env} name for @command{python} in @file{ponysay}.
+Set the @command{env} name for @command{python} in @file{tigersay}.
 
 @item --prefix=/usr
 @opindex @option{--prefix}
@@ -2451,7 +2451,7 @@ Change all implicit directories to fit installation to @file{/opt}.
 Set the system's directory for command executables.
 
 @item --lib-dir
-@itemx --libdir=/usr/lib/ponysay
+@itemx --libdir=/usr/lib/tigersay
 @opindex @option{--libdir}
 @opindex @option{--lib-dir}
 Set the system's directory for non-command executables. Currently their
@@ -2459,7 +2459,7 @@ is not non-executable library, so this options has no effect, but bleeding
 edge distributors should specify it if it differs from prefered.
 
 @item --libexec-dir
-@itemx --libexecdir=/usr/libexec/ponysay
+@itemx --libexecdir=/usr/libexec/tigersay
 @opindex @option{--libexecdir}
 @opindex @option{--libexec-dir}
 Set the system's directory for non-command executables. Currently their
@@ -2497,7 +2497,7 @@ systems, therefore directories or always symbolically linked of hard linked
 is specified.
 Recognised arguments are @code{copy}, @code{hard} and @code{symbolic}.
 @code{copy} implies that files and directories are not linked, but duplicated.
-@command{ponysay -L} will give the same output as @command{ponysay -l} if
+@command{tigersay -L} will give the same output as @command{tigersay -l} if
 @code{copy} or @code{hard} is used. This is because it does link reading and
 not content or inode comparison.
 
@@ -2543,17 +2543,17 @@ correct before building and installing.
 @subsection Arch Linux
 @cindex Arch Linux
 
-The official Arch Linux package repositories contains @command{ponysay} as
-@w{@code{community/ponysay}} (developer maintained). The Arch Linux User
-Repository (AUR) contains a bleeding edge git version of @command{ponysay} as
-@w{@code{ponysay-git}} (user maintained).
+The official Arch Linux package repositories contains @command{tigersay} as
+@w{@code{community/tigersay}} (developer maintained). The Arch Linux User
+Repository (AUR) contains a bleeding edge git version of @command{tigersay} as
+@w{@code{tigersay-git}} (user maintained).
 
 
 @node Arch Linux ARM
 @subsection Arch Linux ARM
 @cindex Arch Linux ARM
 
-@w{@code{community/ponysay}} from Arch Linux (@ref{Arch Linux}) is also
+@w{@code{community/tigersay}} from Arch Linux (@ref{Arch Linux}) is also
 available for Arch Linux ARM.
 
 
@@ -2561,9 +2561,9 @@ available for Arch Linux ARM.
 @subsection Chakra
 @cindex Chakra
 
-Chakra users can install from (CCR) a stable version named a @code{ponysay}
-(developer maintained Arch Linux mirror), additionally a git verion of ponysay
-is available as @code{ponysay-git} (developer maintained Arch Linux mirror).
+Chakra users can install from (CCR) a stable version named a @code{tigersay}
+(developer maintained Arch Linux mirror), additionally a git verion of tigersay
+is available as @code{tigersay-git} (developer maintained Arch Linux mirror).
 
 
 @node Debian GNU/Linux
@@ -2571,10 +2571,10 @@ is available as @code{ponysay-git} (developer maintained Arch Linux mirror).
 @cindex Debian GNU/Linux
 @cindex Ubuntu
 
-A .deb file is available at @url{http://roryholland.co.uk/misc.html#ponysay}
+A .deb file is available at @url{http://roryholland.co.uk/misc.html#tigersay}
 (user maintained), and PPA:s can be found at
 @url{https://launchpad.net/~vincent-c/+archive/ppa} (user maintained) and
-@url{https://launchpad.net/~blazemore/+archive/ponysay} (user maintained).
+@url{https://launchpad.net/~blazemore/+archive/tigersay} (user maintained).
 Note: Look Availabily before use one of these ppa, and check version because 
 some are not updated often.
 
@@ -2583,7 +2583,7 @@ some are not updated often.
 @cindex Gentoo Linux
 
 Gentoo users can use the overlay @url{https://github.com/etu/aidstu-overlay},
-which contains @command{ponysay} as @w{@code{games-misc/ponysay}}
+which contains @command{tigersay} as @w{@code{games-misc/tigersay}}
 (developer maintained).
 
 
@@ -2591,7 +2591,7 @@ which contains @command{ponysay} as @w{@code{games-misc/ponysay}}
 @subsection Source Mage GNU/Linux
 @cindex Source Mage GNU/Linux
 
-The spell @w{@code{util/ponysay}} (user maintained) is available in Grimoire for
+The spell @w{@code{util/tigersay}} (user maintained) is available in Grimoire for
 Source Mage @w{GNU/Linux}.
 Note: They skip impar versions.
 
@@ -2605,19 +2605,19 @@ An "exotic operating system" is a operating system that is not GNU (GNU/Linux
 @cindex Mac OS X
 @cindex OS X
 @cindex macOS
-Mac OS X (OSX) (macOS) users can use the @code{ponysay} Homebrew
-(@url{https://github.com/mxcl/homebrew}) formula to install @command{ponysay}.
+Mac OS X (OSX) (macOS) users can use the @code{tigersay} Homebrew
+(@url{https://github.com/mxcl/homebrew}) formula to install @command{tigersay}.
 
 @cindex Windows
 @cindex Cygwin
-Ponysay is also reported to be able to run on Windows 8 through Cygwin,
+Tigersay is also reported to be able to run on Windows 8 through Cygwin,
 provided that @code{python3} is installed. It will probably also run on any
 other version of Windows through Cygwin. Additionally among the preinstalled
 fonts in Windows 8; Consolas 10pt, and larger, can be used for almost perfect
-ponies (they may be just a little distorted on the height), however Consolas
+tigers (they may be just a little distorted on the height), however Consolas
 is only able print the ASCII based balloons.
 
-Ponysay also runs on Windows Subsystem for Linux, be sure to install the 
+Tigersay also runs on Windows Subsystem for Linux, be sure to install the 
 latest Windows updates to enable true colour console support, then follow the
 install instructions for Ubuntu in a bash console.
 
@@ -2627,7 +2627,7 @@ install instructions for Ubuntu in a bash console.
 @section Uninstalling
 @cindex uninstalling
 
-If you did not install @command{ponysay} with a package manager, but rather
+If you did not install @command{tigersay} with a package manager, but rather
 manually from the upstream, you can uninstall it by running
 @command{make uninstall}.
 
@@ -2647,9 +2647,9 @@ Note: make is no longer supported, instead use @file{setup.py} a
 @cindex hacking
 
 @menu
-* Pony anatomy::                Anatomy of pony files.
-* Pony metadata extension::     Metadata in pony files.
-* Pony quote infrastructure::   Pony quote infrastructure.
+* Tiger anatomy::                Anatomy of tiger files.
+* Tiger metadata extension::     Metadata in tiger files.
+* Tiger quote infrastructure::   Tiger quote infrastructure.
 * Balloon style files::         Balloon style files.
 * Printing in TTY with KMS::    Printing in TTY with KMS support.
 * Truncation::                  Output truncation.
@@ -2659,13 +2659,13 @@ Note: make is no longer supported, instead use @file{setup.py} a
 @end menu
 
 
-@node Pony anatomy
-@section Pony anatomy
-@cindex pony anatomy
-@cindex anatomy of pony files
+@node Tiger anatomy
+@section Tiger anatomy
+@cindex tiger anatomy
+@cindex anatomy of tiger files
 
-The pony files are simple raw output data that can be printed to the terminal,
-except it contains scalar variables. The pony images consists of white space,
+The tiger files are simple raw output data that can be printed to the terminal,
+except it contains scalar variables. The tiger images consists of white space,
 lower half blocks [U+2584], upper half blocks [U+2580] and ANSI colour
 sequences (CSI m), and, in TTY, colour value change sequences (OSI P).
 
@@ -2680,13 +2680,13 @@ There are three predefined variables: @code{$$} (empty variable name),
 @code{$\$} and @code{$/$}. @code{$$} has a dollar sign (@code{$}) as its value,
 while @code{$\$} and @code{$/$} contains the characters for the link to the
 balloon directed in the same direction as the variable name's slash. New for
-Ponysay 3.1 is @code{$X$}, which is a cross if the @code{$/$} directed balloon
+Tigersay 3.1 is @code{$X$}, which is a cross if the @code{$/$} directed balloon
 link and the @code{$\$} directed balloon link.
 
 Variables whose name begin with @code{balloon} are parsed as balloon inserts, it
 can be either @code{balloon}, @code{balloonX}, @code{balloon,Y} or
 @code{balloonX,Y}, whether @code{X} is the minimum width of the balloon and
-@code{Y} is the minimum height of the balloon. New in Ponysay 3.0 is that the
+@code{Y} is the minimum height of the balloon. New in Tigersay 3.0 is that the
 @code{X} can also be an range of columns, it contains of two numbers, the
 preferable start column, from the column that variables is placedon, the other
 number is the minimum width of the balloon. The two values are separated either
@@ -2697,33 +2697,33 @@ as much as the position value. If @code{r} is used, the balloon fills the it's
 left first and then to its right. If @code{c} is used the balloon will try the
 fill on its left and right side equally.
 
-Prior to version 2.1 the pony files were cow files used by @command{cowsay},
+Prior to version 2.1 the tiger files were cow files used by @command{cowsay},
 they are partial Perl-scripts that assign a value to a scalar variable named
 @code{$the_cow}. Cow files use a predefined scalar variable named
 @code{$thoughts}, these are used to create a link between the message and the
-pony. The message (and the balloon) itself was printed by @command{cowsay} and
+tiger. The message (and the balloon) itself was printed by @command{cowsay} and
 is not defined in the cow files.
 
 
-@node Pony metadata extension
-@section Pony metadata extension
-@cindex pony metadata
+@node Tiger metadata extension
+@section Tiger metadata extension
+@cindex tiger metadata
 @cindex metadata
 @cindex tags, metadata
 @cindex comments, metadata
-@cindex pony tags, metadata
-@cindex pony comments, metadata
+@cindex tiger tags, metadata
+@cindex tiger comments, metadata
 
-New in ponysay 3.0 is pony metadata, this feature is not supported in
+New in tigersay 3.0 is tiger metadata, this feature is not supported in
 @command{util-say} (at least not yet). It extends the previously
-described@footnote{@ref{Pony anatomy}} format of the pony files, by letting you
-specify details about the pony image, and the pony itself, as well as adding
+described@footnote{@ref{Tiger anatomy}} format of the tiger files, by letting you
+specify details about the tiger image, and the tiger itself, as well as adding
 comments.
 
 The metadata entry must be at the absolute beginning of the file (UTF-8 signture
 excluded), and is the file must be encoded in UNIX line breaks. The metadata
 entry begins with a line with exactly 3 dollar signs and nothing else
-(@code{$$$}), and end in the same way direct follow by the pony image starting
+(@code{$$$}), and end in the same way direct follow by the tiger image starting
 from the next line.
 
 A metadata tag consists of a tag name in upper case and a tag value, with a
@@ -2734,45 +2734,45 @@ spaces in the tag names and values are handled as regular spaces. Multiple tag
 names can be used multiple times or can be completely skipped. There are only a
 few tags, namely @var{BALLOON TOP}, @var{BALLOON BOTTOM}, @var{MASTER} and
 @var{FREE}, that absolutely should not be used muliple tag, but nor should
-@var{WIDTH} and @var{HEIGHT}; a general rule is that a tag desribing a pony
-should be duplicated exactly as many times as there are ponies in the image.
+@var{WIDTH} and @var{HEIGHT}; a general rule is that a tag desribing a tiger
+should be duplicated exactly as many times as there are tigers in the image.
 
 Any line that does not conform to the format of a tag line is a part of the
 comment field. Leading line breaks in the comment field is ignored.
 
 
-@node Pony quote infrastructure
-@section Pony quote infrastructure
-@cindex pony quote infrastructure
+@node Tiger quote infrastructure
+@section Tiger quote infrastructure
+@cindex tiger quote infrastructure
 @cindex quote infrastructure
 
-When compiling, pony quotes are built to @file{quotes/}, the file names are
-lists of ponies joined with plus signs (@code{+}) -- the pony names are the
-same as the pony files, except they do not end with @file{.pony} -- with a
+When compiling, tiger quotes are built to @file{quotes/}, the file names are
+lists of tigers joined with plus signs (@code{+}) -- the tiger names are the
+same as the tiger files, except they do not end with @file{.tiger} -- with a
 index at the end, and a full stop (@code{.}) before the index.
 
-The source files are located in @file{ponyquotes/}, where their is a file named
-@file{ponies}. This file is called the pony map, and is the basis for how the
-compiled files are named. In the ponymap ponies with the same quotes are on the
+The source files are located in @file{tigerquotes/}, where their is a file named
+@file{tigers}. This file is called the tiger map, and is the basis for how the
+compiled files are named. In the tigermap tigers with the same quotes are on the
 same line join together with plus signs (@code{+}), if the lines because too
-long for file names the line is split into multiple lines with the first pony
+long for file names the line is split into multiple lines with the first tiger
 in common.
 
-In @file{ponyquotes/} there are also quote files, each contain just one quote,
+In @file{tigerquotes/} there are also quote files, each contain just one quote,
 just as when compiled to @file{quotes/}. The source quote files are identical
 to the compiled quote files, except that their name contains just the first
-pony.
+tiger.
 
 
 @node Balloon style files
 @section Balloon style files
 @cindex balloon style files
 @cindex bubble style files
-@pindex ponythink
+@pindex tigerthink
 
 Balloon style files are located in the directory @file{balloons/}, the ones
-ending with @file{.say} applies to @command{ponysay} and the ones ending with
-@file{.think} applies to @command{ponythink}.
+ending with @file{.say} applies to @command{tigersay} and the ones ending with
+@file{.think} applies to @command{tigerthink}.
 
 Balloon style consists of 20 strings. Each string is defined on separate lines,
 by their name and their value separated with a colon (@code{name:value}), if
@@ -2844,9 +2844,9 @@ if and only if the message contains more than one line.
 @cindex kernel mode setting
 
 Since Linux VT (TTY) does not have capabilities for returning the position of
-the cursor, the screen must always be cleared before printing the ponies to
-make sure the pony's colours is not lost, i.e. reduced to mare 16 colours,
-during print. The colours are reduced if the pony's position on the screen is
+the cursor, the screen must always be cleared before printing the tigers to
+make sure the tiger's colours is not lost, i.e. reduced to mare 16 colours,
+during print. The colours are reduced if the tiger's position on the screen is
 changed. This is only relevant with KMS support. The clear the screen we print
 ``@code{\e[H\e[2J}'' (@code{\e} is ESC) in at beginning. ``@code{\e[H}'' places
 the cursor at the beginning of the screen, and ``@code{\e[2J}'' clears
@@ -2862,13 +2862,13 @@ lock.
 @cindex KMS
 @cindex kernel mode setting
 
-Ponysay supports three type of output truncations, cutting away overflow on
+Tigersay supports three type of output truncations, cutting away overflow on
 the right and truncation the height by either keeping the bottom or keeping
 the top. By default the latest is enabled under TTY, cutting away overflow on
 the right is always enabled by default.
 
 Truncating the height in TTY is required under Kernel Mode Setting (KMS) support
-to keep the colours from being messed up when the ponies is moved in the screen
+to keep the colours from being messed up when the tigers is moved in the screen
 during print. Prior to version 2.0 this was done either by piping to
 @command{head} (keeps the top) or by piping to @command{tail} (keeps the
 bottom.) @command{head} and @command{tail} takes as argument the number of
@@ -2883,7 +2883,7 @@ some shells have environment variables for this.
 
 Since version 2.1 truncation is done internally in the Python script, before
 that it was done in a custom C program @command{truncater}, that was installed
-to @file{/usr/lib/ponysay/truncater}. It recognised UTF-8 ANSI escape sequences,
+to @file{/usr/lib/tigersay/truncater}. It recognised UTF-8 ANSI escape sequences,
 including OSI P and CSI m, which is essential for the truncation to be correct.
 It also expands tabs to every eighth column and resets the background colour
 when needed, and writes ANSI escape sequences that are on the left side of the
@@ -2904,7 +2904,7 @@ still printed.
 @cindex script languages
 @cindex program languages
 
-Before version 2.0 @command{ponysay} was written primarily in GNU Bash script;
+Before version 2.0 @command{tigersay} was written primarily in GNU Bash script;
 the truncater was however written in C, because it is simple, fast, does not
 pose addition dependencies, and is easy to do byte hacking in.
 
@@ -2926,7 +2926,7 @@ only use Python 3, which as been accomplished in version 2.1.
 @opindex @option{--quoters}
 @pindex @command{auto-auto-complete}
 
-To make it easier to write auto-completion for shells, @command{ponysay}
+To make it easier to write auto-completion for shells, @command{tigersay}
 supports the options @option{--onelist}, @option{++onelist}, @option{--Onelist}
 and @option{--quoters}, which has no short versions. To make it even easier we
 use @command{auto-auto-complete} (@url{https://www.github.com/maandree/auto-auto-complete})
@@ -2934,21 +2934,21 @@ to generate auto-completion scripts, currently it supports @command{bash},
 @command{fish} and @command{zsh}, the built system uses that program to generate
 completion for each shell.
 
-Executing @command{ponysay --onelist} will list every available standard
-(MLP:FiM) pony, independent of where it is located, the output is a sorted and
-consists only of one pony per line.
+Executing @command{tigersay --onelist} will list every available standard
+(MLP:FiM) tiger, independent of where it is located, the output is a sorted and
+consists only of one tiger per line.
 
-Executing @command{ponysay ++onelist} will list every available extra
-(non-MLP:FiM) pony, independent of where it is located, the output is a sorted
-and consists only of one pony per line.
+Executing @command{tigersay ++onelist} will list every available extra
+(non-MLP:FiM) tiger, independent of where it is located, the output is a sorted
+and consists only of one tiger per line.
 
-Executing @command{ponysay --Onelist} will list every available standard pony as
-well as extra pony, independent of where it is located, the output is a sorted
-and consists only of one pony per line.
+Executing @command{tigersay --Onelist} will list every available standard tiger as
+well as extra tiger, independent of where it is located, the output is a sorted
+and consists only of one tiger per line.
 
-@command{ponysay --quoters} work just as @command{ponysay --onelist}, excepts
-it limits the ponies to those that have quotes. Ponies that have quotes,
-but does not exist, i.e. does not have a .pony-file, are not listed.
+@command{tigersay --quoters} work just as @command{tigersay --onelist}, excepts
+it limits the tigers to those that have quotes. Tigers that have quotes,
+but does not exist, i.e. does not have a .tiger-file, are not listed.
 
 Auto-completion scripts should not suggest these options.
 
@@ -2958,18 +2958,18 @@ Auto-completion scripts should not suggest these options.
 @cindex Universal Character Set
 @cindex UCS
 @cindex Unicode
-@cindex pony names
+@cindex tiger names
 
-In earlier versions of @command{ponysay} only the output truncation supported
+In earlier versions of @command{tigersay} only the output truncation supported
 Universal Character Set, though handcoded UTF-8 character counting. Now
-@command{ponysay} lets Python decode the data, Python store all 31 bits of a
+@command{tigersay} lets Python decode the data, Python store all 31 bits of a
 character in as one character, not in UTF-16 as some other languages does, this
 means that the code is agnostic to the character encoding. However in Unicode
 6.1 their are four ranges of combining characters, these do not take up any
 width in proper terminal, we therefore have a class in the code named @code{UCS}
 that help us take them into consideration when determine the length of a string.
 
-Some ponies have names that contain non-ASCII characters, read about it in
+Some tigers have names that contain non-ASCII characters, read about it in
 @ref{Environment variables}. The UCS names are stored in the file
 @file{share/ucsmap}, in it lines that are not empty and does not start with a
 hash (@code{#}) are parsed, and contains a UCS name and a ASCII:ised name.
@@ -2987,53 +2987,53 @@ because it can cause problems on some platforms.
 @cindex contributing
 
 @menu
-* Providing ponies::            Providing ponies.
-* Pony naming guildlines::      Suggestions on how to name your pony files.
+* Providing tigers::            Providing tigers.
+* Tiger naming guildlines::      Suggestions on how to name your tiger files.
 @end menu
 
-@node Providing ponies
-@section Providing ponies
-@cindex create pony file
+@node Providing tigers
+@section Providing tigers
+@cindex create tiger file
 
-Most pony images are browser ponies or desktop ponies, browser ponies is a port
-of desktop ponies, implementing it in JavaScript. Browser ponies are available
-at @url{https://github.com/panzi/Browser-Ponies}. Desktop ponies are available
-at @url{http://desktop-pony-team.deviantart.com/}.
+Most tiger images are browser tigers or desktop tigers, browser tigers is a port
+of desktop tigers, implementing it in JavaScript. Browser tigers are available
+at @url{https://github.com/panzi/Browser-Tigers}. Desktop tigers are available
+at @url{http://desktop-tiger-team.deviantart.com/}.
 
-There is also a collection of ponies that are not yet pixelated in a Java
-reimplementation of the early Ponysay:
-@url{https://github.com/maandree/unisay/tree/develop/dev/newponies}
+There is also a collection of tigers that are not yet pixelated in a Java
+reimplementation of the early Tigersay:
+@url{https://github.com/maandree/unisay/tree/develop/dev/newtigers}
 
-There is a checklist named @file{pony-checklist} at the @file{dev/} directory.
-You can use the check which ponies are added and which are not. Please update it
+There is a checklist named @file{tiger-checklist} at the @file{dev/} directory.
+You can use the check which tigers are added and which are not. Please update it
 when fit.
 @*
 
-New ponies can be created from regular images by using util-say, which is
+New tigers can be created from regular images by using util-say, which is
 available at @url{https://github.com/maandree/util-say}.
-Prior to version 2.1 of @command{ponysay}, @command{img2xterm} could be used,
-by since version 2.1 @command{ponysay} is using a new format that only util-say
+Prior to version 2.1 of @command{tigersay}, @command{img2xterm} could be used,
+by since version 2.1 @command{tigersay} is using a new format that only util-say
 supports. @command{img2xterm} (@url{https://github.com/rossy2401/img2xterm})
 was used in the early stage, but util-say tries to optimise the images in some
 aspects: as good as possible for low capability terminals, tries to place the
-pony–balloon link, displayed as good as possible when marked in the terminal
+tiger–balloon link, displayed as good as possible when marked in the terminal
 (somewhat compromised by the first aspect,) and same width on all rows.
 
 Using util-say:
 @pindex util-say
-@pindex @command{img2ponysay}
+@pindex @command{img2tigersay}
 @cartouche
 @example
-@command{img2ponysay -2 -- SOURCE_IMAGE > PONY_FILE}
+@command{img2tigersay -2 -- SOURCE_IMAGE > TIGER_FILE}
 
-@code{PONY_FILE} should end with @file{.pony} and be localed in @file{ponies/},
-or @file{extraponies/} if the pony is not a MLP:FiM pony.
+@code{TIGER_FILE} should end with @file{.tiger} and be localed in @file{tigers/},
+or @file{extratigers/} if the tiger is not a MLP:FiM tiger.
 
 Omit @option{-2} if the source image does not use double pixel size.
 
 For more information is available in util-say's info manual.
-@command{img2ponysay} is a legacy command that uses the default settings of
-@command{ponytool} for converting a image file to a pony file.
+@command{img2tigersay} is a legacy command that uses the default settings of
+@command{tigertool} for converting a image file to a tiger file.
 @end example
 @end cartouche
 
@@ -3043,15 +3043,15 @@ For more information is available in util-say's info manual.
 @cindex PNG images
 @cindex images, PNG
 @cindex Portable Network Graphics
-If you have util-say installed, which is required to build ponies, you can use
-PNG files as argument the for @command{ponysay -f}, this requires that the file
+If you have util-say installed, which is required to build tigers, you can use
+PNG files as argument the for @command{tigersay -f}, this requires that the file
 is named @file{.png} at the end.
 
 @cindex palette
 @cindex xterm palette
-@cindex pony palette
+@cindex tiger palette
 @cindex colour palette
-The following @command{bash} code will print the palette the ponies
+The following @command{bash} code will print the palette the tigers
 (the terminals) use:
 @cartouche
 @example
@@ -3068,44 +3068,44 @@ done; echo
 
 @*
 For the palette to be correct, which is especially important when you draw
-ponies, you must not redefine the colours in the range 16 to 255 (inclusive).
+tigers, you must not redefine the colours in the range 16 to 255 (inclusive).
 
-@cindex ttypony
-When a pony is added please also add a ttypony version, i.e. the pony files
+@cindex ttytiger
+When a tiger is added please also add a ttytiger version, i.e. the tiger files
 used in TTY, but if you don't please state so in the pull request so we do not
 miss the create it; the simplest way to do this is to run
-@command{dev/dist.sh ttyponies} after adding the ponies to @file{ponies/},
-running @command{dev/dist.sh ttyponies} will build (or rebuild) all ttyponies
-with a pony present in @file{ponies/}, and creates all needed symlinks.
+@command{dev/dist.sh ttytigers} after adding the tigers to @file{tigers/},
+running @command{dev/dist.sh ttytigers} will build (or rebuild) all ttytigers
+with a tiger present in @file{tigers/}, and creates all needed symlinks.
 
-To be able to run @command{dev/dist.sh ttyponies} you must have the packages
-listed under @ref{Dependencies for pony providers}.
+To be able to run @command{dev/dist.sh ttytigers} you must have the packages
+listed under @ref{Dependencies for tiger providers}.
 
-@cindex ponyquotes
+@cindex tigerquotes
 @cindex quotes
-Also when adding new ponies, please map them up in the file
-@file{ponyquotes/ponies}. If the pony is a new pony without any other
-alternative image just add it to a new line, without @file{.pony}, preferably
+Also when adding new tigers, please map them up in the file
+@file{tigerquotes/tigers}. If the tiger is a new tiger without any other
+alternative image just add it to a new line, without @file{.tiger}, preferably
 in its alphabetical position. If the file is a symlink add it to the same line
-as the target pony, and if the pony has and alternative image add it the the
-same line as that pony. Ponies on the same line are separated with a plus sign
+as the target tiger, and if the tiger has and alternative image add it the the
+same line as that tiger. Tigers on the same line are separated with a plus sign
 (@code{+}) without any white space. When a line is too long for a file name
 (this has happened to Pinkie Pie [@file{pinkie}],) it must be split into
-multiple lines, these lines should have their first pony file in common.
+multiple lines, these lines should have their first tiger file in common.
 
 
-@node Pony naming guildlines
-@section Pony naming guildlines
-@cindex naming ponies
-@cindex pony naming
+@node Tiger naming guildlines
+@section Tiger naming guildlines
+@cindex naming tigers
+@cindex tiger naming
 
 These are not rules, this are guildlines you can use when in doubt on how you
-want to name your ponies. That is, these are only suggestioned based on
+want to name your tigers. That is, these are only suggestioned based on
 observion of current practice and discussions, it is probable that these
 suggestions are not optimal in complex cases.
 
 Try to follow the MLP:FiM Wikia on
-@url{http://mlp.wikia.com/wiki/List_of_ponies}, if it is in conflict with an
+@url{http://mlp.wikia.com/wiki/List_of_tigers}, if it is in conflict with an
 authorised game, such as Gameloft, it is more likely that that game has make
 an error, especially ignore a game on palette mismatch, and the Wikia is
 probabily more agreed with fist party merchandice, fans and crew at same time.
@@ -3126,16 +3126,16 @@ a further discusion for renaming or not is needed]
 @item Script and others: Sometimes a name can become official if was used in the script or in
 CC for the official DVD.
 @item Placeholder: Any fan given name from a voted process in a open procees on
-@url{http://reddit.com/r/listofponies} where anypony can vote or give sugestions fallow
+@url{http://reddit.com/r/listoftigers} where anytiger can vote or give sugestions fallow
 they rules. These ones @emph{CAN} potentially becomed official names 
-or/and influence subsecuent discutions about renaming ponies. 
+or/and influence subsecuent discutions about renaming tigers. 
 @end itemize
 
-Sometimes there are background ponies with the same palette and cutie mark, but
-of different kinds (earth pony, unicorn, pegasus and so on). In these cases the
-Wikia often list them as the same pony, they are given the same name. When this
-happens you can name the pony that appears first in the show just the name and
-append either `earth', `unicorn' or `pegasus' depending on the kind. If the pony
+Sometimes there are background tigers with the same palette and cutie mark, but
+of different kinds (earth tiger, unicorn, pegasus and so on). In these cases the
+Wikia often list them as the same tiger, they are given the same name. When this
+happens you can name the tiger that appears first in the show just the name and
+append either `earth', `unicorn' or `pegasus' depending on the kind. If the tiger
 is a background alicorn, it is a princess and is titled as such, you can bet
 your sweet flank the Wikia will have given her a royal name 
 [look ´Princess Erroria' second appearence].
@@ -3148,14 +3148,14 @@ Symbolic links can help in this last case.
 
 @node Distributing
 @chapter Distributing
-@cindex distributing ponysay
+@cindex distributing tigersay
 @cindex package maintaining
 @cindex OS package maintaining
 @cindex maintaining OS package
 @cindex FHS
 @cindex filesystem hierarchy standard
 
-If you are planning on maintaining @command{ponysay} in your favourite operating
+If you are planning on maintaining @command{tigersay} in your favourite operating
 system you should first read @ref{Required runtime dependencies} and
 @ref{Optional runtime dependencies}. If your OS does not follow
 Filesystem Hierarchy Standard (FHS), e.g. installing amusement binaries in
@@ -3163,11 +3163,11 @@ Filesystem Hierarchy Standard (FHS), e.g. installing amusement binaries in
 equivalent directories you should read about configurations in
 @ref{Custom installations}.
 
-Apart from this, you should configure @command{ponysay} before building it with
+Apart from this, you should configure @command{tigersay} before building it with
 the option @option{--everything}. Otherwise only the @command{info} manual and
 the English man page will be installed for documentation.
 
-Please inform us about your distribution so we can list it so everypony
+Please inform us about your distribution so we can list it so everytiger
 can see it.
 
 @*
@@ -3177,23 +3177,23 @@ well written, it just contains the core of an stable @command{git} distribution.
 
 @cartouche
 @example
-pkgname=ponysay
+pkgname=tigersay
 pkgver=3.0.1
 pkgrel=1
 arch=('any')
-pkgdesc="Cowsay reimplementation for ponies"
-url="https://github.com/erkin/ponysay"
+pkgdesc="Cowsay reimplementation for tigers"
+url="https://github.com/erkin/tigersay"
 license=('custom:GPL3' 'FDL')
 depends=('python>=3' 'coreutils')
 optdepends=("util-say>=3: Improved TTY support with KMS and PNG files"
-	"auto-auto-completion: Give autocompletion function for ponysay to bash, zsh and fish (need rebuild)")
+	"auto-auto-completion: Give autocompletion function for tigersay to bash, zsh and fish (need rebuild)")
 makedepends=('git' 'texinfo' 'info' 'gzip' 'python>=3')
-source=("ponysay::git+https://github.com/erkin/ponysay")
+source=("tigersay::git+https://github.com/erkin/tigersay")
 nd5suns=('SKIP')
 
 build()
 @{  
-    cd "$srcdir/ponysay"
+    cd "$srcdir/tigersay"
     git checkout "$pkgver"
 
     ./setup.py --everything --without-pdf-compression  \
@@ -3201,13 +3201,13 @@ build()
                --freedom=partial build
 
     # CHANGE --freedom=partial to --freedom=strict
-    # FOR ONLY COMPLETELY FREE PONIES,
+    # FOR ONLY COMPLETELY FREE TIGERS,
     # useful for GNU/Linux-libre distributions
 @}
 
 package()
 @{   
-    cd "$srcdir/ponysay"
+    cd "$srcdir/tigersay"
     ./setup.py DESTDIR=$pkgdir install
 @}
 @end example
@@ -3222,11 +3222,11 @@ package()
 @table @i
 @item MLP:FiM
 @cindex MLP:FiM
-The television show My Little Pony: Friendship is Magic.
+The television show My Little Tiger: Friendship is Magic.
 
-@item My Little Pony
-@cindex My Little Pony
-The successor to My Pretty Pony, the toy not the short story by Stephen King.
+@item My Little Tiger
+@cindex My Little Tiger
+The successor to My Pretty Tiger, the toy not the short story by Stephen King.
 
 @item TTY
 @itemx Linux VT
@@ -3242,49 +3242,49 @@ devices used for terminals by Linux VT, which is @file{/dev/tty*}.
 A feature in Linux allowing mode setting in kernel-space, this gives the TTY,
 for example better colour support. I would go to Wikipedia for more information.
 
-@item ttyponies
-@cindex ttyponies
-Pony files used in TTY.
+@item ttytigers
+@cindex ttytigers
+Tiger files used in TTY.
 
-@item kmsponies
-@cindex kmsponies
-Pony files generated for use in TTY with custom TTY colour palette and KMS
+@item kmstigers
+@cindex kmstigers
+Tiger files generated for use in TTY with custom TTY colour palette and KMS
 support.
 
-@item extraponies
-@itemx extra ponies
-@cindex extraponies
-@cindex extra ponies
-Pony files of ponies that are not a part of MLP:FiM.
-@item standard ponies
-@cindex standard ponies
+@item extratigers
+@itemx extra tigers
+@cindex extratigers
+@cindex extra tigers
+Tiger files of tigers that are not a part of MLP:FiM.
+@item standard tigers
+@cindex standard tigers
 
-Pony files of ponies that are a part of MLP:FiM.
-@item systemponies
-@itemx sysponies
-@cindex systemponies
-@cindex sysponies
-Pony files located in @file{/usr/share/ponysay}.
+Tiger files of tigers that are a part of MLP:FiM.
+@item systemtigers
+@itemx systigers
+@cindex systemtigers
+@cindex systigers
+Tiger files located in @file{/usr/share/tigersay}.
 
-@item homeponies
-@itemx usrponies
-@cindex homeponies
-@cindex usrponies
-Pony files located in @file{$@{XDG_DATA_HOME@}/ponysay} or
-@file{~/.local/share/ponysay} (fallback).
+@item hometigers
+@itemx usrtigers
+@cindex hometigers
+@cindex usrtigers
+Tiger files located in @file{$@{XDG_DATA_HOME@}/tigersay} or
+@file{~/.local/share/tigersay} (fallback).
 
-@item browser ponies
-@cindex browser ponies
-A JavaScript program which is the source for most of our ponies. It is a port of
-@i{desktop ponies}.
+@item browser tigers
+@cindex browser tigers
+A JavaScript program which is the source for most of our tigers. It is a port of
+@i{desktop tigers}.
 
-@item desktop ponies
-@cindex desktop ponies
+@item desktop tigers
+@cindex desktop tigers
 A program for Windows (need @command{.NET framework 4}), macOS (need 
 @command{Mono 3.0.2} and @command{XQuartz}) and Unix (need 
 @command{mono} and @command{mono-basic}) this say they README file, but 
 is reported have really many problems or simply not work outside Windows)
-that run gif pixelated ponies like those ones on @command{ponysay} on your
+that run gif pixelated tigers like those ones on @command{tigersay} on your
 screen with interactivity one and each other, quotes and one or two games. 
 Programmed by RoosterDragon with help of artists like Botchan, Jay Wright and
 many others artist. 
@@ -3292,33 +3292,33 @@ many others artist.
 @item ponification
 @cindex ponification
 The process of converting English text to Equestrian English.
-The process if transforming a non-pony artowork, character history or another
-thing into a pony version of that.
+The process if transforming a non-tiger artowork, character history or another
+thing into a tiger version of that.
 
 @item Equestrian English
 @cindex Equestrian English
-The English dialect spoken by the ponies in MLP:FiM, the basic role is that it
+The English dialect spoken by the tigers in MLP:FiM, the basic role is that it
 is American English with as many words and parts of words as possible exchanged
-to words having to do with ponies, including the work `pony' itself. This is
+to words having to do with tigers, including the work `tiger' itself. This is
 normally the language we, the developers, write in, except we may use another
 English, e.g. British English or Basic English, as the base language.
 
-@item best.pony
-@cindex best.pony
-The pony you think is [the] best pony. It should be a symlink pony. It is a
+@item best.tiger
+@cindex best.tiger
+The tiger you think is [the] best tiger. It should be a symlink tiger. It is a
 feature affecting the @option{-f}, @option{+f}, @option{-F} and @option{-q}
 options.
 
-@item pony symlink
-@itemx symlink pony
-@cindex pony symlink
-@cindex symlink pony
-A pony file that is a symbolic link to another pony file. Symbolic links can be
+@item tiger symlink
+@itemx symlink tiger
+@cindex tiger symlink
+@cindex symlink tiger
+A tiger file that is a symbolic link to another tiger file. Symbolic links can be
 created with the command @command{ln -s TARGET SYMLINK}.
 
-@item ponyquotes
-@cindex ponyquotes
-A feature enabling ponies to quote them self from MLP:FiM.
+@item tigerquotes
+@cindex tigerquotes
+A feature enabling tigers to quote them self from MLP:FiM.
 
 @item environment variables
 @cindex environment variables
@@ -3413,14 +3413,14 @@ ANSI escape sequences.
 @heading Version 3.0.4
 @itemize @bullet
 @item
-New extraponies: @file{raripunk}, @file{smolder}, @file{solarflare}
+New extratigers: @file{raripunk}, @file{smolder}, @file{solarflare}
 
 @end itemize
 
 @heading Version 3.0.3
 @itemize @bullet
 @item
-New ponies: @file{auntorange}, @file{caballeron}, @file{cocopommel}, @file{coloratura}, 
+New tigers: @file{auntorange}, @file{caballeron}, @file{cocopommel}, @file{coloratura}, 
 @file{coriander}, @file{doublediamond}, @file{ember}, @file{flurryheart}, @file{fluttershybat}, 
 @file{fluttershybathang}, @file{freshcoat}, @file{goldiedelicious}, @file{grace}, @file{greta}, 
 @file{kevin}, @file{kingthorax}, @file{lovemelody}, @file{moondancer}, @file{plaidstripes}, @file{pharynx}, 
@@ -3429,9 +3429,9 @@ New ponies: @file{auntorange}, @file{caballeron}, @file{cocopommel}, @file{color
 @file{treehugger}, @file{troubleshoes}, @file{twilightbreezie}, @file{whoanelly}, 
 @file{zephyrbreeze}, @file{zipporwhill}, @file{zipporwhillsfather}
 @item
-New extraponies: @file{cocoachill}, @file{riverbeauty}, @file{velvetremedy}
+New extratigers: @file{cocoachill}, @file{riverbeauty}, @file{velvetremedy}
 @item
-Pony symlink added:
+Tiger symlink added:
 @itemize @bullet
 @item @file{cookiecrumbles} @arrow{} @file{raritysmom}
 @item @file{bettyboufant} @arrow{} @file{raritysmom}
@@ -3467,7 +3467,7 @@ Initial fullwidth CJK characters support.
 @heading Version 3.0.2
 @itemize @bullet
 @item
-New ponies: @file{ahuizotl}, @file{brucemane}, @file{cheesesandwich}, @file{coldheart}, 
+New tigers: @file{ahuizotl}, @file{brucemane}, @file{cheesesandwich}, @file{coldheart}, 
 @file{creampuff}, @file{cremebrulee}, @file{deepblue}, @file{fleetfoot}, 
 @file{filmreel}, @file{flashsentry}, @file{hairytipper}, @file{ironwill}, 
 @file{mane-iac}, @file{mantishy}, @file{maudepie}, @file{maybelle}, @file{misty}, 
@@ -3475,20 +3475,20 @@ New ponies: @file{ahuizotl}, @file{brucemane}, @file{cheesesandwich}, @file{cold
 @file{pumpkincake}, @file{rainbowdashcrystal}, @file{rainbowdrop}, 
 @file{rainbowfim}, @file{seabreeze}, @file{shoeshine}, 
 @file{shortround}, @file{strawberrycream}, @file{sunsetshimmer}, @file{tealove},
-@file{theoldenpony}, @file{unclewing}, @file{yearling}, @file{wildflower}
+@file{theoldentiger}, @file{unclewing}, @file{yearling}, @file{wildflower}
 @item
-New extraponies: @file{aurora}, @file{aquarius}, @file{archlinux}, @file{aries},
+New extratigers: @file{aurora}, @file{aquarius}, @file{archlinux}, @file{aries},
 @file{barbara}, @file{buttonmom}, @file{calamity}, @file{cancer}, @file{capricorn},
 @file{childrenofthenight}, @file{chrome}, @file{coffeetalk}, @file{coffeewalk},
 @file{drizzle}, @file{firefox}, @file{fluffle}, @file{freckles}, @file{fyreflyready},
-@file{gemini}, @file{gnupony}, @file{internetexplorer}, @file{kingsley},
+@file{gemini}, @file{gnutiger}, @file{internetexplorer}, @file{kingsley},
 @file{kingsleybanner}, @file{leo}, @file{libra}, @file{lilmissrarity},
 @file{littlepip}, @file{milky}, @file{milkylay}, @file{opera}, @file{oscura},
 @file{pisces}, @file{princeartemis}, @file{reddit}, @file{robodash}, @file{sagittarius}, 
 @file{scorpio}, @file{seabreeze}, @file{snowdrop-crew}, @file{solaris}, @file{starstruck},
 @file{sweetiebot}, @file{taurus}, @file{twibrain}, @file{virgo}, @file{wiggles}
 @item
-Pony symlink added:
+Tiger symlink added:
 @itemize @bullet
 @item @file{walter} @arrow{} @file{waltercoltchack}
 @item @file{barbra} @arrow{} @file{barbara}
@@ -3507,14 +3507,14 @@ from 40 to 65, to wrap messages better.
 @file{nightmare} has renamed into @file{nightmaremoon} for concistency 
 with the comic
 @item
-@file{pipsqueak} from ponies has renamed to @file{pipsqeakpirate} and 
-they extraponies counterpart moved to ponies as now is canon they normal 
+@file{pipsqueak} from tigers has renamed to @file{pipsqeakpirate} and 
+they extratigers counterpart moved to tigers as now is canon they normal 
 appearance.
 @item
 @file{ironwill} (3.0.1 and lower) has been renamed to 
 @file{ironwillwalk} because now we have a non walk version to be master.
 @item
-@file{doctor} has ben reintegrated to ponies thanks to official comic
+@file{doctor} has ben reintegrated to tigers thanks to official comic
 issue 8 where @file{drhooves} is siting alongside @file{doctor} and in
 front of @file{celestia}
 @item
@@ -3524,7 +3524,7 @@ Swedish manual page added.
 @item
 @option{+h} (@option{++help}, @option{--help-colour}) added.
 @item
-@file{auto-auto-completion} now is no more part of @command{ponysay}, 
+@file{auto-auto-completion} now is no more part of @command{tigersay}, 
 therefor you need install them and rebuild to get 
 @emph{auto-completion}, otherwise these @emph{auto-completion} files 
 aren't installed.                
@@ -3533,18 +3533,18 @@ aren't installed.
 @heading Version 3.0.1
 @itemize @bullet
 @item
-New ponies: @file{harshwhinny}
+New tigers: @file{harshwhinny}
 @item
-All ponies has been reviewed and improved when needed.
+All tigers has been reviewed and improved when needed.
 @item
-The @command{ponysay-tool} command is now installed.
+The @command{tigersay-tool} command is now installed.
 @end itemize
 
 
 @heading Version 3.0
 @itemize @bullet
 @item
-New ponies: @file{applesplit}, @file{amira},  @file{babseed}, @file{bear},
+New tigers: @file{applesplit}, @file{amira},  @file{babseed}, @file{bear},
 @file{beautybrass}, @file{bigmacsleep}, @file{billneiigh},
 @file{cadancecrystal}, @file{cadancescruffy}, @file{cloudchaser},
 @file{descent}, @file{gingersnap}, @file{haakim}, @file{hayseed},
@@ -3558,9 +3558,9 @@ New ponies: @file{applesplit}, @file{amira},  @file{babseed}, @file{bear},
 @file{twilacorn}, @file{twilightcrystal}, @file{twilightfly},
 @file{twilightpricess}, @file{twilightwings}, @file{twinkleshine}
 @item
-New extraponies: @file{donutpony}, @file{gleamingshield}, @file{hastelle},
+New extratigers: @file{donuttiger}, @file{gleamingshield}, @file{hastelle},
 @file{johndelancie}, @file{jristz}, @file{maandree}, @file{orion},
-@file{pipsqueak}, @file{pardise}, @file{pizzapony}, @file{snowdrop},
+@file{pipsqueak}, @file{pardise}, @file{pizzatiger}, @file{snowdrop},
 @file{tempo}, @file{ticket}
 @item
 @file{lotusbloosom} has been renamed to @file{lotusblossom} (typo)
@@ -3571,50 +3571,50 @@ New extraponies: @file{donutpony}, @file{gleamingshield}, @file{hastelle},
 @item
 Renamed option @option{-F} to @option{+f} and option @option{--F} to @option{++f}, @option{-F} and @option{--F} has new definitions.
 @item
-Environment variable @env{PONYSAY_TYPO_LIMIT} has been added.
+Environment variable @env{TIGERSAY_TYPO_LIMIT} has been added.
 @item
-Environment variable @env{PONYSAY_WRAP_HYPHEN} has been added.
+Environment variable @env{TIGERSAY_WRAP_HYPHEN} has been added.
 @item
-Environment variable @env{PONYSAY_WRAP_LIMIT} has been added.
+Environment variable @env{TIGERSAY_WRAP_LIMIT} has been added.
 @item
-Environment variable @env{PONYSAY_WRAP_EXCEED} has been added.
+Environment variable @env{TIGERSAY_WRAP_EXCEED} has been added.
 @item
-Added support for @file{~/.ponysayrc} with the alternatives:
-@file{$@{XDG_CONFIG_HOME@}/ponysay/ponysayrc}
-and @file{~/.config/ponysay/ponysayrc} as well as the global fallback
-@file{/etc/ponysayrc}
+Added support for @file{~/.tigersayrc} with the alternatives:
+@file{$@{XDG_CONFIG_HOME@}/tigersay/tigersayrc}
+and @file{~/.config/tigersay/tigersayrc} as well as the global fallback
+@file{/etc/tigersayrc}
 @item
 @option{-f}, @option{+f} and @option{-q} may be unargumented if that are at
 the end of the command line.
 @item
-@command{ponysay-tool} is introduced, it can be used to edit, remove and copy
-pony meta data, and more.
+@command{tigersay-tool} is introduced, it can be used to edit, remove and copy
+tiger meta data, and more.
 @item
-@command{ponysay-tool --kms} generates all kmsponies for the current
+@command{tigersay-tool --kms} generates all kmstigers for the current
 TTY palette.
 @item
-Pony metadata tags @var{BALLOON TOP} and @var{BALLOON BOTTOM} can be used to
+Tiger metadata tags @var{BALLOON TOP} and @var{BALLOON BOTTOM} can be used to
 specify how much extra height the balloon causes at the top and at the bottom
-of the pony.
+of the tiger.
 @item
-@file{$@{XDG_DATA_HOME@}/ponysay/*} is allowed in favour of
-@file{$@{HOME@}/.local/share/ponysay/*}
+@file{$@{XDG_DATA_HOME@}/tigersay/*} is allowed in favour of
+@file{$@{HOME@}/.local/share/tigersay/*}
 @item
 Balloons can be have and explicit minimum column span with placement
 justification.
 @item
-Only ponies that fit the terminal will be randomly selected (for directory
-with pony dimension files generated), however if no pony fits, any of the can
+Only tigers that fit the terminal will be randomly selected (for directory
+with tiger dimension files generated), however if no tiger fits, any of the can
 be randomly selected.
 @item
 Setup option @option{--sysconf-dir} with default value @file{/etc} added,
 @item
 New manditory setup option @option{--freedom}.
 @item
-Pony metadata options added: @option{--info}, @option{++info} and
+Tiger metadata options added: @option{--info}, @option{++info} and
 @option{--restrict}.
 @item
-@file{fillycelestia} and @file{filliestia} has been moved to @file{extraponies}.
+@file{fillycelestia} and @file{filliestia} has been moved to @file{extratigers}.
 @item
 @file{shadowbolts} has been renamed to @file{nightingale} (shadowbolts split)
 @item
@@ -3630,7 +3630,7 @@ Pony metadata options added: @option{--info}, @option{++info} and
 @item
 @file{maliot} renamed to @file{melilot} (typo)
 @item
-Pony symlink added:
+Tiger symlink added:
 @itemize @bullet
 @item @file{lily} @arrow{} @file{lilyvalley}
 @item @file{sweetiedrops} @arrow{} @file{bonbon}
@@ -3653,9 +3653,9 @@ Bug fix: correction in the -W option broke the -o option.
 @heading Version 2.9
 @itemize @bullet
 @item
-New ponies: @file{pinkieumbrelahatfear}, @file{twilighttime}
+New tigers: @file{pinkieumbrelahatfear}, @file{twilighttime}
 @item
-New extraponies: @file{molestia} (Tumblr)
+New extratigers: @file{molestia} (Tumblr)
 @item
 The option @option{-q} works like @option{-f} and @option{-F}, it takes one
 argument, and may be used multiple times for more arguments.
@@ -3664,11 +3664,11 @@ The old option @option{-q} is renamed to @option{--q}.
 @item
 The options @option{--f} and @option{--F} has been added.
 @item
-Weighted distance for autocorrection on pony names and boolean style name is
+Weighted distance for autocorrection on tiger names and boolean style name is
 set to 5, rather than unlimited. Currently this cannot be modified
 (without editing the source code.)
 @item
-If file descriptor 3 is definied when @command{ponysay} is executed,
+If file descriptor 3 is definied when @command{tigersay} is executed,
 extra information is printed to it.
 @item
 Arguments starting with @code{n} or @code{i} is allowed for @option{-W}.
@@ -3678,18 +3678,18 @@ Arguments starting with @code{n} or @code{i} is allowed for @option{-W}.
 @heading Version 2.8
 @itemize @bullet
 @item
-New ponies: @file{airheart}, @file{bastionyorsets}, @file{gustavelegrand}, @file{milkyway},
+New tigers: @file{airheart}, @file{bastionyorsets}, @file{gustavelegrand}, @file{milkyway},
 @file{peppermoon}, @file{pinkacopter}, @file{pinkiefly}, @file{pinkieparade},
 @file{pinkieumbrellahat}, @file{shiningarmorwedding}, @file{soaringofficer},
 @file{starlight}, @file{sunnyrays}, @file{sweatiesing}, @file{tenderheart}, @file{tom},
 @file{twilightspike}, @file{zecorabalance}
 @item
-New extraponies: @file{applejack} (Tumblr), @file{applejack-63},
+New extratigers: @file{applejack} (Tumblr), @file{applejack-63},
 @file{artemis}, @file{blueberry}, @file{butterscotch},
 @file{drhoovesdiscorded} (Tumblr), @file{duskshine}, @file{elusive},
 @file{rainbowblitz}
 @item
-Pony symlink added:
+Tiger symlink added:
 @itemize @bullet
 @item @file{georgewashingtony} @arrow{} @file{bastionyorsets}
 @end itemize
@@ -3705,11 +3705,11 @@ The word wrapper colours the inserted hyphens in red.
 Support for terminal capabilities emulation with the flags @option{-X},
 @option{-V} and @option{-K}.
 @item
-Support for printing just the pony, using the flag @option{-o}.
+Support for printing just the tiger, using the flag @option{-o}.
 @item
 Colouring option flags are added.
 @item
-Automatic correction of incorrectly spelled pony names and balloon style
+Automatic correction of incorrectly spelled tiger names and balloon style
 names added.
 @end itemize
 
@@ -3717,13 +3717,13 @@ names added.
 @heading Version 2.7
 @itemize @bullet
 @item
-New ponies: @file{basil}, @file{cloudkicker}, @file{cerberus}, @file{cow}, @file{derpysad},
+New tigers: @file{basil}, @file{cloudkicker}, @file{cerberus}, @file{cow}, @file{derpysad},
 @file{flowertrio}, @file{frederickhorseshoepin}, @file{horsemd}, @file{jeffletroski},
 @file{jesuspezuna}, @file{joe}, @file{joetuxedo}, @file{manticore},
 @file{meadownsong}, @file{meliot}, @file{pinkiegummydisguise}, @file{seaswirl},
 @file{theodoredonaldkerabatsos}, @file{turf}, @file{waltercoltchak}
 @item
-New extraponies: @file{blueballblitz} (Varous fanfics, Shadowbolt), @file{drhooves1},
+New extratigers: @file{blueballblitz} (Varous fanfics, Shadowbolt), @file{drhooves1},
 @file{drhooves2}, @file{drhooves3}, @file{drhooves4}, @file{drhooves5}, @file{drhooves6},
 @file{drhooves7}, @file{drhooves8}, @file{drhooves9}, @file{drhooves10}, @file{drhooves11},
 @file{nyx} (Fanfic: Past Sins), @file{nyxdisguised} (Fanfic: Past Sins),
@@ -3737,7 +3737,7 @@ New extraponies: @file{blueballblitz} (Varous fanfics, Shadowbolt), @file{drhoov
 
 @itemize @bullet
 @item
-New ponies: @file{applebloomdance}, @file{blueberry}, @file{blueberrycake},
+New tigers: @file{applebloomdance}, @file{blueberry}, @file{blueberrycake},
 @file{blueharvest}, @file{candylicious}, @file{cherrycola}, @file{cracky},
 @file{cutiemarkcrusaders}, @file{derpybags}, @file{derpycloud},
 @file{firestreak}, @file{hughjelly}, @file{lemonhearts}, @file{lyrabonbon},
@@ -3746,11 +3746,11 @@ New ponies: @file{applebloomdance}, @file{blueberry}, @file{blueberrycake},
 @file{silverspeed}, @file{surprise} (wonderbolt), @file{thunderlane},
 @file{timeturner}, @file{twilightthebearded}
 @item
-New extraponies: @file{faust} (alicorn), @file{maria} (Moonstuck, seapony),
-@file{posey} (Tumblr), @file{slanderpony}, @file{sparkler} (Tumblr),
+New extratigers: @file{faust} (alicorn), @file{maria} (Moonstuck, seatiger),
+@file{posey} (Tumblr), @file{slandertiger}, @file{sparkler} (Tumblr),
 @file{twilight} (Tumblr)
 @item
-Pony symlink added:
+Tiger symlink added:
 @itemize @bullet
 @item @file{bonbonlyra} @arrow{} @file{lyrabonbon}
 @item @file{epona} @arrow{} @file{quickfix}
@@ -3759,7 +3759,7 @@ Pony symlink added:
 @item @file{lotusbloosom} @arrow{} @file{lotus}
 @end itemize
 @item
-@file{doctor} and @file{doctornohat} has become extraponies,
+@file{doctor} and @file{doctornohat} has become extratigers,
 because their mane style is differenct from in the TV show.
 And @file{timeturner} no longer links to any of them.
 @item
@@ -3771,7 +3771,7 @@ And @file{timeturner} no longer links to any of them.
 
 @itemize @bullet
 @item
-New extraponies: @file{sealyra}
+New extratigers: @file{sealyra}
 @item
 Build system as compatibility with standard GNU Make build system.
 @end itemize
@@ -3798,30 +3798,30 @@ Nothing worth mentioning.
 
 @itemize @bullet
 @item
-Support for @file{best.pony} file.
+Support for @file{best.tiger} file.
 @item
 @option{-q} accepts file names.
 @item
 Improved Unicode support: treats combining characters as invisible.
 @item
-Optional support for UCS pony names.
+Optional support for UCS tiger names.
 @item
-Pony files and balloon style files can be pipes (as well as sockets, doors
+Tiger files and balloon style files can be pipes (as well as sockets, doors
 and as always regular files.)
 @item
 Support cowsay style message compression.
 @item
-New ponies: @file{blaze}
+New tigers: @file{blaze}
 @item
-New extraponies: @file{fyrefly} (Tumblr), @file{surprise} (Tumblr), @file{woona}
+New extratigers: @file{fyrefly} (Tumblr), @file{surprise} (Tumblr), @file{woona}
 (moonstuck), @file{woonanohat} (moonstuck)
 @item
-Pony symlink added:
+Tiger symlink added:
 @itemize @bullet
 @item @file{pinkieoink} @arrow{} @file{oinkoinkoink}
 @end itemize
 @item
-Support for non-MLP:FiM ponies (known as extraponies).
+Support for non-MLP:FiM tigers (known as extratigers).
 @c BEGIN the following is too descriptive for the plain/text change log
 This is implemented with the options @option{-F}, @option{+l}, and @option{+L}
 corresponding to @option{-f}, @option{-l}, and @option{-L}.
@@ -3833,16 +3833,16 @@ corresponding to @option{-f}, @option{-l}, and @option{-L}.
 
 @itemize @bullet
 @item
-Full support for arbitrary positioning of balloon in pony files.
+Full support for arbitrary positioning of balloon in tiger files.
 @item
-ANSI colour sequences in pony files are applied only to the pony image,
+ANSI colour sequences in tiger files are applied only to the tiger image,
 not the balloon link or the balloon itself.
 @item
 Support for colours in the message.
 @item
 Support custom balloon styles using the option @option{-b}, @option{-B} will
 list all available. This list depends on whether you are invoking
-@command{ponysay} or @command{ponythink}
+@command{tigersay} or @command{tigerthink}
 @end itemize
 
 
@@ -3857,16 +3857,16 @@ Nothing worth mentioning.
 @item
 @file{applebumkin} is renamed to @file{applebumpkin}.
 @item
-New ponies: @file{owlowiscious}, @file{purplehaze}
+New tigers: @file{owlowiscious}, @file{purplehaze}
 @item
 Cowsay has be reimplemented, and have full Unicode support and support
 for @command{figlet} style messages.
 @item
-Deleted environment variables: @env{PONYSAY_COWSAY}, @env{PONYSAY_COWTHINK}
+Deleted environment variables: @env{TIGERSAY_COWSAY}, @env{TIGERSAY_COWTHINK}
 @item
 You will need Python 3, but not GNU Bash, Perl or Cowsay.
 @item
-New .pony file format is used:
+New .tiger file format is used:
 @c BEGIN the following is too descriptive for the plain/text change log
 @command{unisay}'s format instead of @command{cowsay}'s Perl based format.
 This includes arbitrary position of balloon, mirrored balloon links, and
@@ -3883,7 +3883,7 @@ Makefile is generated by running @command{./configure}.
 @item
 All Perl scripts and almost all Bash are reimplemented in one Python 3 script.
 @item
-kmsponies4ponysay is included.
+kmstigers4tigersay is included.
 @end itemize
 
 
@@ -3908,11 +3908,11 @@ Make file is improved.
 
 @itemize @bullet
 @item
-New ponies: @file{forestspirit}, @file{hollydash}, @file{raggedy}, @file{rhyme}
+New tigers: @file{forestspirit}, @file{hollydash}, @file{raggedy}, @file{rhyme}
 @item
 @file{sindy} is renamed to @file{powderrouge}.
 @item
-Pony symlink added:
+Tiger symlink added:
 @itemize @bullet
 @item @file{sindy} @arrow{} @file{powderrouge}
 @end itemize
@@ -3926,17 +3926,17 @@ the default value is @file{/usr}
 
 @itemize @bullet
 @item
-ponyquotes4ponysay is included.
+tigerquotes4tigersay is included.
 @item
-Support for extension: kmsponies4ponysay.
+Support for extension: kmstigers4tigersay.
 @item
-Pony symlinks added:
+Tiger symlinks added:
 @itemize @bullet
 @item @file{mrsparkle} @arrow{} @file{nightlight}
 @item @file{elsie} @arrow{} @file{prettyvision}
 @end itemize
 @item
-New ponies: @file{ace}, @file{blueblood}, @file{filthyrich}, @file{gingergold},
+New tigers: @file{ace}, @file{blueblood}, @file{filthyrich}, @file{gingergold},
 @file{hayfever}, @file{highscore}, @file{junebug}, @file{mrsparkle},
 @file{persnickety}, @file{ponet}, @file{screwloose}, @file{tornadobolt}.
 @item
@@ -3958,20 +3958,20 @@ Man pages are compressed before installation.
 @item
 @command{info} manual added.
 @item
-Shell completion for @command{ponythink} added, in addition to
-@command{ponysay}.
+Shell completion for @command{tigerthink} added, in addition to
+@command{tigersay}.
 @item
 @command{fish} completion added.
 @item
-@file{/usr/lib/ponysay} is used instead of @file{/usr/bin} for code used by the
+@file{/usr/lib/tigersay} is used instead of @file{/usr/bin} for code used by the
 main script.
 @item
-@file{~/.local/share/ponysay} is used for private pony directories.
+@file{~/.local/share/tigersay} is used for private tiger directories.
 @item
 @command{ncurses} is no longer needed for determining the screen's size,
 @command{coreutils} is used instead.
 @item
-Pony symlinks added:
+Tiger symlinks added:
 @itemize @bullet
 @item @file{amethyststar} @arrow{} @file{sparkler}
 @item @file{berrypinch} @arrow{} @file{ruby}
@@ -3982,20 +3982,20 @@ Pony symlinks added:
 @item @file{royalribbo} @arrow{} @file{violet}
 @end itemize
 @item
-@w{New ponies:} @file{blossomforth}, @file{bonvoyage}, @file{cadance},
+@w{New tigers:} @file{blossomforth}, @file{bonvoyage}, @file{cadance},
 @file{celestiasmall}, @file{changelingqueen}, @file{cherryberry},
 @file{discordamused}, @file{discordpuppetmaster}, @file{fleurdelishair},
 @file{fleurdelislay}, @file{owl}, @file{perrypierce}, @file{petunia},
 @file{pinacolada}, @file{skyra}, @file{truffleshuffle}.
 @item
-Pony spelling removed: @file{fillycadence}.
+Tiger spelling removed: @file{fillycadence}.
 @item
-Pony symlink change: @file{perry} @arrow{} @{@file{pokey} @arrow{} @file{perrypierce}@}.
+Tiger symlink change: @file{perry} @arrow{} @{@file{pokey} @arrow{} @file{perrypierce}@}.
 @item
 @opindex @option{-L}
-Option @option{-L} added, lists ponies with symlink mapping.
+Option @option{-L} added, lists tigers with symlink mapping.
 @item
-Support for extension: ponyquotes4ponysay.
+Support for extension: tigerquotes4tigersay.
 @item
 @opindex @option{-f}
 Accepts arbitrary spaces in @option{-f} argument.
@@ -4008,7 +4008,7 @@ Accepts arbitrary spaces in @option{-f} argument.
 @item
 Spanish translation of the man page is added.
 @item
-@w{New ponies:} @file{applecore}, @file{applejackscarecrow}, @file{bonbonstand},
+@w{New tigers:} @file{applecore}, @file{applejackscarecrow}, @file{bonbonstand},
 @file{changeling}, @file{chrysalis}, @file{cottoncloudy}, @file{diamondmint},
 @file{discord}, @file{fillycadence}, @file{flam}, @file{fleurdelis},
 @file{flim}, @file{fluttershyshy}, @file{fluttershystare}, @file{lyrasit},
@@ -4023,14 +4023,14 @@ Spanish translation of the man page is added.
 @file{stevenmagnet}, @file{stevenmagnettrue}, @file{twilightcrazyfromball},
 @file{twilightrage}, @file{twilightzero}, @file{wildfire}.
 @item
-Pony symlinks added:
+Tiger symlinks added:
 @itemize @bullet
 @item @file{djpon-3} @arrow{} @file{vinyl}
 @item @file{fillycadance} @arrow{} @file{fillycadence}
 @item @file{horsepower} @arrow{} @file{snowflake}
 @end itemize
 @item
-Improved TTY support: ponies have low colours resolution, instead of monochrome,
+Improved TTY support: tigers have low colours resolution, instead of monochrome,
 when the high colour resolution is not available.
 @end itemize
 
@@ -4041,10 +4041,10 @@ when the high colour resolution is not available.
 @item
 Man page manual added.
 @item
-The directories for pony directories are changed from @file{/usr/share} to
-@file{/usr/share/ponysay} and @file{~} to @file{~/.ponysay}.
+The directories for tiger directories are changed from @file{/usr/share} to
+@file{/usr/share/tigersay} and @file{~} to @file{~/.tigersay}.
 @item
-Pony symlinks added:
+Tiger symlinks added:
 @itemize @bullet
 @item @file{carrottop} @arrow{} @file{carrot}
 @item @file{goldenharvest} @arrow{} @file{carrot}
@@ -4062,8 +4062,8 @@ Pony symlinks added:
 @item
 Support for truncating output on height, enabled by default under TTY.
 @item
-Environment variables added: @env{PONYSAY_FULL_WIDTH},
-@env{PONYSAY_SHELL_LINES}, @env{PONYSAY_TRUNCATE_HEIGHT}, @env{PONYSAY_BOTTOM}.
+Environment variables added: @env{TIGERSAY_FULL_WIDTH},
+@env{TIGERSAY_SHELL_LINES}, @env{TIGERSAY_TRUNCATE_HEIGHT}, @env{TIGERSAY_BOTTOM}.
 @end itemize
 
 
@@ -4079,7 +4079,7 @@ Support for TTY (Linux VT).
 @item
 @command{zsh} completion added.
 @item
-@w{New ponies}: @file{allie}, @file{archer}, @file{boxxy}, @file{carecake},
+@w{New tigers}: @file{allie}, @file{archer}, @file{boxxy}, @file{carecake},
 @file{cupcake}, @file{daringdo}, @file{davenport}, @file{fancypants},
 @file{ironwillwalk}, @file{lily}, @file{lunafly}, @file{maredowellfly},
 @file{maredowellgallop}, @file{master}, @file{mjolna}, @file{orange},
@@ -4092,7 +4092,7 @@ Support for TTY (Linux VT).
 
 @itemize @bullet
 @item
-@w{New ponies}: @file{aloe}, @file{angle}, @file{applebloom},
+@w{New tigers}: @file{aloe}, @file{angle}, @file{applebloom},
 @file{applebumkin}, @file{applefritter}, @file{berrypunch}, @file{bigmac},
 @file{blinkie}, @file{blues}, @file{braeburn}, @file{caesar}, @file{candymane},
 @file{caramel}, @file{cheerilee}, @file{cheerilee80}, @file{clyde},
@@ -4126,11 +4126,11 @@ Support for TTY (Linux VT).
 
 @itemize @bullet
 @item
-@w{New ponies:} @file{carrot}, @file{octavia}, @file{trixie}, @file{vinyl},
+@w{New tigers:} @file{carrot}, @file{octavia}, @file{trixie}, @file{vinyl},
 @file{zecora}.
 @item
 @opindex @option{-l}
-Support for listing ponies with @option{-l} option.
+Support for listing tigers with @option{-l} option.
 @end itemize
 
 
@@ -4138,7 +4138,7 @@ Support for listing ponies with @option{-l} option.
 
 @itemize @bullet
 @item
-@w{New ponies:} @file{bonbon}, @file{celestia}, @file{doctor}, @file{fillistia},
+@w{New tigers:} @file{bonbon}, @file{celestia}, @file{doctor}, @file{fillistia},
 @file{spitfire}, @file{woona} (not moonstuck).
 @item
 Dropping usage of utility @command{which}, using @command{hash} instead.
@@ -4164,10 +4164,10 @@ Using utility @command{which} to determine existence of @command{cowsay}.
 @opindex @option{-W}
 Support for @option{-W} option.
 @item
-Select random pony if not specified.
+Select random tiger if not specified.
 @item
 @opindex @option{-f}
-@option{-f} supports file names, and not only pony names.
+@option{-f} supports file names, and not only tiger names.
 @end itemize
 
 
@@ -4175,7 +4175,7 @@ Select random pony if not specified.
 
 @itemize @bullet
 @item
-Fixed use of @file{.pony} files.
+Fixed use of @file{.tiger} files.
 @end itemize
 
 
@@ -4183,7 +4183,7 @@ Fixed use of @file{.pony} files.
 
 @itemize @bullet
 @item
-Pony files end with @file{.pony} instead of @file{.cow}.
+Tiger files end with @file{.tiger} instead of @file{.cow}.
 @item
 @file{lyrasleep} is renamed to @file{lyra}.
 @item
@@ -4200,17 +4200,17 @@ First release.
 
 @itemize @bullet
 @item
-@w{Includes the ponies}: @file{applejack}, @file{derpy}, @file{derpysit},
+@w{Includes the tigers}: @file{applejack}, @file{derpy}, @file{derpysit},
 @file{fluttershy}, @file{luna}, @file{lyrasleep}, @file{pinkie}, @file{rainbow},
 @file{rarity}, @file{sweetie}, @file{twilight}.
 @end itemize
 
 
 
-@node Ponysay contributors
-@appendix Ponysay contributors
+@node Tigersay contributors
+@appendix Tigersay contributors
 
-Active developers and major contributors of ponysay:
+Active developers and major contributors of tigersay:
 @itemize @bullet
 @item Erkin ``erkin'' Batu Altunbaş
 @item Mattias ``maandree'' Andrée
@@ -4220,7 +4220,7 @@ Active developers and major contributors of ponysay:
 @item Jan Alexander ``heftig'' Steffens
 @end itemize
 @*
-Patchers and other contributors of ponysay:
+Patchers and other contributors of tigersay:
 @itemize @bullet
 @item Duane ``Marneus68'' Bekaert
 @item Kyah ``L-four'' Rindlisbacher
@@ -4233,15 +4233,15 @@ Patchers and other contributors of ponysay:
 
 
 
-@node Ponysay license
-@appendix Ponysay license
+@node Tigersay license
+@appendix Tigersay license
 
-Ponysay is release by Erkin Batu Altunbaş et al. @*@*
+Tigersay is release by Erkin Batu Altunbaş et al. @*@*
 Copyright @copyright{} 2012, 2013, 2014  Erkin Batu Altunbaş et al.
 
 @*
 
-Ponysay is Free Software (and Open Source) and in licensed under the terms
+Tigersay is Free Software (and Open Source) and in licensed under the terms
 of GNU General Public License version 3, or at your option, any later version.
 
 You have the four essential freedoms:
@@ -4261,7 +4261,7 @@ changes. Access to the source code is a precondition for this.
 @end itemize
 @*
 
-If you intend to redistribute ponysay or a fork of it commercially, it contains
+If you intend to redistribute tigersay or a fork of it commercially, it contains
 aggregated images, some of which may not be commercially redistribute, you would
 be required to remove those. To determine whether or not you may commercially
 redistribute an image make use that line @code{FREE: yes}, is included inside
@@ -4270,18 +4270,18 @@ directly followed by the colon.
 @*
 
 @cartouche
-ponysay is free software: you can redistribute it and/or modify
+tigersay is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
 the Free Software Foundation, either version 3 of the License, or
 (at your option) any later version.
 
-ponysay is distributed in the hope that it will be useful,
+tigersay is distributed in the hope that it will be useful,
 but WITHOUT ANY WARRANTY; without even the implied warranty of
 MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 GNU General Public License for more details.
 
 You should have received a copy of the GNU General Public License
-along with ponysay, and attached to this document.
+along with tigersay, and attached to this document.
 If not, see <http://www.gnu.org/licenses/>.
 @end cartouche
 

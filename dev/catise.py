@@ -1,9 +1,9 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 
-# Pipe the content of a pony file to this script to make the printed
-# information easier to read. This is intended for inspection pony
-# files in greater detail than using it in ponysay.
+# Pipe the content of a tiger file to this script to make the printed
+# information easier to read. This is intended for inspection tiger
+# files in greater detail than using it in tigersay.
 
 
 comment = False

@@ -31,7 +31,7 @@ import sys
 
 def print(text = '', end = '\n'):
     '''
-    Hack to enforce UTF-8 in output (in the future, if you see anypony not using utf-8 in
+    Hack to enforce UTF-8 in output (in the future, if you see anytiger not using utf-8 in
     programs by default, report them to Princess Celestia so she can banish them to the moon)
     
     @param  text:str  The text to print (empty string is default)

@@ -1,27 +1,27 @@
 #!/usr/bin/env bash
 
-# USAGE:  dev/dist.sh ttyponies
+# USAGE:  dev/dist.sh ttytigers
 #     or  dev/dist.sh pdfmanual
 #     or  dev/dist.sh tag VERSION [OTHER OPTIONS FOR `git tag`]
 #     or  dev/dist.sh beigepdf
 #     or  dev/dist.sh remaster
 
 
-ttyponies()
+ttytigers()
 {
     defaultinparams="--left - --right - --top - --bottom -"
     defaultoutparams="--colourful y --left - --right - --top - --bottom - --balloon n --fullcolour y"
     for x in '' 'extra'; do
-	mkdir -p "${x}ttyponies"
-	for pony in $(find "${x}ponies/" | grep -v '/\.' | grep '\.pony$' | sed -e "s_^${x}ponies/__"); do
-	    echo "building ${x}ttypony: $pony"
-	    if [ ! -L "${x}ponies/$pony" ]; then
-		ponytool --import ponysay --file "${x}ponies/$pony" $defaultinparams \
-		         --export ponysay --platform linux --file "${x}ttyponies/$pony" $defaultoutparams
-		git add "${x}ttyponies/$pony"
+	mkdir -p "${x}ttytigers"
+	for tiger in $(find "${x}tigers/" | grep -v '/\.' | grep '\.tiger$' | sed -e "s_^${x}tigers/__"); do
+	    echo "building ${x}ttytiger: $tiger"
+	    if [ ! -L "${x}tigers/$tiger" ]; then
+		tigertool --import tigersay --file "${x}tigers/$tiger" $defaultinparams \
+		         --export tigersay --platform linux --file "${x}ttytigers/$tiger" $defaultoutparams
+		git add "${x}ttytigers/$tiger"
 	    else
-		ln -sf "$(readlink "${x}ponies/$pony")" "${x}ttyponies/$pony"
-		git add "${x}ttyponies/$pony"
+		ln -sf "$(readlink "${x}tigers/$tiger")" "${x}ttytigers/$tiger"
+		git add "${x}ttytigers/$tiger"
 	    fi
 	done
     done
@@ -34,17 +34,17 @@ remaster()
     xtermoutparams="--left - --right - --top - --bottom - --balloon n"
     linuxoutparams="--colourful y --left - --right - --top - --bottom - --balloon n --fullcolour y"
     for x in '' 'extra'; do
-	mkdir -p "${x}ttyponies"
-	for pony in $(find "${x}ponies/" | grep -v '/\.' | grep '\.pony$' | sed -e "s_^${x}ponies/__"); do
-	    echo "remastering ${x}pony: $pony"
-	    if [ ! -L "${x}ponies/$pony" ]; then
-		ponytool --import ponysay --file "${x}ponies/$pony" $inparams \
-		         --export ponysay --file "${x}ponies/$pony" $xtermoutparams \
-		         --export ponysay --platform linux --file "${x}ttyponies/$pony" $linuxoutparams
-		git add "${x}ponies/$pony" "${x}ttyponies/$pony"
+	mkdir -p "${x}ttytigers"
+	for tiger in $(find "${x}tigers/" | grep -v '/\.' | grep '\.tiger$' | sed -e "s_^${x}tigers/__"); do
+	    echo "remastering ${x}tiger: $tiger"
+	    if [ ! -L "${x}tigers/$tiger" ]; then
+		tigertool --import tigersay --file "${x}tigers/$tiger" $inparams \
+		         --export tigersay --file "${x}tigers/$tiger" $xtermoutparams \
+		         --export tigersay --platform linux --file "${x}ttytigers/$tiger" $linuxoutparams
+		git add "${x}tigers/$tiger" "${x}ttytigers/$tiger"
 	    else
-		ln -sf "$(readlink "${x}ponies/$pony")" "${x}ttyponies/$pony"
-		git add "${x}ttyponies/$pony"
+		ln -sf "$(readlink "${x}tigers/$tiger")" "${x}ttytigers/$tiger"
+		git add "${x}ttytigers/$tiger"
 	    fi
 	done
     done
@@ -53,22 +53,22 @@ remaster()
 
 pdfmanual()
 {
-    texi2pdf "manuals/ponysay.texinfo"
+    texi2pdf "manuals/tigersay.texinfo"
     for ext in `echo aux cp cps fn ky log pg toc tp vr op ops pgs vrs bak`; do
-	if [ -f "ponysay.$ext" ]; then
-	    unlink "ponysay.$ext"
+	if [ -f "tigersay.$ext" ]; then
+	    unlink "tigersay.$ext"
 	fi
     done
-    if [ -d "ponysay.t2d" ]; then
-	rm -r "ponysay.t2d";
+    if [ -d "tigersay.t2d" ]; then
+	rm -r "tigersay.t2d";
     fi
-    git add "manuals/ponysay.texinfo" "ponysay.pdf"
+    git add "manuals/tigersay.texinfo" "tigersay.pdf"
 }
 
 
 beigepdf()
 {
-    pdfjam --pagecolor 249,246,240 -o "ponysay+beige.pdf" "ponysay.pdf"
+    pdfjam --pagecolor 249,246,240 -o "tigersay+beige.pdf" "tigersay.pdf"
 }
 
 
@@ -97,7 +97,7 @@ tag()
     ./dev/tests/test-everything || exit $?
     
     version=`./setup.py version`
-    if [ "$version" = 'Ponysay '"$1"' installer' ]; then
+    if [ "$version" = 'Tigersay '"$1"' installer' ]; then
 	git tag -s "$@" && git checkout "$1" && git push --tags -u origin "$1"
     else
 	echo 'Setup script reports. '"$version"

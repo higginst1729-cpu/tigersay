@@ -7,7 +7,7 @@ import sys
 from zipfile import ZipFile
 from subprocess import Popen, PIPE
 
-PONYSAY_VERSION = '3.0.4'
+TIGERSAY_VERSION = '3.0.4'
 
 project_dir = os.path.dirname(__file__)
 
@@ -16,31 +16,31 @@ manpages = [('en', 'English'),  # must be first
             ('sv', 'Swedish'),
             ('tr', 'Turkish')]
 
-sharedirs = [('ponies', 'xterm ponies', 'PONYDIR', True),  # must be first
-             ('ttyponies', 'tty ponies', 'TTYPONYDIR', True),
-             ('extraponies', 'extra xterm ponies', 'XPONYDIR', True),
-             ('extrattyponies', 'extra tty ponies', 'XTTYPONYDIR', True),
-             ('quotes', 'pony quotes', 'QUOTEDIR', False),
+sharedirs = [('tigers', 'xterm tigers', 'TIGERDIR', True),  # must be first
+             ('ttytigers', 'tty tigers', 'TTYTIGERDIR', True),
+             ('extratigers', 'extra xterm tigers', 'XTIGERDIR', True),
+             ('extrattytigers', 'extra tty tigers', 'XTTYTIGERDIR', True),
+             ('quotes', 'tiger quotes', 'QUOTEDIR', False),
              ('balloons', 'balloon styles', 'BALLOONDIR', False)]
 
 sharefiles = [('ucs', 'ucsmap')]
 
-commands = ['ponysay', 'ponythink', 'ponysay-tool']
+commands = ['tigersay', 'tigerthink', 'tigersay-tool']
 
-shells = [('bash', '/usr/share/bash-completion/completions/ponysay', 'GNU Bash'),
-          ('fish', '/usr/share/fish/vendor_completions.d/ponysay.fish', 'Friendly interactive shell'),
-          ('zsh', '/usr/share/zsh/site-functions/_ponysay', 'zsh')]
+shells = [('bash', '/usr/share/bash-completion/completions/tigersay', 'GNU Bash'),
+          ('fish', '/usr/share/fish/vendor_completions.d/tigersay.fish', 'Friendly interactive shell'),
+          ('zsh', '/usr/share/zsh/site-functions/_tigersay', 'zsh')]
 
-mansections = [('ponysay', '6'),
+mansections = [('tigersay', '6'),
                ('cowsay', '1'),
                ('fortune', '6'),
-               ('ponysay-tool', '6')]
+               ('tigersay-tool', '6')]
 
-miscfiles = [('COPYING', '/usr/share/licenses/ponysay/COPYING'),
-             ('LICENSE', '/usr/share/licenses/ponysay/LICENSE'),
-             ('CREDITS', '/usr/share/licenses/ponysay/CREDITS')]
+miscfiles = [('COPYING', '/usr/share/licenses/tigersay/COPYING'),
+             ('LICENSE', '/usr/share/licenses/tigersay/LICENSE'),
+             ('CREDITS', '/usr/share/licenses/tigersay/CREDITS')]
 
-ponysaysrc = [i for i in os.listdir(os.path.join(project_dir, 'src')) if i.endswith('.py') and not i.startswith('.')]
+tigersaysrc = [i for i in os.listdir(os.path.join(project_dir, 'src')) if i.endswith('.py') and not i.startswith('.')]
 
 COPY = 'copy'
 HARD = 'hard'
@@ -60,7 +60,7 @@ class Setup():
             usage = usage.replace('\0', '\033[')
 
         opts = ArgParser(program     = 'setup.py',
-                         description = 'installer for ponysay',
+                         description = 'installer for tigersay',
                          usage       = usage)
 
         opts.add_argumentless(alternatives = ['--help'])
@@ -87,15 +87,15 @@ class Setup():
         opts.add_argumentless(help = 'Do not install a user shared cache',
                               alternatives = ['--without-shared-cache'])
 
-        opts.add_argumented  (help = 'Install a user shared cache at CACHEDIR\nDefault = /var/cache/ponysay',
+        opts.add_argumented  (help = 'Install a user shared cache at CACHEDIR\nDefault = /var/cache/tigersay',
                               alternatives = [   '--with-shared-cache'], arg='CACHEDIR')
 
         for shell in shells:
             opts.add_argumentless(help = 'Do not install completion for ' + shell[2],
                                   alternatives = ['--without-' + shell[0], '--without-' + shell[0] + '-completion'])
 
-            opts.add_argumented  (help = 'Set file name for the completion for ponysay in' + shell[2],
-                                  alternatives = ['--with-' + shell[0], '--with-' + shell[0] + '-completion'], arg='PONYSAY_%s_FILE' % (shell[0].upper()))
+            opts.add_argumented  (help = 'Set file name for the completion for tigersay in' + shell[2],
+                                  alternatives = ['--with-' + shell[0], '--with-' + shell[0] + '-completion'], arg='TIGERSAY_%s_FILE' % (shell[0].upper()))
 
         opts.add_argumentless(help = 'Only install explicitly included shell completions',
                               alternatives = ['--without-shell', '--without-shell-completion'])
@@ -176,16 +176,16 @@ class Setup():
             opts.add_argumentless(help = 'Install %s\nDefault' % dir[1],
                                   alternatives = [   '--with-' + dir[0]])
 
-        opts.add_argumentless(help = 'Do not install UCS pony name map',
+        opts.add_argumentless(help = 'Do not install UCS tiger name map',
                               alternatives = ['--without-ucs', '--without-ucs-names'])
 
-        opts.add_argumentless(help = 'Install UCS pony name map\nDefault',
+        opts.add_argumentless(help = 'Install UCS tiger name map\nDefault',
                               alternatives = ['--with-ucs', '--with-ucs-names'])
 
-        opts.add_argumentless(help = 'Let the installer set the env name for python in ponysay\nDefault',
+        opts.add_argumentless(help = 'Let the installer set the env name for python in tigersay\nDefault',
                               alternatives = ['--without-custom-env-python'])
 
-        opts.add_argumented  (help = 'Set the env name for python in ponysay',
+        opts.add_argumented  (help = 'Set the env name for python in tigersay',
                               alternatives = ['--with-custom-env-python'], arg='PYTHON')
 
         opts.add_argumented  (help = 'Set a prefix to all implicit directories\nDefault = /usr',
@@ -202,10 +202,10 @@ class Setup():
 
         opts.add_argumented  (alternatives = ['--sbin-dir', '--sbindir'], arg='SBINDIR')
 
-        opts.add_argumented  (help = 'Set the system\'s directory for non-executable libraries\nDefault = $PREFIX/lib/ponysay\nNot used.',
+        opts.add_argumented  (help = 'Set the system\'s directory for non-executable libraries\nDefault = $PREFIX/lib/tigersay\nNot used.',
                               alternatives = ['--lib-dir', '--libdir'], arg='LIBDIR')
 
-        opts.add_argumented  (help = 'Set the system\'s directory for non-command executables\nDefault = $PREFIX/libexec/ponysay\nNot used.',
+        opts.add_argumented  (help = 'Set the system\'s directory for non-command executables\nDefault = $PREFIX/libexec/tigersay\nNot used.',
                               alternatives = ['--libexec-dir', '--libexecdir'], arg='LIBEXECDIR')
 
         opts.add_argumented  (help = 'Set the system\'s directory for resource files\nDefault = $PREFIX/share',
@@ -223,8 +223,8 @@ class Setup():
         opts.add_argumented  (help = 'Set how to link identical files\nDefault = symbolic, copy and hard are also recognised',
                               alternatives = ['--linking'], arg='TYPE')
 
-        opts.add_argumented  (help = 'Install all ponies or only the completely free ponies\nThis option is manditory, use strict, full, true or yes ' +
-                                      'for only free ponies,\nand partial, sloppy, false or no for all ponies',
+        opts.add_argumented  (help = 'Install all tigers or only the completely free tigers\nThis option is manditory, use strict, full, true or yes ' +
+                                      'for only free tigers,\nand partial, sloppy, false or no for all tigers',
                               alternatives = ['--freedom'], arg='FREEDOM')
 
         opts.parse()
@@ -244,8 +244,8 @@ class Setup():
                 print()
                 print('You need to select your freedom, add --freedom=strict or --freedom=partial.')
                 print()
-                print('--freedom=strict   will install only ponies that are completely free.')
-                print('--freedom=partial  will install all ponies, even if they are not free.')
+                print('--freedom=strict   will install only tigers that are completely free.')
+                print('--freedom=partial  will install all tigers, even if they are not free.')
                 print()
                 print()
                 exit(255)
@@ -267,7 +267,7 @@ class Setup():
         if opts.opts['--help'] is not None:
             opts.help()
         elif opts.opts['--version'] is not None:
-            print('Ponysay %s installer' % (PONYSAY_VERSION))
+            print('Tigersay %s installer' % (TIGERSAY_VERSION))
         elif len(opts.files) != 1:
             opts.print_fatal('A single command is expected on the command line.')
             opts.usage()
@@ -366,7 +366,7 @@ class Setup():
     
     def build(self, conf):
         '''
-        Compile ponysay
+        Compile tigersay
         '''
         
         print('\033[1;34m::\033[39mCompiling...\033[21m')
@@ -405,7 +405,7 @@ class Setup():
                 mane = True
                 break
         if mane:
-            for src in ponysaysrc:
+            for src in tigersaysrc:
                 try:
                     fileout = open('src/%s.install' % src, 'wb+')
                     filein = open('src/%s' % src, 'rb')
@@ -415,26 +415,26 @@ class Setup():
                         data = data.replace('#!/usr/bin/env python3', '#!/usr/bin/env ' + env)
                     else:
                         data = data.replace('#!/usr/bin/env python', '#!/usr/bin/env ' + env)
-                    data = data.replace('/usr/share/ponysay/', conf['share-dir'] + ('' if conf['share-dir'].endswith('/') else '/'))
+                    data = data.replace('/usr/share/tigersay/', conf['share-dir'] + ('' if conf['share-dir'].endswith('/') else '/'))
                     data = data.replace('/etc/', conf['sysconf-dir'] + ('' if conf['sysconf-dir'].endswith('/') else '/'))
-                    data = data.replace('\nVERSION = \'dev\'', '\nVERSION = \'%s\'' % (PONYSAY_VERSION))
+                    data = data.replace('\nVERSION = \'dev\'', '\nVERSION = \'%s\'' % (TIGERSAY_VERSION))
 
                     fileout.write(data.encode('utf-8'))
                 finally:
                     if fileout is not None:  fileout.close()
                     if filein  is not None:  filein .close()
-            print('Creating uncompressed zip file ponysay.zip with files from src: ' + ' '.join(ponysaysrc))
+            print('Creating uncompressed zip file tigersay.zip with files from src: ' + ' '.join(tigersaysrc))
             myzip = None
             try:
-                myzip = ZipFile('ponysay.zip', 'w')
-                for src in ponysaysrc:
+                myzip = ZipFile('tigersay.zip', 'w')
+                for src in tigersaysrc:
                     myzip.write('src/%s.install' % src, src)
             finally:
                 myzip.close()
-            os.chmod('ponysay.zip', 0o755)
+            os.chmod('tigersay.zip', 0o755)
             try:
-                fileout = open('ponysay.install', 'wb+')
-                filein = open('ponysay.zip', 'rb')
+                fileout = open('tigersay.install', 'wb+')
+                filein = open('tigersay.zip', 'rb')
                 fileout.write(('#!/usr/bin/env %s\n' % env).encode('utf-8'))
                 fileout.write(filein.read())
             finally:
@@ -443,7 +443,7 @@ class Setup():
 
         for man in manpages:
             key = 'man-' + man[0]
-            section = conf['man-section-ponysay']
+            section = conf['man-section-tigersay']
             if man is manpages[0]:  lang = ''
             else:                   lang = '.' + man[0]
             if conf[key] is not None:
@@ -455,7 +455,7 @@ class Setup():
                     filein = open(src, 'rb')
                     data = filein.read().decode('utf-8', 'replace')
 
-                    data = data.replace('\n.TH PONYSAY 0', '\n.TH PONYSAY ' + conf['man-section-ponysay'])
+                    data = data.replace('\n.TH TIGERSAY 0', '\n.TH TIGERSAY ' + conf['man-section-tigersay'])
                     for section in [item[0] for item in mansections]:
                         data = data.replace('\n.BR %s (0)' % (section), '\n.BR %s (%s)' % (section, conf['man-section-' + section]))
 
@@ -470,34 +470,34 @@ class Setup():
                     compress(src, dest, ext)
 
         if conf['info'] is not None:
-            print('makeinfo manuals/ponysay.texinfo')
-            os.system('makeinfo manuals/ponysay.texinfo')
+            print('makeinfo manuals/tigersay.texinfo')
+            os.system('makeinfo manuals/tigersay.texinfo')
             ext = conf['info-compression']
             if ext is not None:
-                compress('ponysay.info', 'ponysay.info.' + ext, ext)
+                compress('tigersay.info', 'tigersay.info.' + ext, ext)
 
         if conf['pdf-compression'] is not None:
             ext = conf['pdf-compression']
             if ext is not None:
-                compress('ponysay.pdf', 'ponysay.pdf.' + ext, ext)
+                compress('tigersay.pdf', 'tigersay.pdf.' + ext, ext)
 
         for command in commands:
-            source = 'completion/ponysay'
-            sourceed = 'completion/ponysay.%s' % (command)
+            source = 'completion/tigersay'
+            sourceed = 'completion/tigersay.%s' % (command)
             try:
                 fileout = open(sourceed, 'wb+')
                 filein = open(source, 'rb')
                 data = filein.read().decode('utf-8', 'replace')
 
-                if data.startswith('(ponysay\n'):
-                    data = ('(%s ' % command) + data[len('(ponysay\n'):]
-                elif data.startswith('(ponysay '):
-                    data = ('(%s ' % command) + data[len('(ponysay '):]
-                elif '\n(ponysay\n' in data:
-                    edpos = data.find('\n(ponysay\n')
-                    data = data[:edpos] + ('\n(%s\n' % command) + data[edpas + len('\n(ponysay\n'):]
-                elif '\n(ponysay ' in data:
-                    data = data[:edpos] + ('\n(%s ' % command) + data[edpas + len('\n(ponysay '):]
+                if data.startswith('(tigersay\n'):
+                    data = ('(%s ' % command) + data[len('(tigersay\n'):]
+                elif data.startswith('(tigersay '):
+                    data = ('(%s ' % command) + data[len('(tigersay '):]
+                elif '\n(tigersay\n' in data:
+                    edpos = data.find('\n(tigersay\n')
+                    data = data[:edpos] + ('\n(%s\n' % command) + data[edpas + len('\n(tigersay\n'):]
+                elif '\n(tigersay ' in data:
+                    data = data[:edpos] + ('\n(%s ' % command) + data[edpas + len('\n(tigersay '):]
                 else:
                     raise Exception('File %s does not look like expected' % source)
 
@@ -509,7 +509,7 @@ class Setup():
         for shell in [item[0] for item in shells]:
             if conf[shell] is not None:
                 for command in commands:
-                    sourceed = 'completion/ponysay.%s' % (command)
+                    sourceed = 'completion/tigersay.%s' % (command)
                     generated = 'completion/%s-completion.%s' % (shell, command)
                     generatorcmd = './completion/auto-auto-complete.py %s --output %s --source %s' % (shell, generated, sourceed)
                     Popen(generatorcmd.split(' ')).communicate()
@@ -521,11 +521,11 @@ class Setup():
                             filein = open(generated, 'rb')
                             data = filein.read().decode('utf-8', 'replace')
 
-                            data = data.replace('/usr/bin/ponysay', conf[command])
-                            data = data.replace('/ponysay', '\0')
-                            data = data.replace('ponysay', command)
-                            data = data.replace('/usr/share/ponysay/', conf['share-dir'] if conf['share-dir'].endswith('/') else (conf['share-dir'] + '/'))
-                            data = data.replace('\0', '/ponysay')
+                            data = data.replace('/usr/bin/tigersay', conf[command])
+                            data = data.replace('/tigersay', '\0')
+                            data = data.replace('tigersay', command)
+                            data = data.replace('/usr/share/tigersay/', conf['share-dir'] if conf['share-dir'].endswith('/') else (conf['share-dir'] + '/'))
+                            data = data.replace('\0', '/tigersay')
 
                             fileout.write(data.encode('utf-8'))
                         finally:
@@ -535,44 +535,44 @@ class Setup():
         if conf['quotes'] is not None:
             self.removeLists([], ['quotes'])
             os.mkdir('quotes')
-            ponymap = None
+            tigermap = None
             try:
-                ponymap = open('ponyquotes/ponies', 'rb')
-                ponies = [line for line in ponymap.read().decode('utf-8', 'replace').split('\n')]
-                for _ponies in ponies:
-                    for pony in _ponies.split('+'):
-                        if len(pony) > 0:
-                            print('Generating quote files for \033[34m' + pony + '\033[39m')
-                            for file in os.listdir('ponyquotes'):
-                                if file.startswith(pony + '.'):
-                                    if os.path.isfile('ponyquotes/' + file):
-                                        shutil.copy('ponyquotes/' + file, 'quotes/' + _ponies + file[file.find('.'):])
+                tigermap = open('tigerquotes/tigers', 'rb')
+                tigers = [line for line in tigermap.read().decode('utf-8', 'replace').split('\n')]
+                for _tigers in tigers:
+                    for tiger in _tigers.split('+'):
+                        if len(tiger) > 0:
+                            print('Generating quote files for \033[34m' + tiger + '\033[39m')
+                            for file in os.listdir('tigerquotes'):
+                                if file.startswith(tiger + '.'):
+                                    if os.path.isfile('tigerquotes/' + file):
+                                        shutil.copy('tigerquotes/' + file, 'quotes/' + _tigers + file[file.find('.'):])
             finally:
-                if ponymap is not None:
-                    ponymap.close()
+                if tigermap is not None:
+                    tigermap.close()
 
-        for (sharedir, hasponies) in [(sharedir[0], sharedir[3]) for sharedir in sharedirs]:
-            if hasponies and os.path.isdir(sharedir):
+        for (sharedir, hastigers) in [(sharedir[0], sharedir[3]) for sharedir in sharedirs]:
+            if hastigers and os.path.isdir(sharedir):
                 for toolcommand in ('--dimensions', '--metadata'):
                     if not self.free:
-                        print('%s, %s, %s' % ('./src/ponysaytool.py', toolcommand, sharedir))
-                        Popen(['./src/ponysaytool.py', toolcommand, sharedir], stdin=PIPE, stdout=PIPE, stderr=PIPE).communicate()
+                        print('%s, %s, %s' % ('./src/tigersaytool.py', toolcommand, sharedir))
+                        Popen(['./src/tigersaytool.py', toolcommand, sharedir], stdin=PIPE, stdout=PIPE, stderr=PIPE).communicate()
                     else:
-                        params = ['./src/ponysaytool.py', toolcommand, sharedir, '--']
+                        params = ['./src/tigersaytool.py', toolcommand, sharedir, '--']
                         for sharefile in os.listdir(sharedir):
-                            if sharefile.endswith('.pony') and (sharefile != '.pony'):
+                            if sharefile.endswith('.tiger') and (sharefile != '.tiger'):
                                 if not Setup.validateFreedom(sharedir + '/' + sharefile):
                                     print('Skipping metadata correction for %s/%s, did not pass validation process made by setup settings' % (sharedir, sharefile))
                                 else:
                                     params.append(sharefile)
-                        print('%s, %s, %s (with files)' % ('./src/ponysaytool.py', toolcommand, sharedir))
+                        print('%s, %s, %s (with files)' % ('./src/tigersaytool.py', toolcommand, sharedir))
                         Popen(params, stdin=PIPE, stdout=PIPE, stderr=PIPE).communicate()
 
         print()
     
     def install(self, conf):
         '''
-        Install compiled ponysay
+        Install compiled tigersay
         '''
         
         print('\033[1;34m::\033[39mInstalling...\033[21m')
@@ -582,8 +582,8 @@ class Setup():
             if conf[command] is not None:
                 dests.append(conf[command])
         if len(dests) > 0:
-            self.cp(False, 'ponysay.install', dests)
-            print('Setting mode for ponysay.install copies to 755')
+            self.cp(False, 'tigersay.install', dests)
+            print('Setting mode for tigersay.install copies to 755')
             if self.linking == COPY:
                 for dest in dests:
                     os.chmod(dest, 0o755)
@@ -609,17 +609,17 @@ class Setup():
                         src = 'completion/%s-completion.%s.install' % (shell, command)
                         dest = os.path.join(
                             os.path.dirname(conf[shell]),
-                            os.path.basename(conf[shell]).replace('ponysay', command))
+                            os.path.basename(conf[shell]).replace('tigersay', command))
                         self.cp(False, src, [dest])
         if conf['pdf'] is not None:
-            src = 'ponysay.pdf' + ('' if conf['pdf-compression'] is None else '.' + conf['pdf-compression'])
+            src = 'tigersay.pdf' + ('' if conf['pdf-compression'] is None else '.' + conf['pdf-compression'])
             dest = conf['pdf'] + '/' + src
             self.cp(False, src, [dest])
         if conf['info'] is not None:
             installinfo = []
             dests = []
             ext = ('' if conf['info-compression'] is None else '.' + conf['info-compression'])
-            src = 'ponysay.info' + ext
+            src = 'tigersay.info' + ext
             for command in commands:
                 if conf[command] is not None:
                     dest = conf['info'] + '/' + command + '.info' + ext
@@ -634,7 +634,7 @@ class Setup():
                 os.system(pair[0])
         for man in manpages:
             key = 'man-' + man[0]
-            section = conf['man-section-ponysay']
+            section = conf['man-section-tigersay']
             if man is manpages[0]:  sub = 'man' + section
             else:                   sub = man[0] + '/man' + section
             if man is manpages[0]:  lang = ''
@@ -647,22 +647,22 @@ class Setup():
                         dest = '%s/%s/%s.%s%s' % (conf[key], sub, command, section, '' if conf[key + '-compression'] is None else '.' + conf[key + '-compression'])
                         dests.append(dest)
                 self.cp(False, src, dests)
-        ponyshare = conf['share-dir']
-        if not ponyshare.endswith('/'):
-            ponyshare += '/'
+        tigershare = conf['share-dir']
+        if not tigershare.endswith('/'):
+            tigershare += '/'
         for dir in sharedirs:
             if conf[dir[0]] is not None:
-                self.cp(True, dir[0], [ponyshare + dir[0]], Setup.validateFreedom if self.free else None)
+                self.cp(True, dir[0], [tigershare + dir[0]], Setup.validateFreedom if self.free else None)
         for file in sharefiles:
             if conf[file[0]] is not None:
-                self.cp(False, 'share/' + file[1], [ponyshare + file[0]], Setup.validateFreedom if self.free else None)
+                self.cp(False, 'share/' + file[1], [tigershare + file[0]], Setup.validateFreedom if self.free else None)
         for file in miscfiles:
             self.cp(False, file[0], [conf[file[0]]], Setup.validateFreedom if self.free else None)
         print()
     
     def uninstall(self, conf):
         '''
-        Uninstall ponysay
+        Uninstall tigersay
         '''
         
         print('\033[1;34m::\033[39mUninstalling...\033[21m')
@@ -678,9 +678,9 @@ class Setup():
             if conf[shell] is not None:
                 for command in commands:
                     if conf[command] is not None:
-                        files.append(conf[shell].replace('ponysay', command))
+                        files.append(conf[shell].replace('tigersay', command))
         if conf['pdf'] is not None:
-            files.append(conf['pdf'] + '/ponysay.pdf' + ('' if conf['pdf-compression'] is None else '.' + conf['pdf-compression']))
+            files.append(conf['pdf'] + '/tigersay.pdf' + ('' if conf['pdf-compression'] is None else '.' + conf['pdf-compression']))
         if conf['info'] is not None:
             for command in commands:
                 if conf[command] is not None:
@@ -690,22 +690,22 @@ class Setup():
                         infos.append(file)
         for man in [item[0] for item in manpages]:
             key = 'man-' + man
-            section = conf['man-section-ponysay']
+            section = conf['man-section-tigersay']
             if man is manpages[0]:  sub = 'man' + section
             else:                   sub = man[0] + '/man' + section
             if conf[key] is not None:
                 for command in commands:
                     if conf[command] is not None:
                         files.append('%s/%s/%s.%s%s' % (conf[key], sub, command, section, '' if conf[key + '-compression'] is None else '.' + conf[key + '-compression']))
-        ponyshare = conf['share-dir']
-        if not ponyshare.endswith('/'):
-            ponyshare += '/'
+        tigershare = conf['share-dir']
+        if not tigershare.endswith('/'):
+            tigershare += '/'
         for dir in sharedirs:
             if conf[dir[0]] is not None:
-                dirs.append(ponyshare + dir[0])
+                dirs.append(tigershare + dir[0])
         for file in sharefiles:
             if conf[file[0]] is not None:
-                files.append(ponyshare + file[0])
+                files.append(tigershare + file[0])
         for file in miscfiles:
             files.append(conf[file[0]])
 
@@ -720,21 +720,21 @@ class Setup():
     
     def uninstallOld(self, conf):
         '''
-        Uninstall file ponysay no longer uses
+        Uninstall file tigersay no longer uses
         '''
         
         print('\033[1;34m::\033[39mUninstalling old files...\033[21m')
 
         instdir = conf['~prefix~'] + '/usr'
-        files = [instdir + f for f in ['bin/ponysaylist.pl', 'bin/ponysaytruncater', 'bin/ponysay.py', 'bin/ponythink.py']]
-        dirs = [instdir + d for d in ['lib/ponysay', 'share/ponies', 'share/ttyponies']]
-        #$(instdir)/lib/ponysay/truncater
-        #$(instdir)/lib/ponysay/list.pl
-        #$(instdir)/lib/ponysay/linklist.pl
-        #$(instdir)/lib/ponysay/pq4ps
-        #$(instdir)/lib/ponysay/pq4ps.pl
-        #$(instdir)/lib/ponysay/pq4ps-list
-        #$(instdir)/lib/ponysay/pq4ps-list.pl
+        files = [instdir + f for f in ['bin/tigersaylist.pl', 'bin/tigersaytruncater', 'bin/tigersay.py', 'bin/tigerthink.py']]
+        dirs = [instdir + d for d in ['lib/tigersay', 'share/tigers', 'share/ttytigers']]
+        #$(instdir)/lib/tigersay/truncater
+        #$(instdir)/lib/tigersay/list.pl
+        #$(instdir)/lib/tigersay/linklist.pl
+        #$(instdir)/lib/tigersay/pq4ps
+        #$(instdir)/lib/tigersay/pq4ps.pl
+        #$(instdir)/lib/tigersay/pq4ps-list
+        #$(instdir)/lib/tigersay/pq4ps-list.pl
 
         self.removeLists(files, dirs)
         print()
@@ -746,8 +746,8 @@ class Setup():
         
         print('\033[1;34m::\033[39mCleaning...\033[21m')
 
-        files = ['ponysay.info', 'ponysay.info.gz', 'ponysay.info.xz',  'ponysay.pdf.gz', 'ponysay.pdf.xz', 'ponysay.install', 'ponysay.zip']
-        files += ['src/%s.install' % file for file in ponysaysrc]
+        files = ['tigersay.info', 'tigersay.info.gz', 'tigersay.info.xz',  'tigersay.pdf.gz', 'tigersay.pdf.xz', 'tigersay.install', 'tigersay.zip']
+        files += ['src/%s.install' % file for file in tigersaysrc]
         dirs = ['quotes']
         for comp in ['install', 'gz', 'xz']:
             for man in manpages:
@@ -768,12 +768,12 @@ class Setup():
 
     def cleanOld(self):
         '''
-        Remove compiled files ponysay is no longer compiling
+        Remove compiled files tigersay is no longer compiling
         '''
         
         print('\033[1;34m::\033[39mCleaning old files...\033[21m')
 
-        files = ['truncater', 'ponysaytruncater', 'ponysay.py.install', 'ponysay.install~', 'ponysay.zip']
+        files = ['truncater', 'tigersaytruncater', 'tigersay.py.install', 'tigersay.install~', 'tigersay.zip']
         dirs = []
         for shell in [item[0] for item in shells]:
             files.append('completion/%s-completion.%s.install' % (shell, 'sh' if shell == 'bash' else shell))
@@ -797,7 +797,7 @@ class Setup():
                 dir = file
                 while True:
                     dir = dir[:dir.rfind('/')]
-                    if ('/ponysay/' in (dir + '/')) and (len(os.listdir(dir)) == 0):
+                    if ('/tigersay/' in (dir + '/')) and (len(os.listdir(dir)) == 0):
                         print('Removing newly empty directory %s' % (dir))
                         os.rmdir(dir)
                     else:
@@ -809,7 +809,7 @@ class Setup():
                 else:                    shutil.rmtree(dir)
                 while True:
                     dir = dir[:dir.rfind('/')]
-                    if ('/ponysay/' in (dir + '/')) and (len(os.listdir(dir)) == 0):
+                    if ('/tigersay/' in (dir + '/')) and (len(os.listdir(dir)) == 0):
                         print('Removing newly empty directory %s' % (dir))
                         os.rmdir(dir)
                     else:
@@ -822,7 +822,7 @@ class Setup():
         '''
         
         if not os.path.isdir(filename):
-            if filename.endswith('.pony') and (filename != '.pony') and not filename.endswith('/.pony'):
+            if filename.endswith('.tiger') and (filename != '.tiger') and not filename.endswith('/.tiger'):
                 with open(filename, 'rb') as file:
                     data = file.read().decode('utf8', 'replace')
                     if data.startswith('$$$\n') and ('\n$$$\n' in data) and not data.startswith('$$$\n$$$\n'):
@@ -952,13 +952,13 @@ class Setup():
 
         for command in commands:
             conf[command] = '/usr/bin/' + command
-        conf['shared-cache'] = '/var/cache/ponysay'
+        conf['shared-cache'] = '/var/cache/tigersay'
         for shell in shells:
             conf[shell[0]] = shell[1]
         conf['pdf'] = '/usr/doc'
         conf['pdf-compression'] = 'gz'
         conf['info'] = '/usr/share/info'
-        conf['info-install'] = 'My Little Ponies for your terminal'
+        conf['info-install'] = 'My Little Tigers for your terminal'
         conf['info-compression'] = 'gz'
         for manpage in manpages:
             conf['man-' + manpage[0]] = '/usr/share/man'
@@ -972,8 +972,8 @@ class Setup():
             conf[miscfile[0]] = miscfile[1]
         conf['sysconf-dir'] = '/etc'
         conf['bin-dir'] = '/usr/bin'
-        conf['lib-dir'] = '/usr/lib/ponysay'
-        conf['libexec-dir'] = '/usr/libexec/ponysay'
+        conf['lib-dir'] = '/usr/lib/tigersay'
+        conf['libexec-dir'] = '/usr/libexec/tigersay'
         conf['share-dir'] = '/usr/share'
 
         if opts['--private'] is not None:
@@ -990,18 +990,18 @@ class Setup():
         conf['~prefix~'] = prefix
 
         if opts['--opt'] is not None:
-            if opts['--bin-dir']           is None:  opts['--bin-dir']           = ['/opt/ponysay']
-            if opts['--lib-dir']           is None:  opts['--lib-dir']           = ['/opt/ponysay']
-            if opts['--libexec-dir']       is None:  opts['--libexec-dir']       = ['/opt/ponysay']
-            if opts['--share-dir']         is None:  opts['--share-dir']         = ['/opt/ponysay']
-            if opts['--with-shared-cache'] is None:  opts['--with-shared-cache'] = ['/var/opt/ponysay/cache']
+            if opts['--bin-dir']           is None:  opts['--bin-dir']           = ['/opt/tigersay']
+            if opts['--lib-dir']           is None:  opts['--lib-dir']           = ['/opt/tigersay']
+            if opts['--libexec-dir']       is None:  opts['--libexec-dir']       = ['/opt/tigersay']
+            if opts['--share-dir']         is None:  opts['--share-dir']         = ['/opt/tigersay']
+            if opts['--with-shared-cache'] is None:  opts['--with-shared-cache'] = ['/var/opt/tigersay/cache']
 
         for dir in ['bin', 'lib', 'libexec', 'share']:
             key = dir + '-dir'
             if opts['--' + key] is not None:
                 conf[key] = opts['--' + key][0]
             if (dir == 'share') and (opts['--opt'] is None):
-                conf[key] += '/ponysay'
+                conf[key] += '/tigersay'
             if conf[key].startswith('usr/'):
                 conf[key] = prefix + conf[key][3:]
         if opts['--cache-dir'] is not None:
@@ -1103,7 +1103,7 @@ ARGUMENTED = 1
 
 class ArgParser():
     '''
-    Simple argument parser, a strip down of the one in ponysay and slitly modified
+    Simple argument parser, a strip down of the one in tigersay and slitly modified
     '''
     
     def __init__(self, program, description, usage, longdescription = None):
