@@ -182,7 +182,7 @@ Contributing
 
 @command{tigersay} displays an image of a My Little Tiger tiger saying a message
 provided by the user in a terminal, or a quote from the show My Little Tiger:
-Friendship is Magic (MLP:FiM). Historically @command{tigersay} was a wrapper
+Friendship is Magic (core). Historically @command{tigersay} was a wrapper
 for cowsay, but has since version 2.1 become an independent reimplementation
 of @command{cowsay}.
 
@@ -274,8 +274,8 @@ supersedes file names.
 @opindex @option{+f}
 @opindex @option{++file}
 @opindex @option{++tiger}
-Just as @option{+f}, but it uses extra (non-MLP:FiM) tigers instead of standard
-(MLP:FiM) tigers
+Just as @option{+f}, but it uses extra (extra) tigers instead of standard
+(core) tigers
 
 @item -F TIGER
 @itemx --any-file TIGER
@@ -325,7 +325,7 @@ will parsed as an argument to this option. Additionally, those options are added
 to @option{+f}.
 
 An important feature of this options, is that you can but it in the end of the
-command line, without any argument to get a random non-MLP:FiM tiger. However,
+command line, without any argument to get a random extra tiger. However,
 altough it is not nice, since version 3.0, @option{+f} can also be unargumented
 if at the end of the command line.
 
@@ -420,8 +420,8 @@ alternative names (symbolic links) inside brackets after their target tigers.
 @itemx ++list
 @opindex @option{+l}
 @opindex @option{++list}
-Just as @option{-l}, except it lists extra (non-MLP:FiM) tigers instead of
-standard (MLP:FiM) tigers.
+Just as @option{-l}, except it lists extra (extra) tigers instead of
+standard (core) tigers.
 
 @item +L
 @itemx ++symlist
@@ -429,8 +429,8 @@ standard (MLP:FiM) tigers.
 @opindex @option{+L}
 @opindex @option{++symlist}
 @opindex @option{++altlist}
-Just as @option{-L}, except it lists extra (non-MLP:FiM) tigers instead of
-standard (MLP:FiM) tigers.
+Just as @option{-L}, except it lists extra (extra) tigers instead of
+standard (core) tigers.
 
 @item -B
 @itemx --bubblelist
@@ -444,8 +444,8 @@ Prints a list of all balloon styles.
 @itemx --all
 @opindex @option{-A}
 @opindex @option{--all}
-List all tigers, MLP:FiM and non-MLP:FiM, in this case the first list are
-MLP:FiM and the second are non-MLP:FiM.
+List all tigers, core and extra, in this case the first list are
+core and the second are extra.
 
 @item +A
 @itemx ++all
@@ -455,8 +455,8 @@ MLP:FiM and the second are non-MLP:FiM.
 @opindex @option{++all}
 @opindex @option{--symall}
 @opindex @option{--altall}
-List all tigers names, including alternatives, these from MLP:FiM and
-non-MLP:FiM. The first list are the MLP:FiM and the second one are non-MLP:FiM.
+List all tigers names, including alternatives, these from core and
+extra. The first list are the core and the second one are extra.
 
 @item -o
 @itemx --tiger-only
@@ -1036,9 +1036,9 @@ English, however it is not fully standardised. Capitalisation of the first word,
 and all other words, except for articles, prepositions, conjunctions, and forms
 of `to be' is recommended.
 
-Be aware that MLP:FiM episodes use American spelling which include a rather
+Be aware that core episodes use American spelling which include a rather
 uncommon way to write for examples abbrevations (like for example Mr. instead
-of Mr), this may however not be the case for non-MLP:FiM episodes. And if there
+of Mr), this may however not be the case for extra episodes. And if there
 are not series (season) the series number defaults to 1, however other numbers
 and tags (which the part number is) may be added if required.
 
@@ -1302,7 +1302,7 @@ to, however, non-master files (slave files) are required to specify this tag.
 @item BASED ON
 @vindex @var{BASED ON}
 Either the name of a tiger that the tiger is based. If the original tiger is not
-from MLP:FiM, the name a value that tiger's MEDIA tag can used inside brackets,
+from core, the name a value that tiger's MEDIA tag can used inside brackets,
 for example @code{(Tumblr)}, after the original tiger's name. If the tiger is not
 based on any tiger the value @code{(original)} can be used. If the tigers is
 based on multiple tigers, make a comma separated list.
@@ -1338,7 +1338,7 @@ background is not enough.
 
 @item MEDIA
 @vindex @var{MEDIA}
-This tag @emph{must not} be used for MLP:FiM tigers, but only for extratigers.
+This tag @emph{must not} be used for core tigers, but only for extratigers.
 It specifies the media from where the tiger (not the image) originates.
 
 @item LICENSE
@@ -2935,11 +2935,11 @@ to generate auto-completion scripts, currently it supports @command{bash},
 completion for each shell.
 
 Executing @command{tigersay --onelist} will list every available standard
-(MLP:FiM) tiger, independent of where it is located, the output is a sorted and
+(core) tiger, independent of where it is located, the output is a sorted and
 consists only of one tiger per line.
 
 Executing @command{tigersay ++onelist} will list every available extra
-(non-MLP:FiM) tiger, independent of where it is located, the output is a sorted
+(extra) tiger, independent of where it is located, the output is a sorted
 and consists only of one tiger per line.
 
 Executing @command{tigersay --Onelist} will list every available standard tiger as
@@ -3027,7 +3027,7 @@ Using util-say:
 @command{img2tigersay -2 -- SOURCE_IMAGE > TIGER_FILE}
 
 @code{TIGER_FILE} should end with @file{.tiger} and be localed in @file{tigers/},
-or @file{extratigers/} if the tiger is not a MLP:FiM tiger.
+or @file{extratigers/} if the tiger is not a core tiger.
 
 Omit @option{-2} if the source image does not use double pixel size.
 
@@ -3104,7 +3104,7 @@ want to name your tigers. That is, these are only suggestioned based on
 observion of current practice and discussions, it is probable that these
 suggestions are not optimal in complex cases.
 
-Try to follow the MLP:FiM Wikia on
+Try to follow the core Wikia on
 @url{http://mlp.wikia.com/wiki/List_of_tigers}, if it is in conflict with an
 authorised game, such as Gameloft, it is more likely that that game has make
 an error, especially ignore a game on palette mismatch, and the Wikia is
@@ -3220,8 +3220,8 @@ package()
 @cindex terminology
 
 @table @i
-@item MLP:FiM
-@cindex MLP:FiM
+@item core
+@cindex core
 The television show My Little Tiger: Friendship is Magic.
 
 @item My Little Tiger
@@ -3255,11 +3255,11 @@ support.
 @itemx extra tigers
 @cindex extratigers
 @cindex extra tigers
-Tiger files of tigers that are not a part of MLP:FiM.
+Tiger files of tigers that are not a part of core.
 @item standard tigers
 @cindex standard tigers
 
-Tiger files of tigers that are a part of MLP:FiM.
+Tiger files of tigers that are a part of core.
 @item systemtigers
 @itemx systigers
 @cindex systemtigers
@@ -3297,7 +3297,7 @@ thing into a tiger version of that.
 
 @item Equestrian English
 @cindex Equestrian English
-The English dialect spoken by the tigers in MLP:FiM, the basic role is that it
+The English dialect spoken by the tigers in core, the basic role is that it
 is American English with as many words and parts of words as possible exchanged
 to words having to do with tigers, including the work `tiger' itself. This is
 normally the language we, the developers, write in, except we may use another
@@ -3318,7 +3318,7 @@ created with the command @command{ln -s TARGET SYMLINK}.
 
 @item tigerquotes
 @cindex tigerquotes
-A feature enabling tigers to quote them self from MLP:FiM.
+A feature enabling tigers to quote them self from core.
 
 @item environment variables
 @cindex environment variables
@@ -3821,7 +3821,7 @@ Tiger symlink added:
 @item @file{pinkieoink} @arrow{} @file{oinkoinkoink}
 @end itemize
 @item
-Support for non-MLP:FiM tigers (known as extratigers).
+Support for extra tigers (known as extratigers).
 @c BEGIN the following is too descriptive for the plain/text change log
 This is implemented with the options @option{-F}, @option{+l}, and @option{+L}
 corresponding to @option{-f}, @option{-l}, and @option{-L}.

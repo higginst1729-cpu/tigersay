@@ -485,7 +485,7 @@ class Tigersay():
                         return self.__getTiger([(a, files, quote) for a in alternatives], True)
                 printerr('I have never heard of anytiger named %s' % tiger[0]);
                 if not self.usingstandard:
-                    printerr('Use -f/-q or -F if it a MLP:FiM tiger');
+                    printerr('Use -f/-q or -F if it a core tiger');
                 if not self.usingextra:
                     printerr('Have you tested +f or -F?');
                 exit(252)

@@ -1,12 +1,12 @@
 Version 3.0.4
 
-	New rxtratigers: raripunk, smolder, solarflare
+	New rxtraponies: raripunk, smolder, solarflare
 
         Fixed incorrect install dir for fish completion.
 
 version 3.0.3
 
-	New tigers: auntorange, caballeron, cocopommel, coloratura, coriander, 
+	New ponies: auntorange, caballeron, cocopommel, coloratura, coriander, 
 		    doublediamond, ember, flurryheart, fluttershybat, 
 		    fluttershybathang, freshcoat, goldiedelicious, grace, greta, 
 		    kevin, kingthorax, lovemelody, moondancer, pharynx, plaidstripes, 
@@ -15,9 +15,9 @@ version 3.0.3
 		    thorax, tirek, treehugger, troubleshoes, twilightbreezie, 
 		    whoanelly, zephyrbreeze, zipporwhill, zipporwhillsfather
 		    
-	New extratigers: cocoachill, riverbeauty, velvetremedy
+	New extraponies: cocoachill, riverbeauty, velvetremedy
 
-	Tiger symlink added: cookiecrumbles → raritysmom (official name)
+	Pony symlink added: cookiecrumbles → raritysmom (official name)
 			    bettyboufant → raritysmom (Gameloft name)
 			    hondoflanks → raritysdad (official name)
 			    royalpin → pockeypierce (Gamelft name)
@@ -37,7 +37,7 @@ version 3.0.3
 			    lovemelody → venus (resemblance)
 			    grace → manewitz (part of the official name on merchandice)
 
-	Special tiger cases:
+	Special pony cases:
 	* orange was renamed to uncleorange to not conflict with auntorange.
 	* cocopommel was renamed to misspommel in the serie and merchandise
 	  a symlink was provided pointing to the old name
@@ -53,19 +53,19 @@ version 3.0.3
 
 Version 3.0.2
 
-        New tigers: ahuizotl, brucemane, cheesesandwich, coldheart, 
+        New ponies: ahuizotl, brucemane, cheesesandwich, coldheart, 
 		    creampuff, cremebrulee, deepblue, filmreel, 
 		    flashsentry, fleetfoot, hairytipper, ironwill, 
 		    mane-iac, mantishy, maudepie, maybelle, misty, mule, 
         	    nightmarerarity, peachbottom, poundfly, pumpkincake, 
         	    rainbowdashcrystal, rainbowdrop, rainbowfim, 
         	    seabreeze, shoeshine, shortround, strawberrycream, 
-        	    sunsetshimmer, tealove, theoldentiger, unclewing, 
+        	    sunsetshimmer, tealove, theoldenpony, unclewing, 
         	    yearling, wildflower.
 
-        New extratigers: archlinux, aurora, aquarius, aries, barbara, buttonmon,
+        New extraponies: archlinux, aurora, aquarius, aries, barbara, buttonmon,
 			 calamity, cancer, capricorn, childrenofthenight, chrome,
-			 coffeetalk, coffeewalk, drizzle, firefox, gemini, gnutiger, 
+			 coffeetalk, coffeewalk, drizzle, firefox, gemini, gnupony, 
 			 fluffle, freckles, fyreflyready, kingsley, kingsleybanner, 
 			 internetexplorer, leo, libra, lilmissrarity, litlepip, milky, 
 			 milkylay, opera, oscura, pisces, princeartemis, reddit, 
@@ -73,8 +73,8 @@ Version 3.0.2
 			 solaris, starstruck, sweetiebot, taurus, twibrain, virgo, 
 			 wiggles.
 
-        Tiger symlink added: walter → waltercoltchack
-                            barbra → barbara (In extratigers)
+        Pony symlink added: walter → waltercoltchack
+                            barbra → barbara (In extraponies)
                             buttonmash → highscore
                             brad → flashsentry (Was used on EQD)
                             mabel → maybelle (Believe or not is canon for both sides)
@@ -86,15 +86,15 @@ Version 3.0.2
 
         Default value for -W has been changed from 40 to 65.
 
-        Special tiger cases:
+        Special pony cases:
         * nightmare was renamed to nightmaremoon for consistency with
         the comic.
         * ironwill (3.0.1 and lower) has been renamed to ironwillwalk
         because now we have a ironwill in a non walk pose as they master.
-        * doctor has ben reintegrated to tigers thanks to official comic
+        * doctor has ben reintegrated to ponies thanks to official comic
         issue #8 where is sit alongside drhooves.
-        * pipsqueak from tigers has been renamed to pipsqueakpirate and
-        pipsqueak from extratigers moved to tigers has now is canon.
+        * pipsqueak from ponies has been renamed to pipsqueakpirate and
+        pipsqueak from extraponies moved to ponies has now is canon.
 
         Turkish manual page added.
 
@@ -102,23 +102,23 @@ Version 3.0.2
 
 	+h (++help, --help-colour) added.
 
-	auto-auto-completion now is no more part of tigersay, therefor you
+	auto-auto-completion now is no more part of ponysay, therefor you
 	need install them and rebuild to get auto-completions, otherwise
 	these auto-completion files aren't installed.
 
 
 Version 3.0.1
 
-        New tigers: harshwhinny.
+        New ponies: harshwhinny.
 
-        All tigers has been reviewed and improved when needed.
+        All ponies has been reviewed and improved when needed.
 
-        The tigersay-tool command is now installed.
+        The ponysay-tool command is now installed.
 
 
 Version 3.0
 
-        New tigers: applesplit, amira, babseed, bear, beautybrass, bigmacsleep,
+        New ponies: applesplit, amira, babseed, bear, beautybrass, bigmacsleep,
                     billneigh, cadancecrystal, cadancescruffy, cloudchaser,
                     descent, featherweight, fiddlesticks, flitter, gingersnap,
                     haakim, hayseed, lighningdust, jubileena, midnightstrike,
@@ -129,11 +129,11 @@ Version 3.0
                     sweetcream (comic), trixieamulet, twilacorn, twilightcrystal,
 		    twilightfly, twilightprincess, twilightwings, twinkleshine.
 
-        New extratigers: donuttiger, gleamingshield, hestelle, johndelancie,
+        New extraponies: donutpony, gleamingshield, hestelle, johndelancie,
                          jristz, maandree, orion, pipsqueak (without pirate suit),
-			 paradise, pizzatiger, snowdrop, tempo, ticket.
+			 paradise, pizzapony, snowdrop, tempo, ticket.
 
-        Tigers renamed: lotusbloosom → lotusblossom (typo)
+        Ponies renamed: lotusbloosom → lotusblossom (typo)
                         maredowellgallop → maredowellgallop (need a version named as master)
                         ironwillwalk →  ironwillwalk (need a version named as master)
                         shadowbolts → nightingale (shadowbolts split)
@@ -144,49 +144,49 @@ Version 3.0
                         maria into danger (given by the author)
                         meliot → melilot (miswriting)
 
-        Tiger symlink added: lily → lilyvalley
+        Pony symlink added: lily → lilyvalley
                         sweetiedrops → bonbon
                         carecake → carrotcake
                         berrydreams → blueberry
                         raven → ravenunicorn (need a version named as master)
 
-        Special tiger cases:
-        * fillycelestia and filliestia has been moved to extratigers.
+        Special pony cases:
+        * fillycelestia and filliestia has been moved to extraponies.
 
         Renamed option -F to +f and option --F to ++f, -F and --F has new definitions.
 
-        Environment variable 'TIGERSAY_TYPO_LIMIT' has been added.
+        Environment variable 'PONYSAY_TYPO_LIMIT' has been added.
 
-        Environment variable 'TIGERSAY_WRAP_HYPHEN' has been added.
+        Environment variable 'PONYSAY_WRAP_HYPHEN' has been added.
 
-        Environment variable 'TIGERSAY_WRAP_LIMIT' has been added.
+        Environment variable 'PONYSAY_WRAP_LIMIT' has been added.
 
-        Environment variable 'TIGERSAY_WRAP_EXCEED' has been added.
+        Environment variable 'PONYSAY_WRAP_EXCEED' has been added.
 
-        Added support for ~/.tigersayrc with the alternatives: ${XDG_CONFIG_HOME}/tigersay/tigersayrc
-        and ~/.config/tigersay/tigersayrc as well as the global fallback /etc/tigersayrc.
+        Added support for ~/.ponysayrc with the alternatives: ${XDG_CONFIG_HOME}/ponysay/ponysayrc
+        and ~/.config/ponysay/ponysayrc as well as the global fallback /etc/ponysayrc.
 
         -f, +f and -q may be unargumented if that are at the end of the command line.
 
-        tigersay-tool is introduced, it can be used to edit, remove and copy tiger meta data, and more.
+        ponysay-tool is introduced, it can be used to edit, remove and copy pony meta data, and more.
 
-        tigersay-tool --kms generates all kmstigers for the current TTY palette.
+        ponysay-tool --kms generates all kmsponies for the current TTY palette.
 
-        Tiger metadata tags BALLOON TOP and BALLOON BOTTOM can be used to specify how
-        much extra height the balloon causes at the top and at the bottom of the tiger.
+        Pony metadata tags BALLOON TOP and BALLOON BOTTOM can be used to specify how
+        much extra height the balloon causes at the top and at the bottom of the pony.
 
-        ${XDG_DATA_HOME}/tigersay/* is allowed in favour of ${HOME}/.local/share/tigersay/*
+        ${XDG_DATA_HOME}/ponysay/* is allowed in favour of ${HOME}/.local/share/ponysay/*
 
         Balloons can be have and explicit minimum column span with placement justification.
 
-        Only tigers that fit the terminal will be randomly selected (for directory with tiger
-        dimension files generated), however if no tiger fits, any of the can be randomly selected.
+        Only ponies that fit the terminal will be randomly selected (for directory with pony
+        dimension files generated), however if no pony fits, any of the can be randomly selected.
 
         Setup option --sysconf-dir with default value /etc added.
 
         New manditory setup option --freedom.
 
-        Tiger metadata options added: --info, ++info and --restrict.
+        Pony metadata options added: --info, ++info and --restrict.
 
         The license has been changed to the GNU General Public License version 3+, WTFPL 2.
 
@@ -198,9 +198,9 @@ Version 2.9.1
 
 Version 2.9
 
-        New tigers: pinkieumbrelahatfear, twilighttime.
+        New ponies: pinkieumbrelahatfear, twilighttime.
 
-        New extratigers: molestia (Tumblr)
+        New extraponies: molestia (Tumblr)
 
         The option -q works like -f and -F, it takes one argument, and may be used multiple
         times for more arguments.
@@ -209,27 +209,27 @@ Version 2.9
 
         The options --f and --F has been added.
 
-        Weighted distance for autocorrection on tiger names and boolean style name is set to 5, rather
+        Weighted distance for autocorrection on pony names and boolean style name is set to 5, rather
         than unlimited. Currently this cannot be modified (without editing the source code.)
 
-        If file descriptor 3 is definied when tigersay is executed, extra information is printed to it.
+        If file descriptor 3 is definied when ponysay is executed, extra information is printed to it.
 
         Arguments starting with n or i is allowed for -W.
 
 
 Version 2.8
 
-        New tigers: airheart, bastionyorsets, gustavelegrand, milkyway,
+        New ponies: airheart, bastionyorsets, gustavelegrand, milkyway,
                     peppermoon, pinkacopter, pinkiefly, pinkieparade,
                     pinkieumbrellahat, raritycomplaining, shiningarmorwedding,
                     soarinofficer, starlight, sunnyrays, sweatiesing,
                     tenderheart, tom, twilightspike, zecorabalance.
 
-        New extratigers: applejack (Tumblr), applejack-63, artemis, blueberry,
+        New extraponies: applejack (Tumblr), applejack-63, artemis, blueberry,
                          butterscotch, drhoovesdiscorded (Tumblr), duskshine,
                          elusive, rainbowblitz.
 
-        Tiger symlink added: georgewachingtony → bastionyorsets
+        Pony symlink added: georgewachingtony → bastionyorsets
 
         Support for explicit hypthenation using soft hyphens had been added to the word wrapper.
 
@@ -239,34 +239,34 @@ Version 2.8
 
         Support for terminal capabilities emulation with the flags -X, -V and -K.
 
-        Support for printing just the tiger, using the flag -o.
+        Support for printing just the pony, using the flag -o.
 
         Colouring option flags are added.
 
-        Automatic correction of incorrectly spelled tiger names and balloon style names added.
+        Automatic correction of incorrectly spelled pony names and balloon style names added.
 
 
 Version 2.7
 
-        New tigers: basil, cloudkicker, cerberus, cow, derpysad, flowertrio,
+        New ponies: basil, cloudkicker, cerberus, cow, derpysad, flowertrio,
                     frederickhorseshoepin, horsemd, jeffletroski, jesuspezuna,
                     joe, joetuxedo, manticore, meadowsong, meliot,
                     pinkiegummydisguise, seaswirl, theodoredonaldkerabatsos,
                     turf, waltercoltchak.
 
-        New extratigers: blueballblitz (Various fanfics, Shadowbolt),
+        New extraponies: blueballblitz (Various fanfics, Shadowbolt),
                          drhooves1, drhooves2, drhooves3, drhooves4, drhooves5,
                          drhooves6, drhooves7, drhooves8, drhooves9, drhooves10,
                          drhooves11, nyx (Fanfic: Past Sins),
                          nyxdisguised (Fanfic: Past Sins),
                          pinkaminacupcake (Fanfic).
 
-        Tiger renamed: cracky → crackle
+        Pony renamed: cracky → crackle
 
 
 Version 2.6
 
-        New tigers: applebloomdance, blueberry, blueberrycake, blueharvest,
+        New ponies: applebloomdance, blueberry, blueberrycake, blueharvest,
                     candylicious, cherrycola, cracky, cutiemarkcrusaders,
                     derpybags, derpycloud, firestreak, hughjelly, lemonhearts,
                     lyrabonbon, noi, pictureperfect, pigpen, poppycock,
@@ -274,18 +274,18 @@ Version 2.6
                     surprise (wonderbolt), thunderlane, timeturner,
                     twilightthebearded.
 
-        New extratigers: faust (alicorn), maria (Moonstuck, seatiger),
-                         posey (Tumblr), slandertiger (Various tumblr),
+        New extraponies: faust (alicorn), maria (Moonstuck, seapony),
+                         posey (Tumblr), slanderpony (Various tumblr),
                          sparkler (Tumblr), twilight (Tumblr).
 
-        Tiger symlink added: bonbonlyra → lyrabonbon
+        Pony symlink added: bonbonlyra → lyrabonbon
                             clockwork → quickfix
                             drhooves → timeturner
                             epona → quickfix
                             lotusbloosom → lotus
 
-        Special tiger cases:
-        * doctor and doctornohat has become extratigers, because their
+        Special pony cases:
+        * doctor and doctornohat has become extraponies, because their
         mane style is different from in the TV show. And timeturner no
         longer links to any of them.
 
@@ -294,7 +294,7 @@ Version 2.6
 
 Version 2.5.1
 
-        New extra tigers: sealyra.
+        New extra ponies: sealyra.
 
         Build system as compatibility with standard GNU Make build system.
 
@@ -315,40 +315,40 @@ Version 2.4
 
 Version 2.3
 
-        Support for 'best.tiger' file.
+        Support for 'best.pony' file.
 
         `-q` accepts file names.
 
         Improved Unicode support: treats combining characters as invisible.
 
-        Optional support for UCS tiger names.
+        Optional support for UCS pony names.
 
-        Tiger files and balloon style files can be pipes (as
+        Pony files and balloon style files can be pipes (as
         well as sockets, doors and as always regular files.)
 
         Support cowsay style message compression.
 
-        New tigers: blaze
+        New ponies: blaze
 
-        New extratigers: fyrefly (Tumblr), surprise (Tumblr), woona (Moonstuck),
+        New extraponies: fyrefly (Tumblr), surprise (Tumblr), woona (Moonstuck),
                          woonanohat (Moonstuck).
 
-        Tiger symlink added: pinkieoink → oinkoinkoink
+        Pony symlink added: pinkieoink → oinkoinkoink
 
-        Support for non-MLP:FiM tigers (known as extratigers).
+        Support for non-MLP:FiM ponies (known as extraponies).
 
 
 Version 2.2
 
-        Full support for arbitrary positioning of balloon in tiger files.
+        Full support for arbitrary positioning of balloon in pony files.
 
-        ANSI colour sequences in tiger files are applied only to the tiger image,
+        ANSI colour sequences in pony files are applied only to the pony image,
         not the balloon link or the balloon itself.
 
         Support for colours in the message.
 
         Support custom balloon styles using the option '-b', '-B' will list all
-        available. This list depends on whether you are invoking `tigersay` or `tigerthink`.
+        available. This list depends on whether you are invoking `ponysay` or `ponythink`.
 
 
 Version 2.1.1
@@ -358,18 +358,18 @@ Version 2.1.1
 
 Version 2.1
 
-        Tiger renamed: applebumkin → applebumpkin
+        Pony renamed: applebumkin → applebumpkin
 
-        New tigers: purplehaze, owlowiscious.
+        New ponies: purplehaze, owlowiscious.
 
         Cowsay has be reimplemented, and have full Unicode support
         and support for @code{figlet} style messages.
 
-        Deleted environment variables: TIGERSAY_COWSAY, TIGERSAY_COWTHINK
+        Deleted environment variables: PONYSAY_COWSAY, PONYSAY_COWTHINK
 
         You will need Python 3, but not GNU Bash, Perl or Cowsay.
 
-        New .tiger file format is used.
+        New .pony file format is used.
 
 
 Version 2.0
@@ -378,7 +378,7 @@ Version 2.0
 
         All Perl scripts and almost all Bash are reimplemented in one Python 3 script.
 
-        kmstigers4tigersay is included.
+        kmsponies4ponysay is included.
 
 
 Version 1.4.1
@@ -395,28 +395,28 @@ Version 1.4
 
 Version 1.3
 
-        New tigers: forestspirit, hollydash, raggedy, rhyme.
+        New ponies: forestspirit, hollydash, raggedy, rhyme.
 
-        Tiger renamed: sindy → powderrouge
+        Pony renamed: sindy → powderrouge
 
-        Tiger symlink added: sindy → powderrouge
+        Pony symlink added: sindy → powderrouge
 
         PREFIX=/some-dir can be used when invoking make, the default value is /usr
 
 
 Version 1.2
 
-        tigerquotes4tigersay is included.
+        ponyquotes4ponysay is included.
 
-        Support for extension: kmstigers4tigersay.
+        Support for extension: kmsponies4ponysay.
 
-        New tigers: ace, filthyrich, blueblood, gingergold, hayfever,
+        New ponies: ace, filthyrich, blueblood, gingergold, hayfever,
                     highscore, junebug, mrsparkle, persnickety, ponet,
                     screwloose, tornadobolt.
 
-        Tiger renamed: elsie → prettyvision
+        Pony renamed: elsie → prettyvision
 
-        Tiger symlinks added: mrsparkle → nightlight
+        Pony symlinks added: mrsparkle → nightlight
                              elsie → prettyvision
 
         Arbitrary spaces in '-f' argument is not longer accepted (it causes
@@ -431,19 +431,19 @@ Version 1.1
 
         'info manual' added.
 
-        Shell completion for 'tigerthink' added, in addition to 'tigersay'.
+        Shell completion for 'ponythink' added, in addition to 'ponysay'.
 
         'fish' completion added.
 
-        '/usr/lib/tigersay' is used instead of '/usr/bin'
+        '/usr/lib/ponysay' is used instead of '/usr/bin'
         for code used by the main script.
 
-        '~/.local/share/tigersay is used for private tiger directories.
+        '~/.local/share/ponysay is used for private pony directories.
 
         'ncurses' is no longer needed for determining the screen's size,
         'coreutils' is used instead.
 
-        Tiger symlinks added: amethyststar → sparkler
+        Pony symlinks added: amethyststar → sparkler
                              berrypinch → ruby
                              craftycrate → boxxy
                              magnum → raritysdad
@@ -451,19 +451,19 @@ Version 1.1
                              powderrouge → sindy
                              royalribbo → violet
 
-        New tigers: blossomforth, bonvoyage, cadance, celestiasmall,
+        New ponies: blossomforth, bonvoyage, cadance, celestiasmall,
                     changelingqueen, cherryberry, discordamused,
                     discordpuppetmaster, fleurdelishair, fleurdelislay,
                     owl, perrypierce, petunia, pinacolada, skyra,
                     truffleshuffle.
 
-        Tiger spelling removed: fillycadence.
+        Pony spelling removed: fillycadence.
 
-        Tiger symlink change: perry → (pokey → perrypierce).
+        Pony symlink change: perry → (pokey → perrypierce).
 
-        Option '-L' added, lists tigers with symlink mapping.
+        Option '-L' added, lists ponies with symlink mapping.
 
-        Support for extension: tigerquotes4tigersay.
+        Support for extension: ponyquotes4ponysay.
 
         Accepts arbitrary spaces in '-f' argument.
 
@@ -472,7 +472,7 @@ Version 1.0
 
         Spanish translation of the man page is added.
 
-        New tigers: applecore, applejackscarecrow, bonbonstand, changeling,
+        New ponies: applecore, applejackscarecrow, bonbonstand, changeling,
                     chrysalis, cottoncloudy, diamondmint, discord,
                     fillycadence, flam, fleurdelis, flim, fluttershyshy,
                     fluttershystare, lyrasit, oinkoinkoink (is pinkie),
@@ -486,11 +486,11 @@ Version 1.0
                     twilightcrazyfromball, twilightrage, twilightzero,
                     wildfire.
 
-        Tiger symlinks added: djpon-3 → vinyl
+        Pony symlinks added: djpon-3 → vinyl
                              fillycadance → fillycadence
                              horsepower → snowflake
 
-        Improved TTY support: tigers have low colours resolution, instead
+        Improved TTY support: ponies have low colours resolution, instead
         of monochrome, when the high colour resolution is not available.
 
 
@@ -498,10 +498,10 @@ Version 0.10
 
         Man page manual added.
 
-        The directories for tiger directories are changed
-        from '/usr/share' to '/usr/share/tigersay' and '~' to '~/.tigersay'.
+        The directories for pony directories are changed
+        from '/usr/share' to '/usr/share/ponysay' and '~' to '~/.ponysay'.
 
-        Tiger symlinks added: carrottop → carrot
+        Pony symlinks added: carrottop → carrot
                              goldenharvest → carrot
                              harpass → lyra
                              heartstrings → lyra
@@ -516,8 +516,8 @@ Version 0.10
 
         Support for truncating output on height, enabled by default under TTY.
 
-        Environment variables added: 'TIGERSAY_FULL_WIDTH',
-        'TIGERSAY_SHELL_LINES', 'TIGERSAY_TRUNCATE_HEIGHT', 'TIGERSAY_BOTTOM'.
+        Environment variables added: 'PONYSAY_FULL_WIDTH',
+        'PONYSAY_SHELL_LINES', 'PONYSAY_TRUNCATE_HEIGHT', 'PONYSAY_BOTTOM'.
 
 
 Version 0.9
@@ -530,7 +530,7 @@ Version 0.9
 
         'zsh' completion added.
 
-        New tigers: allie, archer, boxxy, carecake, cupcake, daringdo,
+        New ponies: allie, archer, boxxy, carecake, cupcake, daringdo,
                     davenport, fancypants, ironwillwalk, lily, lunafly,
                     maredowellfly, maredowellgallop, master, mjolna,
                     orange, raritysdad, raritysmom, royalnightguard,
@@ -539,7 +539,7 @@ Version 0.9
 
 Version 0.8
 
-        New tigers: aloe, angle, applebloom, applebumkin [sic.],
+        New ponies: aloe, angle, applebloom, applebumkin [sic.],
 		    applefritter, berrypunch, bigmac, blinkie, blues,
 		    braeburn, caesar, candymane, caramel, cheerilee,
 		    cheerilee80, clyde, colgate, colton, daisy, derpystand,
@@ -565,14 +565,14 @@ Version 0.8
 
 Version 0.7
 
-        New tigers: carrot, octavia, trixie, vinyl, zecora.
+        New ponies: carrot, octavia, trixie, vinyl, zecora.
 
-        Support for listing tigers with '-l' option.
+        Support for listing ponies with '-l' option.
 
 
 Version 0.6
 
-        New tigers: bonbon, celestia, doctor, fillistia (filly Celestia),
+        New ponies: bonbon, celestia, doctor, fillistia (filly Celestia),
                     spitfire, woona (not moonstuck).
 
         Dropping usage of utility 'which', using 'hash' instead.
@@ -591,21 +591,21 @@ Version 0.4
 
         Support for '-W' option.
 
-        Select random tiger if not specified.
+        Select random pony if not specified.
 
-        Added command '-f' for supports file names, and not only tiger names.
+        Added command '-f' for supports file names, and not only pony names.
 
 
 Version 0.3
 
-        Fixed use of '.tiger' files.
+        Fixed use of '.pony' files.
 
 
 Version 0.2
 
-        Tiger files end with '.tiger' instead of '.cow'.
+        Pony files end with '.pony' instead of '.cow'.
 
-        Tiger renamed: lyrasleep → lyra.
+        Pony renamed: lyrasleep → lyra.
 
         '.cow' files are kept but not used.
 
@@ -616,6 +616,6 @@ Version 0.1
 
         First release.
 
-        Includes the tigers: applejack, derpy, derpysit, fluttershy,
+        Includes the ponies: applejack, derpy, derpysit, fluttershy,
                              luna, lyrasleep, pinkie, rainbow, rarity,
                              sweetie, twilight.

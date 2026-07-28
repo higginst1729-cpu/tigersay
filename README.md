@@ -1,8 +1,11 @@
-`tigersay` — cowsay reimplemention for tigers.
-
-![Derp](http://i.imgur.com/xOJbE.png)
+`tigersay` — cowsay reimplementation for tigers.
 
 Today your terminal, tomorrow the world!
+
+This is a fork of [ponysay](https://github.com/erkin/ponysay) (itself a
+from-scratch reimplementation of `cowsay`), retextured for tigers instead of
+ponies. It is licensed GPLv3, same as upstream ponysay — see `COPYING` and
+`LICENSE`.
 
 
 Dependencies
@@ -10,110 +13,61 @@ Dependencies
 
 ### Runtime dependencies
 
-`coreutils`: `stty` in coreutils used to determine size of the terminal.
+`coreutils`: `stty` in coreutils is used to determine the size of the terminal.
 
 `python>=3`: `tigersay` is written in Python 3.
 
-`texinfo`: for generating documentation during the installation.
-
-### Package building dependencies
-
-`gzip`: Used for compressing manuals (suppressable with `./configure --without-info-compression --without-man-compression`).
-
-`texinfo`: Used for building the info manual (suppressable with `./configure --without-info`).
-
-`python>=3`: The installation process is written in Python 3.
+`texinfo` (optional): for generating documentation during installation. Pass
+`--without-info --without-man` to `setup.py` to skip this.
 
 Run `./dependency-test.sh` if things are not working for you.
 
 
+Installation
+------------
 
-Installation on GNU/Linux (or other Unix implementations)
----------------------------------------------------------
+Clone the repository, `cd` into it, then run:
 
-[Download](https://github.com/erkin/tigersay/releases) or clone the project.
-In the terminal, `cd` into the tigersay directory and `./setup.py --freedom=partial install` or `python3 setup.py --freedom=partial install`.
-Superuser permissions might be required in order to run `./setup.py --freedom=partial install` without `--private`, on most systems this
-can be achieved by running `sudo ./setup.py --freedom=partial install`.
-If installing only the completely free tigers is desired, `--freedom=strict` should be used instead of `--freedom=partial`.
-For additional information, an extensive [manual in PDF](https://github.com/erkin/tigersay/blob/master/tigersay.pdf?raw=true) is provided.
+    ./setup.py --freedom=partial --without-info --without-man install --private
+
+`--private` installs into your user directory without needing superuser
+permissions; drop it (and prefix with `sudo`) for a system-wide install.
+`--freedom=strict` installs only the tigers marked fully free-to-redistribute
+(`FREE: yes` in their metadata) instead of the full set.
 
 In order to use tigersay, run:
 
     tigersay "I am just the cutest tiger!"
 
-Or if you have a specific tiger in your mind:
+Or if you have a specific tiger in mind:
 
-    tigersay -f pinkie "Partay!~"
+    tigersay -f roaring "Partay!~"
 
-Consult `info tigersay`, `man 6 tigersay` or `tigersay -h` for additional information.
-Spanish and Turkish manuals are also available: `man -L es 6 tigersay` and `man -L tr 6 tigersay` respectively.
+Consult `man 6 tigersay` or `tigersay -h` for additional information.
 
-#### Arch Linux
-The package is in the official repositories as `community/tigersay`. A Git version is also present, named `tigersay-git` in AUR thanks to an upstream.
 
-#### Chakra
-A git version of the package is available as `tigersay-git` in CCR, alongside a stable package called `tigersay` thanks to an upstream.
+Available tigers (v0.1.0 MVP)
+------------------------------
 
-#### x86_64 (64bit) Linux
-The package can be installed via [Homebrew on Linux (Linuxbrew)](https://docs.brew.sh/Homebrew-on-Linux).
-Linuxbrew formula is [available](https://formulae.brew.sh/formula-linux/tigersay).
+Five original tiger poses ship in this initial release: `standing`,
+`roaring`, `sitting`, `prowling`, and `cub`. Run `tigersay -l` to list them,
+or `tigersay -f <name> "message"` to pick one directly. More poses are
+planned for `extratigers/` in future releases.
 
-#### Docker
-Running tigersay on [Docker](https://hub.docker.com/r/mpepping/tigersay/) thanks to 'mpepping' is a easy as:
 
-```
-docker run -ti --rm mpepping/tigersay --help
-docker run -ti --rm mpepping/tigersay -q
-docker run -ti --rm mpepping/tigersay "foo"
-```
+Tiger quotes
+------------
 
-#### Gentoo Linux
-The package is in the official Gentoo repository as [games-misc/tigersay](https://packages.gentoo.org/packages/games-misc/tigersay).
+Running `tigersay -q` will print a random tiger saying one of its own quotes.
+A specific tiger can be requested: `tigersay -q roaring`. Just as with `-f`,
+`-q` can be used multiple times to specify a set of tigers from which one is
+chosen at random.
 
-#### Mac OS X (OSX) (macOS)
-A `tigersay` [Homebrew](https://formulae.brew.sh/formula/tigersay) formula is available.
 
-#### Microsoft™ Windows®
-[¯\\\_(ツ)\_/¯](http://fc05.deviantart.net/fs71/i/2011/266/d/e/shrugtiger_firefly_by_imaplode-d4aqtvx.png)
+Tigers in TTY (Unix VT)
+------------------------
 
-You could either run tigersay on:
-
-* Cygwin
-* [Windows Subsystem for Linux](https://msdn.microsoft.com/en-us/commandline/wsl/about) (more compatible)
-
-  Make sure you install the latest Windows updates to [enable true colour console support](https://blogs.msdn.microsoft.com/commandline/2016/09/22/24-bit-color-in-the-windows-console/), then follow the install instructions for Ubuntu in a bash console.
-
-#### OpenSuSe 13.2 or OpenSuSe Factory
-The package is available in OpenSuSe 13.2 and Factory since 6th april 2014, if you want the individual rpm look [here](http://www.rpmfind.net/linux/rpm2html/search.php?query=tigersay).
-
-#### Ubuntu
-There is a PPA available thanks to 'vincent-c', specifically for tigersay, containing packages for all currently supported Ubuntu releases [here](https://launchpad.net/~vincent-c/+archive/tigersay).
-
-### Print a tiger fortune upon terminal startup
-
-This requires the `fortune` utility to be installed. It can install be from the distribution's repositories (might be named `fortune-mod`).
-Alternatively, one can just fetch the source code from [here](http://ftp.ibiblio.org/pub/linux/games/amusements/fortune/).
-
-You can try [this](http://www.reddit.com/r/mylittlelinux/comments/srixi/using_tigersay_with_a_ponified_fortune_warning/) script or
-[tigerpipe](https://github.com/maandree/tigerpipe) to ponify fortunes.
-
-Edit your `~/.bashrc` and add this to the end of the file
-
-    fortune | tigersay
-
-Afterwards, every time you open a terminal a tiger should give you a fortune.
-
-### Tiger quotes
-
-Running `tigersay -q` will print a random tiger saying one of its quotes from My Little Tiger: Friendship is Magic. The tiger can be specified: `tigersay -q pinkie`.
-Just as with `-f`, `-q` can be used multiple times to specify a set of tigers from which a single one will be selected randomly.
-
-When running `tigersay -l` or `tigersay -L` the tigers with quotes will be printed in bold or bright (depending on the used terminal).
-
-### Tigers in TTY (Unix VT)
-
-If you have a custom colour palette edit your `~/.bashrc` and add
+If you have a custom colour palette, edit your `~/.bashrc` and add:
 
 ```
 if [ "$TERM" = "linux" ]; then
@@ -125,32 +79,33 @@ if [ "$TERM" = "linux" ]; then
 fi
 ```
 
-Read the PDF or info manual for more information.
 
 FAQ
 ---
 
 __Q:__ The output looks like a mess in _(TTY/PuTTY/other)_!
 
-__A:__ Unfortunately we cannot make it perfect, see [issue 1](//github.com/erkin/tigersay/issues/1). But we have done a lot, read more about how to get the best of the current state of the art has to offer in the [manual](//github.com/erkin/tigersay/blob/master/tigersay.pdf?raw=true).
+__A:__ We use block characters for printing the tigers — if blocks look
+misaligned, try a truly monospaced font with aligned block glyphs, such as
+'Fixed' or 'Liberation Mono'.
 
-__Q:__ The output looks like a mess in _(xfce4-terminal/mate-terminal/xterm/[...])_ with _(this)_ font!
+__Q:__ You're missing _(my-favourite-pose)_!
 
-__A:__ We use blocks for printing the tigers, if the blocks are misaligned, or if you do not use a truly monospaced font with aligned blocks try another monospaced font, such as 'Fixed [...]' or 'Liberation Mono.'
+__A:__ This is a small personal project with an MVP set of 5 poses — feel
+free to open an issue or a PR with a new `.tiger` file.
 
-__Q:__ You are missing _(my-favourite-tiger)_!
+__Q:__ How are the tiger files made?
 
-__A:__ [Ask](//github.com/erkin/tigersay/issues) and we'll add!
+__A:__ Original pixel art, generated from simple geometric shapes (ellipses
+and triangles for head/body/ears) with a stripe overlay, then rendered to
+256-colour ANSI block art. See `dev/` for the generation approach. Unlike
+ponysay's community-sourced pony art, none of tigersay's art is reused from
+third parties, to keep licensing unambiguous.
 
-__Q:__ Which programs do you use to generate the tiger files?
+__Q:__ What's the relationship to ponysay?
 
-__A:__ The tiger files are in fact mostly a bunch of selected [browser tigers](//panzi.github.io/Browser-Tigers/), converted using [util-say](//github.com/maandree/util-say),
-Other are taken from desktop tigers, and the others are created specifically for tigersay.
-
-__Q:__ This project look like abandoned...
-
-__A:__ Well, most dev and contributors has moved to more time consuming tasks so our time has been reduced, but we accept most
-PR for bugfixs and tigers (correctly built) and we're still looking for bug fixes and tigers, so stay tuned for the next
-release or pushes on the repository.
-
-The [PDF manual](//github.com/erkin/tigersay/blob/master/tigersay.pdf?raw=true) should answer most of your questions.
+__A:__ `tigersay` is a GPLv3 fork of [ponysay](https://github.com/erkin/ponysay).
+The core rendering engine (balloon styles, metadata format, CLI) is
+carried over from ponysay largely unchanged; the pony-specific art, quotes,
+and MLP-themed content have been removed and replaced with original tiger
+content. See `CREDITS` for the full ponysay contributor list.
