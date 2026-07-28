@@ -2605,8 +2605,12 @@ An "exotic operating system" is a operating system that is not GNU (GNU/Linux
 @cindex Mac OS X
 @cindex OS X
 @cindex macOS
-Mac OS X (OSX) (macOS) users can use the @code{tigersay} Homebrew
-(@url{https://github.com/mxcl/homebrew}) formula to install @command{tigersay}.
+macOS users can install @command{tigersay} via Homebrew:
+
+@example
+brew tap higginst1729-cpu/tigersay https://github.com/higginst1729-cpu/tigersay
+brew install tigersay
+@end example
 
 @cindex Windows
 @cindex Cygwin
