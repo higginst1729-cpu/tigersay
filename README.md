@@ -26,6 +26,13 @@ Run `./dependency-test.sh` if things are not working for you.
 Installation
 ------------
 
+### macOS (Homebrew)
+
+    brew tap higginst1729-cpu/tigersay https://github.com/higginst1729-cpu/tigersay
+    brew install tigersay
+
+### From source
+
 Clone the repository, `cd` into it, then run:
 
     ./setup.py --freedom=partial --without-info --without-man install --private

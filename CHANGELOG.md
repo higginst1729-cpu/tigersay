@@ -4,6 +4,17 @@ All notable changes to tigersay itself (not the inherited ponysay engine)
 are documented here. See `CHANGELOG-ponysay.md` for the pre-fork history of
 the upstream project this was forked from.
 
+## v0.1.1 — Homebrew installation support
+
+- Added a Homebrew formula (`HomebrewFormula/tigersay.rb`) so macOS users can
+  `brew tap` + `brew install` instead of running `setup.py` by hand.
+- Fixed `setup.py`'s `TIGERSAY_VERSION` constant, which was still hardcoded
+  to ponysay's `3.0.4` and never updated during the tiger-rename — it now
+  correctly reports `0.1.0`/the current release.
+- Replaced the stale, ponysay-era Homebrew reference in
+  `manuals/tigersay.texinfo` (which pointed at the defunct `mxcl/homebrew`
+  org) with accurate instructions.
+
 ## v0.1.0 — initial fork
 
 - Forked from [ponysay](https://github.com/erkin/ponysay) at commit `00b8c84d`.
