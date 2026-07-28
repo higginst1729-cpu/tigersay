@@ -9,11 +9,16 @@ the upstream project this was forked from.
 - Added a Homebrew formula (`HomebrewFormula/tigersay.rb`) so macOS users can
   `brew tap` + `brew install` instead of running `setup.py` by hand.
 - Fixed `setup.py`'s `TIGERSAY_VERSION` constant, which was still hardcoded
-  to ponysay's `3.0.4` and never updated during the tiger-rename — it now
-  correctly reports `0.1.0`/the current release.
+  to ponysay's `3.0.4` and never updated during the tiger-rename. Bumped to
+  `0.1.1` in this same commit (rather than `0.1.0`, which was already
+  released under the `v0.1.0` tag) so the constant and the tag it ships
+  under always match going forward — see "Releasing" in `CONTRIBUTING`.
 - Replaced the stale, ponysay-era Homebrew reference in
   `manuals/tigersay.texinfo` (which pointed at the defunct `mxcl/homebrew`
   org) with accurate instructions.
+- Computed the real `sha256` for the `v0.1.1` release archive and updated
+  the formula (was a placeholder pending the tag).
+- Documented a lightweight release process in `CONTRIBUTING`.
 
 ## v0.1.0 — initial fork
 

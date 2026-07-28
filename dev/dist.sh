@@ -88,15 +88,16 @@ tag()
     ./src/__main__.py -A >/dev/null || exit 1
     ./src/__main__.py +A >/dev/null || exit 1
     ./src/__main__.py -B >/dev/null || exit 1
-    ./src/__main__.py -of pinkie >/dev/null || exit 1
-    ./src/__main__.py -o +f faust >/dev/null || exit 1
-    ./src/__main__.py -o -F faust >/dev/null || exit 1
-    echo test | ./src/__main__.py -f pinkie >/dev/null || exit 1
+    ./src/__main__.py -of standing >/dev/null || exit 1
+    # +f/-F exercise the "extra" tier (extratigers/), which is empty as of
+    # v0.1.1 -- re-add once a real extra tiger exists to test against.
+    ./src/__main__.py -o -F standing >/dev/null || exit 1
+    echo test | ./src/__main__.py -f standing >/dev/null || exit 1
     echo 'No error was thrown'
     
     ./dev/tests/test-everything || exit $?
     
-    version=`./setup.py version`
+    version=`./setup.py --version`
     if [ "$version" = 'Tigersay '"$1"' installer' ]; then
 	git tag -s "$@" && git checkout "$1" && git push --tags -u origin "$1"
     else

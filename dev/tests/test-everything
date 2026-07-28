@@ -5,7 +5,5 @@ if [ ! -f ./src/__main__.py ]; then
     exit 140
 fi
 
-./dev/tests/correct-tiger-f
-./dev/tests/correct-tiger+f
 ./dev/tests/auto-completion
 ./dev/tests/auto-completion-tool

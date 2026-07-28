@@ -17,3 +17,43 @@ and match the existing code style.
 -- Report issues --
 
 Open an issue for bugs, rendering problems, or missing features.
+
+-- Releasing --
+
+There's no CI or release automation here (small personal project, not
+worth the overhead yet) -- releases are cut by hand:
+
+1. Bump `TIGERSAY_VERSION` in `setup.py` and add a `CHANGELOG.md` entry,
+   in the *same* commit. Keeping these together is the whole point --
+   the `v0.1.0` tag originally shipped with `TIGERSAY_VERSION` still
+   reading ponysay's old `3.0.4`, because the constant and the tag were
+   bumped separately. Don't repeat that.
+2. `bash dev/dist.sh tag vX.Y.Z` (see below) -- or, if you skip that,
+   at least `git tag vX.Y.Z && git push origin vX.Y.Z` directly. Tags
+   are immutable -- if you find a mistake after tagging, cut a new
+   patch tag rather than trying to fix the old one in place.
+3. If `HomebrewFormula/tigersay.rb` needs updating (new release, or the
+   formula itself changed): update its `url` to the new tag, then
+   compute the real hash against that tag's release archive --
+   `curl -L <archive url> | shasum -a 256` -- and set it as `sha256`.
+   This is necessarily a separate, untagged commit on top of the release
+   tag, since the hash can only be computed after the tag exists.
+4. A CHANGELOG entry + git tag is the release, full stop -- no GitHub
+   Releases page needed for something this size.
+
+The Homebrew formula lives in this repo under `HomebrewFormula/` rather
+than a separate `homebrew-tigersay` tap repo. That means installing
+needs the explicit-URL tap form (`brew tap <user>/tigersay <repo-url>`)
+instead of the shorthand (`brew tap <user>/tigersay` with no URL) --
+the shorthand requires a second repo literally named `homebrew-tigersay`
+kept in sync on every release, which isn't worth the upkeep for a
+project this size. Revisit this if that ever changes.
+
+`dev/dist.sh tag vX.Y.Z` runs a smoke-test suite (list/quote/balloon
+flags, shell-completion compile checks) and only tags if `setup.py
+--version` matches the version you're tagging, as a guardrail against
+exactly the tag/constant mismatch described above. It predates the fork
+and needed two fixes to work again: stale pony names in its smoke tests
+(now `standing`/`roaring`), and a `./setup.py version` call that should
+have been `--version`. Prefer it over the raw `git tag` command in step
+2 above; it isn't wired into CI, so it still needs to be run by hand.
