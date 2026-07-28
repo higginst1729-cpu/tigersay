@@ -29,7 +29,14 @@ Installation
 ### macOS (Homebrew)
 
     brew tap higginst1729-cpu/tigersay https://github.com/higginst1729-cpu/tigersay
+    brew trust higginst1729-cpu/tigersay
     brew install tigersay
+
+`brew trust` is required the first time on any machine — Homebrew refuses
+to load formulae from a non-official tap otherwise ("Refusing to load
+formula ... from untrusted tap"). This is a one-time, per-machine step
+(recorded in `~/.homebrew/trust.json`, independent of the tap itself), not
+something this repo can pre-approve on your behalf.
 
 ### From source
 

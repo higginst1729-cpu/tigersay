@@ -2609,8 +2609,12 @@ macOS users can install @command{tigersay} via Homebrew:
 
 @example
 brew tap higginst1729-cpu/tigersay https://github.com/higginst1729-cpu/tigersay
+brew trust higginst1729-cpu/tigersay
 brew install tigersay
 @end example
+
+@code{brew trust} is required the first time on any machine, since this
+is a non-official tap.
 
 @cindex Windows
 @cindex Cygwin

@@ -26,6 +26,11 @@ the upstream project this was forked from.
   has no bare `python`). The formula now passes
   `--with-custom-env-python=python3` explicitly.
 - Documented a lightweight release process in `CONTRIBUTING`.
+- Documented the `brew trust higginst1729-cpu/tigersay` step in README and
+  the texinfo manual — a real-world tester hit "Refusing to load formula
+  ... from untrusted tap" following the previous instructions, since
+  non-official taps require a one-time, per-machine trust step that we'd
+  left undocumented.
 
 ## v0.1.0 — initial fork
 
