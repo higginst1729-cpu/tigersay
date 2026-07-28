@@ -473,7 +473,7 @@ class Tigersay():
                 tigername = tigername[:tigername.rfind(os.extsep)]
             return (tiger[0], self.__getQuote(tigername, tiger[0]) if tiger[2] else None)
         else:
-            possibilities = [f.split(os.sep)[-1][:-5] for f in tiger[1]]
+            possibilities = [f.split(os.sep)[-1][:-6] for f in tiger[1]]
             if tiger[0] not in possibilities:
                 if not alt:
                     autocorrect = SpelloCorrecter(possibilities)
@@ -554,7 +554,7 @@ class Tigersay():
         for tigerdir in directories:
             for tigerfile in os.listdir(tigerdir):
                 if endswith(tigerfile, '.tiger'):
-                    tiger = tigerfile[:-5]
+                    tiger = tigerfile[:-6]
                     if (tiger not in collection) and ((quoters is None) or (tiger in quoters)):
                         collection[tiger] = tigerdir + tigerfile
     
@@ -619,7 +619,7 @@ class Tigersay():
                     Metadata.getFitting(fith, termh, file)
             for tigerfile in oldtigers.values():
                 if tigerfile.startswith(tigerdir):
-                    tiger = tigerfile[len(tigerdir) : -5]
+                    tiger = tigerfile[len(tigerdir) : -6]
                     if (fitw is None) or (tiger in fitw):
                         if (fith is None) or (tiger in fith):
                             tigers[tiger] = tigerfile
@@ -679,7 +679,7 @@ class Tigersay():
         for tigerdir in tigerdirs:
             for tiger in os.listdir(tigerdir):
                 if not tiger[0] == '.':
-                    p = tiger[:-5] # remove .tiger
+                    p = tiger[:-6] # remove .tiger
                     for quote in quotes:
                         if ('+' + p + '+') in ('+' + quote + '+'):
                             if not p in tigers:
@@ -711,7 +711,7 @@ class Tigersay():
             for tigerdir in tigerdirs:
                 for tiger in os.listdir(tigerdir):
                     if endswith(tiger, '.tiger'):
-                        p = tiger[:-5] # remove .tiger
+                        p = tiger[:-6] # remove .tiger
                         for quote in quotes:
                             q = quote[quote.rindex('/') + 1:]
                             q = q[:q.rindex('.')]

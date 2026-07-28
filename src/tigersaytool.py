@@ -260,7 +260,7 @@ class TigersayTool():
         tigers = set()
         for tigerfile in os.listdir(tigerdir):
             if endswith(tigerfile, '.tiger'):
-                tigerfile = tigerfile[:-5]
+                tigerfile = tigerfile[:-6]
                 if tigerfile not in tigers:
                     tigers.add(tigerfile)
         if restriction is not None:
@@ -551,7 +551,7 @@ class TigersayTool():
                 printtiger = sys.stdout.buf[:-1].split('\n')
                 tigeronlyheight = len(printtiger)
                 sys.stdout = stdout
-                dimensions.append((tigerwidth, tigerheight, tigeronlyheight, tigerfile[:-5]))
+                dimensions.append((tigerwidth, tigerheight, tigeronlyheight, tigerfile[:-6]))
         (widths, heights, onlyheights) = ([], [], [])
         for item in dimensions:
             widths     .append((item[0], item[3]))
@@ -657,7 +657,7 @@ class TigersayTool():
                                 dset = data[key]
                                 for val in vals:
                                     dset.add(val)
-                everything.append((tigerfile[:-5], data))
+                everything.append((tigerfile[:-6], data))
         import pickle
         with open((tigerdir + '/metadata').replace('//', '/'), 'wb') as file:
             pickle.dump(everything, file, -1)

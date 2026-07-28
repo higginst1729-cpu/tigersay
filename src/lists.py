@@ -167,7 +167,7 @@ def linklist(tigerdirs = None, quoters = [], ucsiser = None):
                 if pair[0] not in tigermap:
                     tigermap[pair[0]] = []
             else:
-                target = pair[1][:-5]
+                target = pair[1][:-6]
                 if '/' in target:
                     target = target[target.rindex('/') + 1:]
                 if target in tigermap:
