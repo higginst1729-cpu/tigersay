@@ -1,0 +1,81 @@
+.TH TIGERSAY\-TOOL 0 "April 05, 2013"
+.SH NAME
+tigersay\-tool \- Tool chest for tigersay
+.SH SYNOPSIS
+.B tigersay-tool
+.RI [ options ]
+[--]
+.RI [ file if apply ]
+.br
+.SH DESCRIPTION
+.PP
+\fBtigersay\-tool\fP this is a tigersay developing tool that can edit metadata for
+\fB.tiger\fP files and others options related to \fBtiger file\fP modifications.
+If \fIfile\fP is not provided, then fallback to \-\-help.
+.PP
+.PP
+For an extensive documentation run `info tigersay`.
+.SH OPTIONS
+A summary of options is included below.
+.TP
+.B \-h, \-\-help
+Show summary of options.
+.TP
+.B\-v, \-\-version
+Print the version of the program.
+For now is same as \fItigersay \-v\fP
+.TP
+.B \-\-kms
+Generate all kmstigers for the current TTY palette, not work in all videos.
+.TP
+.B \-\-dimensions [\fITIGERDIR\fP]
+Generate tiger dimension file for a directory, useful at build time.
+.TP
+.B \-\-metadata [\fITIGERDIR\fP]
+Generate tiger metadata collection file for a directory, useful at build time.
+.TP
+.B \-b, \-\-browse [\fITIGERDIR\fP]
+Browse tigers in a directory and show them.
+This option NEED a \fITIGERDIR\fP for work. 
+.TP
+.B \-b, \-\-restrict [\fITIGERDIR\fP]
+Metadata based restriction for \fI\-\-browse\fP, you can restrict the tigers showed in
+\fI\-\-browse\fP using same sintaxis as \fItigersay \-\-restrict\fP.
+Due that \-\-browse need a \fITIGERDIR\fP this option need to be last alongside they
+restrictions.
+.TP
+.B \-\-edit [\fITIGERFILE\fP]
+Edit a tiger file\'s metadata filling a predefined template.
+The metadata editor have a \fIEMACS\fP alike syntaxis key combination.
+.TP
+.B \-\-edit\-rm [\fITIGERFILE\fP]
+Remove metadata from a \fItiger file\fP, use with caution because deleted metadata is unrecoverable
+unless you reintall the affected \fItiger file\fP directrly from the source code or a backup.
+.TP
+.B \-\-edit\-apply [\fITIGERFILE\fP]
+Apply metadata from stdin to a \fItiger file\fP, this include \fBHEIGHT\fP and \fBWIDTH\fP.
+`info tigersay` include a trick that include \-\-edit\-stash that easy the metadata edition
+in large amount of \fItiger file\fP
+.TP
+.B \-\-edit\-stash [\fITIGERFILE\fP]
+Print applyable meta with data from a \fItiger file\fP, can by used alongside whit 
+`tigersay\-tool \-\-edit\-apply` in a combo for apend metadata in the same tiger with a 
+different pose but being the same character.
+.SH BUG
+Bugs can be reported in <\fBhttps://github.com/erkin/tigersay/issues\fP>.
+.SH SEE ALSO
+.BR tigersay.
+.BR `info\ tigersay`
+.br
+.SH AUTHOR
+tigersay was written by Erkin Batu Altunbaş <erkinbatu@gmail.com>
+with contributions from Mattias Andrée, Elis Axelsson, Sven-Hendrik Haase,
+Pablo Lezaeta, Jan Alexander Steffens et al.
+.\" See file CREDITS for full list.
+.PP
+This manual page was originally written by Pablo Lezaeta <prflr88@gmail.com>
+for tigersay release.
+.br
+.PP
+This program is licensed under GNU GPLv3+.
+.\" See file COPYING to see the license.

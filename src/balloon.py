@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 
 '''
-ponysay - Ponysay, cowsay reimplementation for ponies
+tigersay - Tigersay, cowsay reimplementation for tigers
 
 Copyright (C) 2012-2016  Erkin Batu Altunbaş et al.
 
@@ -21,7 +21,7 @@ You should have received a copy of the GNU General Public License
 along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 
-If you intend to redistribute ponysay or a fork of it commercially,
+If you intend to redistribute tigersay or a fork of it commercially,
 it contains aggregated images, some of which may not be commercially
 redistribute, you would be required to remove those. To determine
 whether or not you may commercially redistribute an image make use
@@ -145,7 +145,7 @@ class Balloon():
         Creates the balloon style object
         
         @param   balloonfile:str  The file with the balloon style, may be `None`
-        @param   isthink:bool     Whether the ponythink command is used
+        @param   isthink:bool     Whether the tigerthink command is used
         @return  :Balloon         Instance describing the balloon's style
         '''
         ## Use default balloon if none is specified

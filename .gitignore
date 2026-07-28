@@ -1,7 +1,7 @@
 ## Private workspace directory
 
 _/
-/*.pony
+/*.tiger
 
 
 ## Hidden files
@@ -21,9 +21,9 @@ _/
 
 ## Compile files
 
-/completion/*-completion.pony*
+/completion/*-completion.tiger*
 /completion/*-completion-think.*
-/completion/pony*.pony*
+/completion/tiger*.tiger*
 /truncater
 *.install
 *.gz
@@ -35,31 +35,31 @@ _/
 *.dvi
 /Makefile
 /quotes/
-/*ponies/heights
-/*ponies/onlyheights
-/*ponies/widths
-/*ponies/metadata
-/ponysay
+/*tigers/heights
+/*tigers/onlyheights
+/*tigers/widths
+/*tigers/metadata
+/tigersay
 /bin/
 /obj/
 
 
 ## Texinfo manual stuff
 
-/ponysay.aux
-/ponysay.cp
-/ponysay.cps
-/ponysay.fn
-/ponysay.ky
-/ponysay.log
-/ponysay.pg
-/ponysay.toc
-/ponysay.tp
-/ponysay.vr
-/ponysay.op
-/ponysay.ops
-/ponysay.pgs
-/ponysay.vrs
+/tigersay.aux
+/tigersay.cp
+/tigersay.cps
+/tigersay.fn
+/tigersay.ky
+/tigersay.log
+/tigersay.pg
+/tigersay.toc
+/tigersay.tp
+/tigersay.vr
+/tigersay.op
+/tigersay.ops
+/tigersay.pgs
+/tigersay.vrs
 
 
 ## Python just in time compilation cache for heuristic optimisation

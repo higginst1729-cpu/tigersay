@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 
 '''
-ponysay - Ponysay, cowsay reimplementation for ponies
+tigersay - Tigersay, cowsay reimplementation for tigers
 
 Copyright (C) 2012-2016  Erkin Batu Altunbaş et al.
 
@@ -21,7 +21,7 @@ You should have received a copy of the GNU General Public License
 along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 
-If you intend to redistribute ponysay or a fork of it commercially,
+If you intend to redistribute tigersay or a fork of it commercially,
 it contains aggregated images, some of which may not be commercially
 redistribute, you would be required to remove those. To determine
 whether or not you may commercially redistribute an image make use
@@ -41,7 +41,7 @@ Authors:
 '''
 from common import *
 from argparser import *
-from ponysay import *
+from tigersay import *
 
 
 
@@ -56,7 +56,7 @@ if __name__ == '__main__':
         istool = istool[:istool.find(os.extsep)]
     istool = istool.endswith('-tool')
     if istool:
-        from ponysaytool import * ## will start ponysay-tool
+        from tigersaytool import * ## will start tigersay-tool
         exit(0)
     
     isthink = sys.argv[0]
@@ -66,13 +66,13 @@ if __name__ == '__main__':
         isthink = isthink[:isthink.find(os.extsep)]
     isthink = isthink.endswith('think')
     
-    usage_saythink = '\033[34;1m(ponysay | ponythink)\033[21;39m'
+    usage_saythink = '\033[34;1m(tigersay | tigerthink)\033[21;39m'
     usage_common   = '[-c] [-W\033[33mCOLUMN\033[39m] [-b\033[33mSTYLE\033[39m]'
     usage_listhelp = '(-l | -L | -B | +l | +L | -A | + A | -v | -h)'
-    usage_file     = '[-f\033[33mPONY\033[39m]* [[--] \033[33mmessage\033[39m]'
-    usage_xfile    = '(+f\033[33mPONY\033[39m)* [[--] \033[33mmessage\033[39m]'
-    usage_afile    = '(-F\033[33mPONY\033[39m)* [[--] \033[33mmessage\033[39m]'
-    usage_quote    = '(-q\033[33mPONY\033[39m)*'
+    usage_file     = '[-f\033[33mTIGER\033[39m]* [[--] \033[33mmessage\033[39m]'
+    usage_xfile    = '(+f\033[33mTIGER\033[39m)* [[--] \033[33mmessage\033[39m]'
+    usage_afile    = '(-F\033[33mTIGER\033[39m)* [[--] \033[33mmessage\033[39m]'
+    usage_quote    = '(-q\033[33mTIGER\033[39m)*'
     
     usage = ('%s %s' + 4 * '\n%s %s %s') % (usage_saythink, usage_listhelp,
                                             usage_saythink, usage_common, usage_file,
@@ -88,14 +88,14 @@ if __name__ == '__main__':
     '''
     Argument parsing
     '''
-    opts = ArgParser(program     = 'ponythink' if isthink else 'ponysay',
-                     description = 'cowsay reimplemention for ponies',
+    opts = ArgParser(program     = 'tigerthink' if isthink else 'tigersay',
+                     description = 'cowsay reimplemention for tigers',
                      usage       = usage,
                      longdescription =
-'''Ponysay displays an image of a pony saying some text provided by the user.
+'''Tigersay displays an image of a tiger saying some text provided by the user.
 If \033[4mmessage\033[24m is not provided, it accepts standard input. For an extensive
-documentation run `info ponysay`, or for just a little more help than this
-run `man ponysay`. Ponysay has so much more to offer than described here.''')
+documentation run `info tigersay`, or for just a little more help than this
+run `man tigersay`. Tigersay has so much more to offer than described here.''')
     
     opts.add_argumentless(['--quoters'])
     opts.add_argumentless(['--onelist'])
@@ -114,33 +114,33 @@ run `man ponysay`. Ponysay has so much more to offer than described here.''')
     opts.add_argumented(  ['--colour-bubble', '--colour-balloon'], arg = 'COLOUR')
     opts.add_argumented(  ['--colour-link'],                       arg = 'COLOUR')
     opts.add_argumented(  ['--colour-msg', '--colour-message'],    arg = 'COLOUR')
-    opts.add_argumented(  ['--colour-pony'],                       arg = 'COLOUR')
+    opts.add_argumented(  ['--colour-tiger'],                       arg = 'COLOUR')
     opts.add_argumented(  ['--colour-wrap', '--colour-hyphen'],    arg = 'COLOUR')
     
-    _F = ['--any-file', '--anyfile', '--any-pony', '--anypony']
-    __F = [_.replace("pony", "ponie") + 's' for _ in _F]
+    _F = ['--any-file', '--anyfile', '--any-tiger', '--anytiger']
+    __F = [_.replace("tiger", "ponie") + 's' for _ in _F]
     opts.add_argumentless(['-h', '--help'],                                        help = 'Print this help message.')
     opts.add_argumentless(['+h', '++help', '--help-colour'],                       help = 'Print this help message with colours even if piped.')
     opts.add_argumentless(['-v', '--version'],                                     help = 'Print the version of the program.')
-    opts.add_argumentless(['-l', '--list'],                                        help = 'List pony names.')
-    opts.add_argumentless(['-L', '--symlist', '--altlist'],                        help = 'List pony names with alternatives.')
-    opts.add_argumentless(['+l', '++list'],                                        help = 'List non-MLP:FiM pony names.')
-    opts.add_argumentless(['+L', '++symlist', '++altlist'],                        help = 'List non-MLP:FiM pony names with alternatives.')
-    opts.add_argumentless(['-A', '--all'],                                         help = 'List all pony names.')
-    opts.add_argumentless(['+A', '++all', '--symall', '--altall'],                 help = 'List all pony names with alternatives.')
+    opts.add_argumentless(['-l', '--list'],                                        help = 'List tiger names.')
+    opts.add_argumentless(['-L', '--symlist', '--altlist'],                        help = 'List tiger names with alternatives.')
+    opts.add_argumentless(['+l', '++list'],                                        help = 'List extra tiger names.')
+    opts.add_argumentless(['+L', '++symlist', '++altlist'],                        help = 'List extra tiger names with alternatives.')
+    opts.add_argumentless(['-A', '--all'],                                         help = 'List all tiger names.')
+    opts.add_argumentless(['+A', '++all', '--symall', '--altall'],                 help = 'List all tiger names with alternatives.')
     opts.add_argumentless(['-B', '--bubblelist', '--balloonlist'],                 help = 'List balloon styles.')
     opts.add_argumentless(['-c', '--compress', '--compact'],                       help = 'Compress messages.')
-    opts.add_argumentless(['-o', '--pony-only', '--ponyonly'],                     help = 'Print only the pony.')
+    opts.add_argumentless(['-o', '--tiger-only', '--tigeronly'],                     help = 'Print only the tiger.')
     opts.add_argumented(  ['-W', '--wrap'],                        arg = 'COLUMN', help = 'Specify column where the message should be wrapped.')
     opts.add_argumented(  ['-b', '--bubble', '--balloon'],         arg = 'STYLE',  help = 'Select a balloon style.')
-    opts.add_argumented(  ['-f', '--file', '--pony'],              arg = 'PONY',   help = 'Select a pony.\nEither a file name or a pony name.')
-    opts.add_argumented(  ['+f', '++file', '++pony'],              arg = 'PONY',   help = 'Select a non-MLP:FiM pony.')
-    opts.add_argumented(  ['-F'] + _F,                             arg = 'PONY',   help = 'Select a pony, that can be a non-MLP:FiM pony.')
-    opts.add_argumented(  ['-q', '--quote'],                       arg = 'PONY',   help = 'Select a pony which will quote herself.')
-    opts.add_variadic(    ['--f', '--files', '--ponies'],          arg = 'PONY')
-    opts.add_variadic(    ['++f', '++files', '++ponies'],          arg = 'PONY')
-    opts.add_variadic(    ['--F'] + __F,                           arg = 'PONY')
-    opts.add_variadic(    ['--q', '--quotes'],                     arg = 'PONY')
+    opts.add_argumented(  ['-f', '--file', '--tiger'],              arg = 'TIGER',   help = 'Select a tiger.\nEither a file name or a tiger name.')
+    opts.add_argumented(  ['+f', '++file', '++tiger'],              arg = 'TIGER',   help = 'Select a extra tiger.')
+    opts.add_argumented(  ['-F'] + _F,                             arg = 'TIGER',   help = 'Select a tiger, that can be a extra tiger.')
+    opts.add_argumented(  ['-q', '--quote'],                       arg = 'TIGER',   help = 'Select a tiger which will quote herself.')
+    opts.add_variadic(    ['--f', '--files', '--tigers'],          arg = 'TIGER')
+    opts.add_variadic(    ['++f', '++files', '++tigers'],          arg = 'TIGER')
+    opts.add_variadic(    ['--F'] + __F,                           arg = 'TIGER')
+    opts.add_variadic(    ['--q', '--quotes'],                     arg = 'TIGER')
     
     '''
     Whether at least one unrecognised option was used
@@ -149,6 +149,6 @@ run `man ponysay`. Ponysay has so much more to offer than described here.''')
     
     
     ## Start
-    ponysay = Ponysay()
-    ponysay.unrecognised = unrecognised
-    ponysay.run(opts)
+    tigersay = Tigersay()
+    tigersay.unrecognised = unrecognised
+    tigersay.run(opts)

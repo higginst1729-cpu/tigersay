@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 
 '''
-ponysay - Ponysay, cowsay reimplementation for ponies
+tigersay - Tigersay, cowsay reimplementation for tigers
 
 Copyright (C) 2012-2016  Erkin Batu Altunbaş et al.
 
@@ -21,7 +21,7 @@ You should have received a copy of the GNU General Public License
 along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 
-If you intend to redistribute ponysay or a fork of it commercially,
+If you intend to redistribute tigersay or a fork of it commercially,
 it contains aggregated images, some of which may not be commercially
 redistribute, you would be required to remove those. To determine
 whether or not you may commercially redistribute an image make use
@@ -68,7 +68,7 @@ class KMS():
         
         @return  :str?  The KMS palette, `None` if none
         '''
-        env_kms_cmd = os.environ['PONYSAY_KMS_PALETTE_CMD'] if 'PONYSAY_KMS_PALETTE_CMD' in os.environ else None
+        env_kms_cmd = os.environ['TIGERSAY_KMS_PALETTE_CMD'] if 'TIGERSAY_KMS_PALETTE_CMD' in os.environ else None
         if (env_kms_cmd is not None) and (not env_kms_cmd == ''):
             env_kms = Popen(shlex.split(env_kms_cmd), stdout=PIPE, stdin=sys.stderr).communicate()[0].decode('utf8', 'replace')
             if env_kms[-1] == '\n':
@@ -84,12 +84,12 @@ class KMS():
         
         @return  :str  The KMS palette
         '''
-        ## Read the PONYSAY_KMS_PALETTE environment variable
-        env_kms = os.environ['PONYSAY_KMS_PALETTE'] if 'PONYSAY_KMS_PALETTE' in os.environ else None
+        ## Read the TIGERSAY_KMS_PALETTE environment variable
+        env_kms = os.environ['TIGERSAY_KMS_PALETTE'] if 'TIGERSAY_KMS_PALETTE' in os.environ else None
         if env_kms is None:
             env_kms = ''
         
-        ## Read the PONYSAY_KMS_PALETTE_CMD environment variable, and run it
+        ## Read the TIGERSAY_KMS_PALETTE_CMD environment variable, and run it
         env_kms_cmd = KMS.__parseKMSCommand()
         if env_kms_cmd is not None:
             env_kms = env_kms_cmd
@@ -105,10 +105,10 @@ class KMS():
         @param   home:str                        The user's home directory
         @return  (cachedir, shared):(str, bool)  The cache directory and whether it is user shared
         '''
-        cachedir = '/var/cache/ponysay'
+        cachedir = '/var/cache/tigersay'
         shared = True
         if not os.path.isdir(cachedir):
-            cachedir = home + '/.cache/ponysay'
+            cachedir = home + '/.cache/tigersay'
             shared = False
             if not os.path.isdir(cachedir):
                 os.makedirs(cachedir)
@@ -156,62 +156,62 @@ class KMS():
     
     
     @staticmethod
-    def __createKMSPony(pony, kmspony, cachedir, palette, shared):
+    def __createKMSTiger(tiger, kmstiger, cachedir, palette, shared):
         '''
-        Create KMS pony
+        Create KMS tiger
         
-        @param  pony:str      Choosen pony file
-        @param  kmspony:str   The KMS pony file
+        @param  tiger:str      Choosen tiger file
+        @param  kmstiger:str   The KMS tiger file
         @param  cachedir:str  The cache directory
         @param  palette:str   The palette
         @parma  shared:str    Whether shared cache is used
         '''
-        ## kmspony directory
-        kmsponydir = kmspony[:kmspony.rindex('/')]
+        ## kmstiger directory
+        kmstigerdir = kmstiger[:kmstiger.rindex('/')]
         
         ## Change file names to be shell friendly
-        _kmspony  = '\'' +  kmspony.replace('\'', '\'\\\'\'') + '\''
-        _pony     = '\'' +     pony.replace('\'', '\'\\\'\'') + '\''
+        _kmstiger  = '\'' +  kmstiger.replace('\'', '\'\\\'\'') + '\''
+        _tiger     = '\'' +     tiger.replace('\'', '\'\\\'\'') + '\''
         _cachedir = '\'' + cachedir.replace('\'', '\'\\\'\'') + '\''
         
-        ## Create kmspony
-        if not os.path.isdir(kmsponydir):
-            os.makedirs(kmsponydir)
+        ## Create kmstiger
+        if not os.path.isdir(kmstigerdir):
+            os.makedirs(kmstigerdir)
             if shared:
-                Popen('chmod -R 7777 -- %s/kmsponies' % _cachedir, shell=True).wait()
+                Popen('chmod -R 7777 -- %s/kmstigers' % _cachedir, shell=True).wait()
         opts = '--balloon n --left - --right - --top - --bottom -'
-        ponytoolcmd = 'ponytool --import ponysay --file %%s %s --export ponysay --file %%s --platform linux %s' % (opts, opts)
-        ponytoolcmd += ' --colourful y --fullcolour y --palette %s'
-        if not os.system(ponytoolcmd % (_pony, _kmspony, palette)) == 0:
-            printerr('Unable to run ponytool successfully, you need util-say>=3 for KMS support')
+        tigertoolcmd = 'tigertool --import tigersay --file %%s %s --export tigersay --file %%s --platform linux %s' % (opts, opts)
+        tigertoolcmd += ' --colourful y --fullcolour y --palette %s'
+        if not os.system(tigertoolcmd % (_tiger, _kmstiger, palette)) == 0:
+            printerr('Unable to run tigertool successfully, you need util-say>=3 for KMS support')
             exit(1)
         if shared:
             try:
-                os.chmod(kmspony, 0o7777)
+                os.chmod(kmstiger, 0o7777)
             except:
                 pass
     
     
     @staticmethod
-    def kms(pony, home, linuxvt):
+    def kms(tiger, home, linuxvt):
         '''
-        Returns the file name of the input pony converted to a KMS pony, or if KMS is not used, the input pony itself
+        Returns the file name of the input tiger converted to a KMS tiger, or if KMS is not used, the input tiger itself
         
-        @param   pony:str      Choosen pony file
+        @param   tiger:str      Choosen tiger file
         @param   home:str      The home directory
         @param   linuxvt:bool  Whether Linux VT is used
-        @return  :str          Pony file to display
+        @return  :str          Tiger file to display
         '''
-        ## If not in Linux VT, return the pony as is
+        ## If not in Linux VT, return the tiger as is
         if not linuxvt:
-            return pony
+            return tiger
         
         ## Get KMS palette
         env_kms = KMS.__getKMSPalette()
         
-        ## If not using KMS, return the pony as is
+        ## If not using KMS, return the tiger as is
         if env_kms == '':
-            return pony
+            return tiger
         
         ## Store palette string and a clone with just the essentials
         palette = env_kms
@@ -224,13 +224,13 @@ class KMS():
         if KMS.__isCacheOld(cachedir):
             KMS.__cleanCache(cachedir)
         
-        ## Get kmspony directory and kmspony file
-        kmsponies = cachedir + '/kmsponies/' + palettefile
-        kmspony = kmsponies + '/' + pony
+        ## Get kmstiger directory and kmstiger file
+        kmstigers = cachedir + '/kmstigers/' + palettefile
+        kmstiger = kmstigers + '/' + tiger
         
-        ## If the kmspony is missing, create it
-        if not os.path.isfile(kmspony):
-            KMS.__createKMSPony(pony, kmspony, cachedir, palette, shared)
+        ## If the kmstiger is missing, create it
+        if not os.path.isfile(kmstiger):
+            KMS.__createKMSTiger(tiger, kmstiger, cachedir, palette, shared)
         
-        return kmspony
+        return kmstiger
 

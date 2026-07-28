@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 
 '''
-ponysay - Ponysay, cowsay reimplementation for ponies
+tigersay - Tigersay, cowsay reimplementation for tigers
 
 Copyright (C) 2012-2016  Erkin Batu Altunbaş et al.
 
@@ -21,7 +21,7 @@ You should have received a copy of the GNU General Public License
 along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 
-If you intend to redistribute ponysay or a fork of it commercially,
+If you intend to redistribute tigersay or a fork of it commercially,
 it contains aggregated images, some of which may not be commercially
 redistribute, you would be required to remove those. To determine
 whether or not you may commercially redistribute an image make use
@@ -40,14 +40,14 @@ from subprocess import Popen, PIPE
 
 VERSION = 'dev'  # this line should not be edited, it is fixed by the build system
 '''
-The version of ponysay
+The version of tigersay
 '''
 
 
 
 def print(text = '', end = '\n'):
     '''
-    Hack to enforce UTF-8 in output (in the future, if you see anypony not using utf-8 in
+    Hack to enforce UTF-8 in output (in the future, if you see anytiger not using utf-8 in
     programs by default, report them to Princess Celestia so she can banish them to the moon)
     
     @param  text:str  The text to print (empty string is default)

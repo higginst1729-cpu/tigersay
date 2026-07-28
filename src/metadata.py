@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 
 '''
-ponysay - Ponysay, cowsay reimplementation for ponies
+tigersay - Tigersay, cowsay reimplementation for tigers
 
 Copyright (C) 2012-2016  Erkin Batu Altunbaş et al.
 
@@ -21,7 +21,7 @@ You should have received a copy of the GNU General Public License
 along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 
-If you intend to redistribute ponysay or a fork of it commercially,
+If you intend to redistribute tigersay or a fork of it commercially,
 it contains aggregated images, some of which may not be commercially
 redistribute, you would be required to remove those. To determine
 whether or not you may commercially redistribute an image make use
@@ -111,31 +111,31 @@ class Metadata():
     
     
     @staticmethod
-    def restrictedPonies(ponydir, logic):
+    def restrictedTigers(tigerdir, logic):
         '''
-        Get ponies that pass restriction
+        Get tigers that pass restriction
         
-        @param   ponydir:str       Pony directory, must end with `os.sep`
+        @param   tigerdir:str       Tiger directory, must end with `os.sep`
         @param   logic:(str)→bool  Restriction test functor
-        @return  :list<str>        Passed ponies
+        @return  :list<str>        Passed tigers
         '''
         import pickle
         passed = []
-        if os.path.exists(ponydir + 'metadata'):
+        if os.path.exists(tigerdir + 'metadata'):
             data = None
-            with open(ponydir + 'metadata', 'rb') as file:
+            with open(tigerdir + 'metadata', 'rb') as file:
                 data = pickle.load(file)
-            for ponydata in data:
-                (pony, meta) = ponydata
+            for tigerdata in data:
+                (tiger, meta) = tigerdata
                 if logic(meta):
-                    passed.append(pony)
+                    passed.append(tiger)
         return passed
     
     
     @staticmethod
     def getFitting(fitting, requirement, file):
         '''
-        Get ponies that fit the terminal
+        Get tigers that fit the terminal
         
         @param  fitting:add(str)→void  The set to fill
         @param  requirement:int        The maximum allowed value
@@ -178,6 +178,6 @@ class Metadata():
             ptr = jump
             stop += ptr
         passed = data[jump : stop].decode('utf8', 'replace').split('/')
-        for pony in passed:
-            fitting.add(pony)
+        for tiger in passed:
+            fitting.add(tiger)
 

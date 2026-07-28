@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 
 '''
-ponysay - Ponysay, cowsay reimplementation for ponies
+tigersay - Tigersay, cowsay reimplementation for tigers
 
 Copyright (C) 2012-2016  Erkin Batu Altunbaş et al.
 
@@ -21,7 +21,7 @@ You should have received a copy of the GNU General Public License
 along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 
-If you intend to redistribute ponysay or a fork of it commercially,
+If you intend to redistribute tigersay or a fork of it commercially,
 it contains aggregated images, some of which may not be commercially
 redistribute, you would be required to remove those. To determine
 whether or not you may commercially redistribute an image make use
@@ -43,23 +43,23 @@ class Backend():
     Super-ultra-extreme-awesomazing replacement for cowsay
     '''
     
-    def __init__(self, message, ponyfile, wrapcolumn, width, balloon, hyphen, linkcolour, ballooncolour, mode, infolevel):
+    def __init__(self, message, tigerfile, wrapcolumn, width, balloon, hyphen, linkcolour, ballooncolour, mode, infolevel):
         '''
         Constructor
         
-        @param  message:str        The message spoken by the pony
-        @param  ponyfile:str       The pony file
+        @param  message:str        The message spoken by the tiger
+        @param  tigerfile:str       The tiger file
         @param  wrapcolumn:int     The column at where to wrap the message, `None` for no wrapping
         @param  width:int          The width of the screen, `None` if truncation should not be applied
-        @param  balloon:Balloon    The balloon style object, `None` if only the pony should be printed
+        @param  balloon:Balloon    The balloon style object, `None` if only the tiger should be printed
         @param  hyphen:str         How hyphens added by the wordwrapper should be printed
         @param  linkcolour:str     How to colour the link character, empty string if none
         @param  ballooncolour:str  How to colour the balloon, empty string if none
-        @param  mode:str           Mode string for the pony
+        @param  mode:str           Mode string for the tiger
         @parma  infolevel:int      2 if ++info is used, 1 if --info is used and 0 otherwise
         '''
         self.message = message
-        self.ponyfile = ponyfile
+        self.tigerfile = tigerfile
         self.wrapcolumn = None if wrapcolumn is None else wrapcolumn - (0 if balloon is None else balloon.minwidth)
         self.width = width
         self.balloon = balloon
@@ -78,7 +78,7 @@ class Backend():
             self.link = {}
         
         self.output = ''
-        self.pony = None
+        self.tiger = None
     
     
     def parse(self):
@@ -87,20 +87,20 @@ class Backend():
         '''
         self.__loadFile()
         
-        if self.pony.startswith('$$$\n'):
-            self.pony = self.pony[4:]
-            if self.pony.startswith('$$$\n'):
+        if self.tiger.startswith('$$$\n'):
+            self.tiger = self.tiger[4:]
+            if self.tiger.startswith('$$$\n'):
                 infoend = 4
                 info = ''
             else:
-                infoend = self.pony.index('\n$$$\n')
-                info = self.pony[:infoend]
+                infoend = self.tiger.index('\n$$$\n')
+                info = self.tiger[:infoend]
                 infoend += 5
             if self.infolevel == 2:
                 self.message = Backend.formatInfo(info)
-                self.pony = self.pony[infoend:]
+                self.tiger = self.tiger[infoend:]
             elif self.infolevel == 1:
-                self.pony = Backend.formatInfo(info).replace('$', '$$')
+                self.tiger = Backend.formatInfo(info).replace('$', '$$')
             else:
                 info = info.split('\n')
                 for line in info:
@@ -116,16 +116,16 @@ class Backend():
                             if len(value) > 0:
                                 self.balloonbottom = int(value)
                 printinfo(info)
-                self.pony = self.pony[infoend:]
+                self.tiger = self.tiger[infoend:]
         elif self.infolevel == 2:
             self.message = '\033[01;31mI am the mysterious mare...\033[21;39m'
         elif self.infolevel == 1:
-            self.pony = 'There is not metadata for this pony file'
-        self.pony = self.mode + self.pony
+            self.tiger = 'There is not metadata for this tiger file'
+        self.tiger = self.mode + self.tiger
         
         self.__expandMessage()
         self.__unpadMessage()
-        self.__processPony()
+        self.__processTiger()
         self.__truncate()
     
     
@@ -208,10 +208,10 @@ class Backend():
     
     def __loadFile(self):
         '''
-        Loads the pony file
+        Loads the tiger file
         '''
-        with open(self.ponyfile, 'rb') as ponystream:
-            self.pony = ponystream.read().decode('utf8', 'replace')
+        with open(self.tigerfile, 'rb') as tigerstream:
+            self.tiger = tigerstream.read().decode('utf8', 'replace')
     
     
     def __truncate(self):
@@ -240,9 +240,9 @@ class Backend():
         self.output = self.output[:-1]
     
     
-    def __processPony(self):
+    def __processTiger(self):
         '''
-        Process the pony file and generate output to self.output
+        Process the tiger file and generate output to self.output
         '''
         self.output = ''
         
@@ -258,14 +258,14 @@ class Backend():
         balloonLines = None
         colourstack = ColourStack(AUTO_PUSH, AUTO_POP)
         
-        (i, n, lineindex, skip, nonskip) = (0, len(self.pony), 0, 0, 0)
+        (i, n, lineindex, skip, nonskip) = (0, len(self.tiger), 0, 0, 0)
         while i < n:
-            c = self.pony[i]
+            c = self.tiger[i]
             if c == '\t':
                 n += 7 - (indent & 7)
                 ed = ' ' * (8 - (indent & 7))
                 c = ' '
-                self.pony = self.pony[:i] + ed + self.pony[i + 1:]
+                self.tiger = self.tiger[:i] + ed + self.tiger[i + 1:]
             i += 1
             if c == '$':
                 if dollar is not None:
@@ -285,7 +285,7 @@ class Backend():
                                 skip -= 1
                         else:
                             n += len(data)
-                            self.pony = self.pony[:i] + data + self.pony[i:]
+                            self.tiger = self.tiger[:i] + data + self.tiger[i:]
                     elif self.balloon is not None:
                         (w, h, x, justify) = ('0', 0, 0, None)
                         props = dollar[7:]
@@ -333,11 +333,11 @@ class Backend():
                     dollar = ''
             elif dollar is not None:
                 if c == '\033':
-                    c = self.pony[i]
+                    c = self.tiger[i]
                     i += 1
                 dollar += c
             elif c == '\033':
-                colour = Backend.getColour(self.pony, i - 1)
+                colour = Backend.getColour(self.tiger, i - 1)
                 for b in colour:
                     self.output += b + colourstack.feed(b);
                 i += len(colour) - 1
@@ -358,7 +358,7 @@ class Backend():
                     nonskip += datalen
                     data = data.replace('$', '$$')
                     n += len(data)
-                    self.pony = self.pony[:i] + data + self.pony[i:]
+                    self.tiger = self.tiger[:i] + data + self.tiger[i:]
                     balloonLines[balloonLine] = None
                 else:
                     if (skip == 0) or (nonskip > 0):
@@ -521,10 +521,10 @@ class Backend():
         @param   wrap:int     The width at where to force wrapping
         @return  :str         The message wrapped
         '''
-        wraplimit = os.environ['PONYSAY_WRAP_LIMIT'] if 'PONYSAY_WRAP_LIMIT' in os.environ else ''
+        wraplimit = os.environ['TIGERSAY_WRAP_LIMIT'] if 'TIGERSAY_WRAP_LIMIT' in os.environ else ''
         wraplimit = 8 if len(wraplimit) == 0 else int(wraplimit)
         
-        wrapexceed = os.environ['PONYSAY_WRAP_EXCEED'] if 'PONYSAY_WRAP_EXCEED' in os.environ else ''
+        wrapexceed = os.environ['TIGERSAY_WRAP_EXCEED'] if 'TIGERSAY_WRAP_EXCEED' in os.environ else ''
         wrapexceed = 5 if len(wrapexceed) == 0 else int(wrapexceed)
         
         buf = ''
@@ -651,5 +651,5 @@ class Backend():
                     return message
             except:
                 pass
-            return message + '\n\n\033[0;1;31m---- EXCEPTION IN PONYSAY WHILE WRAPPING ----\033[0m\n\n' + errormessage
+            return message + '\n\n\033[0;1;31m---- EXCEPTION IN TIGERSAY WHILE WRAPPING ----\033[0m\n\n' + errormessage
 

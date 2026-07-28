@@ -1,0 +1,30 @@
+(tigersay-tool
+
+	(multple unargumented
+		((options -h --help)               (complete --help)        (desc 'Show help summary'))
+		((options +h ++help --help-colour) (complete --help-colour) (desc 'Show help summary, with colour even if piped'))
+		((options -v --version)            (complete --version)     (desc 'Show version summary'))
+	)
+	
+	(unargumented (options --kms)       (complete --kms)                                                         (desc 'Pregenerate kmstigers for current tty palette'))
+	
+	(argumented (options --edit)        (complete --edit)       (arg TIGERFILE)                 (files -f *.tiger) (desc 'Edit tiger metadata'))
+	
+	(argumented (options --edit-rm)     (complete --edit-rm)                      (bind --edit)                  (desc 'Remove all tiger metadata'))
+	
+	(argumented (options --edit-stash)  (complete --edit-stash)                   (bind --edit)                  (desc 'Print all tiger metadata'))
+	
+	(argumented (options --edit-apply)  (complete --edit-apply)                   (bind --edit)                  (desc 'Replace all metadata with stash metadata'))
+	
+	(argumented (options --dimensions)  (complete --dimensions) (arg TIGERDIR)                  (files -d)        (desc 'Generate tiger dimension file for a directory'))
+	
+	(argumented (options --metadata)    (complete --metadata)   (arg TIGERDIR)                  (files -d)        (desc 'Generate tiger metadata collection file for a directory'))
+	
+	(argumented (options -b --browse)   (complete --browse)     (arg TIGERDIR)                  (files -d)        (desc 'Browse tigers in a directory'))
+
+	(argumented (options -r --restrict) (complete --restrict)   (arg RESTRICTION) (suggest -r) (files -0)        (desc 'Metadata based restriction for --browse'))
+	
+	
+	(suggestion -r (verbatim kind=KIND group=GROUP coat=COAT eye=EYE mane=MANE aura=AURA))
+	
+)
