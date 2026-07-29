@@ -1,8 +1,8 @@
 class Tigersay < Formula
   desc "Cowsay reimplementation for tigers"
   homepage "https://github.com/higginst1729-cpu/tigersay"
-  url "https://github.com/higginst1729-cpu/tigersay/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "8e07cbffff360bb525b3fa1eaef5941e8232ac33e51032bcfebd0aadd7617b09"
+  url "https://github.com/higginst1729-cpu/tigersay/archive/refs/tags/v0.1.2.tar.gz"
+  sha256 "f35000bd83d613f41fab8001f706e13825696df2bf5aee4823473ee5e8ec3aab"
   license "GPL-3.0-or-later"
 
   depends_on "python@3.14"
