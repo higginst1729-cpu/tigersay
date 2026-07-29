@@ -4,6 +4,16 @@ All notable changes to tigersay itself (not the inherited ponysay engine)
 are documented here. See `CHANGELOG-ponysay.md` for the pre-fork history of
 the upstream project this was forked from.
 
+## v0.1.2 — Fix invalid escape sequence in balloon.py
+
+- Fixed two docstring instances of `\-` in `src/balloon.py` (an invalid
+  escape sequence in a non-raw string). Harmless under the `python@3.14`
+  Homebrew dependency today (`brew test` only printed a `SyntaxWarning`),
+  but Python has flagged this class of escape for removal for several
+  releases and it's already a hard `SyntaxError` when running with
+  warnings-as-errors — worth fixing before it breaks the formula outright
+  on a future Python release.
+
 ## v0.1.1 — Homebrew installation support
 
 - Added a Homebrew formula (`HomebrewFormula/tigersay.rb`) so macOS users can

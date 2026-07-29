@@ -7,7 +7,7 @@ import sys
 from zipfile import ZipFile
 from subprocess import Popen, PIPE
 
-TIGERSAY_VERSION = '0.1.1'
+TIGERSAY_VERSION = '0.1.2'
 
 project_dir = os.path.dirname(__file__)
 
